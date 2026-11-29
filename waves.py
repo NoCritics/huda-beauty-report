@@ -1,4 +1,5 @@
 """Where each wave's data and design files live. Wave 1 is the pilot record and is read-only."""
+import datetime
 import sqlite3
 import sys
 from dataclasses import dataclass
@@ -6,6 +7,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
+DUBAI = datetime.timezone(datetime.timedelta(hours=4))
+
+
+def now() -> str:
+    """Every stored timestamp is Dubai time, where the shopper in the prompts is."""
+    return datetime.datetime.now(DUBAI).isoformat()
 
 
 @dataclass(frozen=True)
@@ -17,7 +24,6 @@ class Wave:
     labelling_protocol: Path
     adjudication_protocol: Path
     labels_directory: Path
-    export_directory: Path
     freeze_manifest: Path | None
     writable: bool
 
@@ -28,10 +34,9 @@ class Wave:
 
 WAVES = {
     1: Wave(1, DATA / "runs.sqlite", DATA / "facts-v1.0.yaml", DATA / "sources", ROOT / "labelling_protocol.md",
-            ROOT / "adjudication_protocol.md", DATA / "labels", ROOT / "export" / "dashboard", None, writable=False),
+            ROOT / "adjudication_protocol.md", DATA / "labels", None, writable=False),
     2: Wave(2, DATA / "wave2.sqlite", ROOT / "facts-v2.yaml", DATA / "sources-wave2", ROOT / "labelling_protocol_wave2.md",
-            ROOT / "adjudication_protocol_wave2.md", DATA / "labels-wave2", ROOT / "export" / "dashboard-wave2",
-            DATA / "wave2-freeze.json", writable=True),
+            ROOT / "adjudication_protocol_wave2.md", DATA / "labels-wave2", DATA / "wave2-freeze.json", writable=True),
 }
 
 

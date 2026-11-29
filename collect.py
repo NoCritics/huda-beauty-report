@@ -1,9 +1,9 @@
-"""Collect answers from the three endpoints into data/runs.sqlite.
+"""Collect answers from the three endpoints into the wave's database.
 
-    python collect.py --wave 0 --pilot --dry-run      # plan the pilot and estimate cost, no calls
-    python collect.py --wave 0 --pilot --budget 1     # pilot: one answer per endpoint per arm
-    python collect.py --wave 1 --budget 10            # main run
-    python collect.py --wave 1 --reparse              # rebuild answers from stored raw responses, no calls
+    python collect.py --wave 2 --pilot --dry-run      # plan the pilot and estimate cost, no calls
+    python collect.py --wave 2 --pilot --budget 1     # pilot: one answer per endpoint per arm
+    python collect.py --wave 2 --budget 10            # main run; starts only after today's pilot passed
+    python collect.py --wave 2 --reparse              # rebuild answers from stored raw responses, no calls
 
 Re-running the same command resumes: only jobs never sent are sent. A job that may have been billed
 (status sending or unknown) is never re-sent automatically; --include-unknown re-sends it after a manual
@@ -20,7 +20,6 @@ import random
 import sqlite3
 import sys
 import time
-import winreg
 from importlib.metadata import version
 from pathlib import Path
 
@@ -30,11 +29,10 @@ from dotenv import dotenv_values
 
 import freeze
 import waves
-from endpoints import ENDPOINTS, Endpoint, build_request, estimate_cost, parse_response
+from endpoints import ENDPOINTS, Endpoint, NormalisedAnswer, build_request, estimate_cost, parse_response
 
 ROOT = Path(__file__).parent
 QUESTIONS_PATH = ROOT / "questions.yaml"
-DUBAI = datetime.timezone(datetime.timedelta(hours=4))
 
 REFUSED_STATUSES = {429, 529}
 MAYBE_BILLED_STATUSES = {408, 500, 502, 503, 504}
@@ -46,7 +44,7 @@ REQUEST_TIMEOUT_SECONDS = 240
 # Worst plausible cost of one answer, reserved before sending so the budget cap holds with calls in flight.
 # Anthropic: the 0.20 floor; twice the highest prototype cost (2026-11-25) was 0.05.
 WORST_CASE_COST = {"openai": 0.08, "google": 0.30, "anthropic": 0.20}
-# Typical cost per answer from the 2026-11-22 pilot, used only for the dry-run estimate.
+# Typical cost per answer from the 2026-11-22 pilot, used only for the estimate printed before any call.
 PILOT_COST = {("openai", 1): 0.022, ("google", 1): 0.18, ("anthropic", 1): 0.012,
               ("openai", 0): 0.001, ("google", 0): 0.012, ("anthropic", 0): 0.001}
 
@@ -57,6 +55,9 @@ def read_key(name: str) -> str:
     from_file = dotenv_values(ROOT / ".env").get(name)
     if from_file:
         return from_file
+    if sys.platform != "win32":
+        raise KeyError(f"{name} is not set in the environment or .env")
+    import winreg  # reason=Windows only: user variables set outside this shell; imported here so the module loads elsewhere
     with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as key:
         return winreg.QueryValueEx(key, name)[0]
 
@@ -103,10 +104,13 @@ def pilot_problems(wave_number: int) -> list[str]:
                 "SELECT j.job_id, j.status, a.job_id IS NOT NULL, a.search_errors, r.manifest_json, r.started_at FROM jobs j"
                 " JOIN runs r USING (run_id) LEFT JOIN answers a USING (job_id)")}
     connection.close()
-    main_database = waves.wave(wave_number).database
-    first_main_run = (waves.connect(wave_number, write=False).execute("SELECT MIN(started_at) FROM runs WHERE wave = ?", (wave_number,)).fetchone()[0]
-                      if main_database.is_file() else None)
-    collection_date = first_main_run[:10] if first_main_run else f"{datetime.datetime.now(DUBAI):%Y-%m-%d}"
+    first_main_run = None
+    if waves.wave(wave_number).database.is_file():
+        main_connection = waves.connect(wave_number, write=False)
+        first_main_run = main_connection.execute("SELECT MIN(started_at) FROM runs WHERE wave = ?", (wave_number,)).fetchone()[0]
+        main_connection.close()
+    collection_date = first_main_run[:10] if first_main_run else waves.now()[:10]
+    current_freeze = freeze_digest(wave_number)
     problems = [f"{job_id}: not in the pilot" for job_id in expected if job_id not in rows]
     for job_id in expected:
         if job_id not in rows:
@@ -116,7 +120,7 @@ def pilot_problems(wave_number: int) -> list[str]:
             problems.append(f"{job_id}: status {status}, {'answered' if answered else 'no answer'}")
         if errors:
             problems.append(f"{job_id}: {errors} rejected or failed searches")
-        if json.loads(manifest_json).get("freeze_manifest_sha256") != freeze_digest(wave_number):
+        if json.loads(manifest_json).get("freeze_manifest_sha256") != current_freeze:
             problems.append(f"{job_id}: pilot ran under a different freeze")
         if started_at[:10] != collection_date:
             problems.append(f"{job_id}: pilot ran on {started_at[:10]}, not on the collection date {collection_date}")
@@ -178,7 +182,7 @@ class Ledger:
             attempt_number = 1 + self.connection.execute("SELECT COUNT(*) FROM attempts WHERE job_id = ?", (job["job_id"],)).fetchone()[0]
             cursor = self.connection.execute(
                 "INSERT INTO attempts (job_id, attempt_number, sent_at, outcome, request_json) VALUES (?,?,?,'sent',?)",
-                (job["job_id"], attempt_number, now(), request_json))
+                (job["job_id"], attempt_number, waves.now(), request_json))
         return cursor.lastrowid
 
     def finish_attempt(self, attempt_id: int, job: dict, job_status: str, outcome: str, latency: float | None,
@@ -199,18 +203,13 @@ class Ledger:
             self.connection.execute(
                 "UPDATE attempts SET outcome = 'ok', latency_s = ?, http_status = 200, response_json = ? WHERE attempt_id = ?",
                 (latency, json.dumps(payload, ensure_ascii=False), attempt_id))
-            write_answer(self.connection, job["job_id"], attempt_id, now(), endpoint, payload)
+            write_answer(self.connection, job["job_id"], attempt_id, waves.now(), endpoint, answer)
             self.connection.execute("UPDATE jobs SET status = ? WHERE job_id = ?", (job_status, job["job_id"]))
         print(f"{job_status}  {job['job_id']}  searches={answer.search_count}  search_errors={answer.search_errors}  {latency:.0f}s")
         return job_status
 
 
-def now() -> str:
-    return datetime.datetime.now(DUBAI).isoformat()
-
-
-def write_answer(connection: sqlite3.Connection, job_id: str, attempt_id: int, answered_at: str, endpoint: Endpoint, payload: dict) -> None:
-    answer = parse_response(endpoint, payload)
+def write_answer(connection: sqlite3.Connection, job_id: str, attempt_id: int, answered_at: str, endpoint: Endpoint, answer: NormalisedAnswer) -> None:
     connection.execute(
         "INSERT OR REPLACE INTO answers VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
         (job_id, attempt_id, answered_at, answer.text, json.dumps(answer.citations, ensure_ascii=False),
@@ -278,7 +277,8 @@ def reparse(connection: sqlite3.Connection) -> None:
     with connection:
         connection.execute("DELETE FROM answers")
         for job_id, attempt_id, endpoint_name, response_json, answered_at in rows:
-            write_answer(connection, job_id, attempt_id, answered_at, ENDPOINTS[endpoint_name], json.loads(response_json))
+            endpoint = ENDPOINTS[endpoint_name]
+            write_answer(connection, job_id, attempt_id, answered_at, endpoint, parse_response(endpoint, json.loads(response_json)))
     print(f"reparsed {len(rows)} answers")
 
 
@@ -321,7 +321,7 @@ async def main() -> None:
 
     connection = waves.connect(args.wave, write=True, pilot=args.pilot)
     earlier_run = connection.execute("SELECT system_prompt FROM runs WHERE wave = ? ORDER BY started_at LIMIT 1", (args.wave,)).fetchone()
-    started_at = datetime.datetime.now(DUBAI)
+    started_at = datetime.datetime.now(waves.DUBAI)
     system_prompt = earlier_run[0] if earlier_run else questions["system_prompt"].format(run_date=f"{started_at:%Y-%m-%d}").strip()
     run_id = f"w{args.wave}-{started_at:%Y%m%dT%H%M%S}"
 

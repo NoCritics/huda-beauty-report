@@ -3,7 +3,6 @@
     python -m unittest discover tests
 """
 import asyncio
-import json
 import sqlite3
 import sys
 import unittest

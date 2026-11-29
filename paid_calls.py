@@ -5,23 +5,19 @@ same transaction that stores the result. A reservation left open (crash, ambiguo
 checks the provider's records. Only refusals the provider does not bill (429, 529, and 400 / 401 / 403) are closed as
 "not_billed"; 429 and 529 are retried.
 """
-import datetime
 import sqlite3
 import time
 from typing import Callable, TypeVar
 
 import anthropic
 
-DUBAI = datetime.timezone(datetime.timedelta(hours=4))
+from waves import now
+
 NOT_BILLED_STATUSES = {400, 401, 403, 429, 529}
 RETRIED_STATUSES = {429, 529}
 MAX_RETRIES = 3
 
 Result = TypeVar("Result")
-
-
-def now() -> str:
-    return datetime.datetime.now(DUBAI).isoformat()
 
 
 def reserve(connection: sqlite3.Connection, stage: str, job_id: str, redo_after: str | None = None) -> bool:

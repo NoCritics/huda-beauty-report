@@ -1,15 +1,14 @@
-"""Extract brands, claims and stance from each collected answer into data/runs.sqlite.
+"""Extract brands, claims and stance from each collected answer into the wave's database.
 
-    python extract.py --dry-run          # count answers to extract and estimate cost, no calls
-    python extract.py --budget 1         # extract every answer not yet extracted
-    python extract.py --budget 1 --only JOB_ID [JOB_ID ...]   # extract just these answers (a cost pilot)
+    python extract.py --wave 2 --dry-run          # count answers to extract and estimate cost, no calls
+    python extract.py --wave 2 --budget 1         # extract every answer not yet extracted
+    python extract.py --wave 2 --budget 1 --only JOB_ID [JOB_ID ...]   # extract just these answers (a cost pilot)
 
 One structured-output call per answer (claude-sonnet-5-5, a stronger model than the endpoints it reads), validated twice at the boundary: by the Pydantic schema,
 then by checks against the answer text itself (every claim span must appear verbatim, every brand must be named).
 An extraction that fails a check is stored with its errors and flagged, never silently repaired or re-sent.
 """
 import argparse
-import datetime
 import json
 import re
 import sqlite3
@@ -23,7 +22,7 @@ from pydantic import BaseModel, Field
 import paid_calls
 import freeze
 import waves
-from collect import DUBAI, QUESTIONS_PATH, read_key
+from collect import QUESTIONS_PATH, read_key
 
 EXTRACTION_MODEL = "claude-sonnet-5-5"
 INPUT_PRICE_PER_MILLION = 2.00
@@ -142,7 +141,7 @@ def extract_one(client: anthropic.Anthropic, connection: sqlite3.Connection, job
     with connection:
         connection.execute(
             "INSERT OR REPLACE INTO extractions VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-            (job_id, EXTRACTION_MODEL, datetime.datetime.now(DUBAI).isoformat(), int(not errors), json.dumps(errors),
+            (job_id, EXTRACTION_MODEL, waves.now(), int(not errors), json.dumps(errors),
              extraction.stance if extraction else None, extraction.control_response if extraction else None,
              response.to_json(), response.usage.input_tokens, response.usage.output_tokens, earlier + cost))
         connection.execute("DELETE FROM brand_mentions WHERE job_id = ?", (job_id,))
@@ -178,14 +177,16 @@ def main() -> None:
         f"SELECT a.job_id, j.prompt, j.question_type, j.question_id, a.text FROM answers a JOIN jobs j USING (job_id) LEFT JOIN extractions e USING (job_id)"
         f" WHERE j.wave = ? AND j.status IN ('done', 'incomplete') AND NOT ({skip_condition}) ORDER BY a.job_id", (args.wave,)).fetchall()
     if args.only:
-        todo = [row for row in todo if row[0] in set(args.only)]
+        only = set(args.only)
+        todo = [row for row in todo if row[0] in only]
     print(f"{len(todo)} answers to extract, rough cost estimate USD {len(todo) * ESTIMATED_COST_PER_ANSWER:.2f}")
     if args.dry_run:
         return
     if args.budget <= 0:
         sys.exit("Pass --budget in USD.")
 
-    judged = [row[0] for row in todo if connection.execute("SELECT 1 FROM verdict_calls WHERE job_id = ?", (row[0],)).fetchone()]
+    judged_jobs = {job_id for (job_id,) in connection.execute("SELECT job_id FROM verdict_calls")}
+    judged = [row[0] for row in todo if row[0] in judged_jobs]
     if judged:
         sys.exit(f"{len(judged)} of these answers are already judged; extracting them again would leave verdicts on old claims. Nothing was sent.")
     finished = dict(connection.execute("SELECT job_id, closed_at FROM paid_calls WHERE stage = 'extract' AND outcome = 'ok'")) \
@@ -194,8 +195,8 @@ def main() -> None:
     client = anthropic.Anthropic(api_key=read_key("ANTHROPIC_CONSOLE_API_KEY"), max_retries=0)
     spent = connection.execute("SELECT COALESCE(SUM(cost_usd_estimate), 0) FROM extractions").fetchone()[0]
     held = 0
+    worst_case_call = (12000 * INPUT_PRICE_PER_MILLION + MAX_OUTPUT_TOKENS * OUTPUT_PRICE_PER_MILLION) / 1e6
     for job_id, question, question_type, question_id, answer_text in todo:
-        worst_case_call = (12000 * INPUT_PRICE_PER_MILLION + MAX_OUTPUT_TOKENS * OUTPUT_PRICE_PER_MILLION) / 1e6
         if spent + worst_case_call > args.budget:
             sys.exit(f"Budget reached at USD {spent:.3f}; stopping.")
         cost = extract_one(client, connection, job_id, question, question_type, answer_text, finished.get(job_id), controls.get(question_id))

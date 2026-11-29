@@ -13,6 +13,7 @@ from unittest import mock
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 import check_facts  # noqa: E402  reason=path set up above so the test runs from any directory
+import waves  # noqa: E402  reason=same as above
 
 URL = "https://example.com/page"
 
@@ -67,6 +68,7 @@ class OwnCapture(unittest.TestCase):
     def test_empty_capture_list_fails(self):
         self.assertIsNotNone(check_facts.check_fact({"id": "F17", "source_type": "screenshot", "captures": []}, self.root, None, self.root))
 
+    @unittest.skipUnless((waves.wave(1).sources_directory / "screenshots").is_dir(), "the screenshots are not published")
     def test_wave_one_check_unchanged(self):
         with mock.patch.object(sys, "argv", ["check_facts.py", "--wave", "1"]), mock.patch("builtins.print") as printed:
             with self.assertRaises(SystemExit) as stopped:

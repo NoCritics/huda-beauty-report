@@ -1,7 +1,7 @@
-"""Check each extracted factual claim against facts.yaml and store a verdict per claim in data/runs.sqlite.
+"""Check each extracted factual claim against the wave's fact sheet and store a verdict per claim in the wave's database.
 
-    python verify.py --dry-run                         # count answers and claims to check, no calls
-    python verify.py --budget 5 [--only JOB_ID ...]    # one call per answer that has factual claims
+    python verify.py --wave 2 --dry-run                         # count answers and claims to check, no calls
+    python verify.py --wave 2 --budget 5 [--only JOB_ID ...]    # one call per answer that has factual claims
 
 One structured-output call per answer (claude-sonnet-5-5) sees the fact sheet and that answer's factual claims.
 Validated at the boundary: every claim gets exactly one verdict; a verdict other than unverifiable must cite fact ids
@@ -9,7 +9,6 @@ that exist and an evidence quote copied verbatim from a cited fact. A call that 
 Opinion claims are not checked; they are counted separately in analysis.sql.
 """
 import argparse
-import datetime
 import hashlib
 import json
 import re
@@ -25,7 +24,7 @@ from pydantic import BaseModel, Field
 import paid_calls
 import freeze
 import waves
-from collect import DUBAI, read_key
+from collect import read_key
 
 JUDGE_MODEL = "claude-sonnet-5-5"
 INPUT_PRICE_PER_MILLION = 2.00
@@ -133,19 +132,20 @@ def judge_one(client: anthropic.Anthropic, connection: sqlite3.Connection, syste
             + (usage.cache_read_input_tokens or 0) * CACHE_READ_PRICE_PER_MILLION
             + (usage.cache_creation_input_tokens or 0) * CACHE_WRITE_PRICE_PER_MILLION) / 1e6
     result = response.parsed_output
+    claim_indexes = [index for index, _, _ in claims]
     errors = (["no parsed output: stop_reason " + str(response.stop_reason)] if result is None
-              else check_verdicts(result, [index for index, _, _ in claims], sheet))
+              else check_verdicts(result, claim_indexes, sheet))
     with connection:
         connection.execute("INSERT OR REPLACE INTO verdict_calls VALUES (?,?,?,?,?,?,?,?,?,?)",
-                           (job_id, JUDGE_MODEL, facts_sha256, datetime.datetime.now(DUBAI).isoformat(), int(not errors),
+                           (job_id, JUDGE_MODEL, facts_sha256, waves.now(), int(not errors),
                             json.dumps(errors), response.to_json(), usage.input_tokens, usage.output_tokens, cost))
-        connection.execute("INSERT INTO verdict_spend VALUES (?,?,?)", (job_id, datetime.datetime.now(DUBAI).isoformat(), cost))
+        connection.execute("INSERT INTO verdict_spend VALUES (?,?,?)", (job_id, waves.now(), cost))
         connection.execute("DELETE FROM verdicts WHERE job_id = ?", (job_id,))
         if result:
             connection.executemany("INSERT OR REPLACE INTO verdicts VALUES (?,?,?,?,?,?)",
                                    [(job_id, verdict.claim_index, verdict.verdict, json.dumps(verdict.fact_ids),
                                      verdict.evidence_quote, verdict.reason) for verdict in result.verdicts
-                                    if verdict.claim_index in {index for index, _, _ in claims}])
+                                    if verdict.claim_index in claim_indexes])
         paid_calls.close(connection, "judge", job_id, "ok")
     print(f"{'ok' if not errors else 'FLAGGED'}  {job_id}")
     return cost
@@ -176,9 +176,10 @@ def main() -> None:
         " JOIN extractions e USING (job_id)"
         f" LEFT JOIN verdict_calls v USING (job_id) WHERE j.wave = ? AND c.kind = 'fact' AND e.valid = 1 AND NOT ({skip_condition})"
         " ORDER BY c.job_id, c.claim_index", (args.wave,)).fetchall()
+    only = set(args.only or [])
     todo: dict[str, tuple[str, list]] = {}
     for job_id, question, index, span, claim in rows:
-        if args.only and job_id not in args.only:
+        if only and job_id not in only:
             continue
         todo.setdefault(job_id, (question, []))[1].append((index, span, claim))
     claim_count = sum(len(claims) for _, claims in todo.values())

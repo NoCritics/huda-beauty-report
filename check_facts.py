@@ -20,8 +20,12 @@ def normalise(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def capture_results(path: Path) -> list[dict]:
+    return json.loads(path.read_text(encoding="utf-8")).get("results", [])
+
+
 def capture_text(path: Path, url: str) -> str | None:
-    for result in json.loads(path.read_text(encoding="utf-8")).get("results", []):
+    for result in capture_results(path):
         if result["url"] == url:
             return normalise(result.get("text") or "")
     return None
@@ -73,10 +77,8 @@ def main() -> None:
 
     legacy_sources = None
     if args.wave == 1:
-        legacy_sources = {}
-        for path in selected.sources_directory.glob("*.json"):
-            for result in json.loads(path.read_text(encoding="utf-8")).get("results", []):
-                legacy_sources[result["url"]] = normalise(result.get("text") or "")
+        legacy_sources = {result["url"]: normalise(result.get("text") or "")
+                          for path in selected.sources_directory.glob("*.json") for result in capture_results(path)}
 
     facts = yaml.safe_load(selected.facts.read_text(encoding="utf-8"))["facts"]
     failures = 0

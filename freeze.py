@@ -7,7 +7,6 @@ and stops, naming the files, if any frozen file differs from its hash. check_fac
 freeze and writes nothing.
 """
 import argparse
-import datetime
 import hashlib
 import json
 import sys
@@ -27,7 +26,7 @@ def file_hash(name: str) -> str:
 
 
 def write_manifest(wave_number: int) -> dict:
-    manifest = {"wave": wave_number, "frozen_at": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=4))).isoformat(),
+    manifest = {"wave": wave_number, "frozen_at": waves.now(),
                 "files": {name: file_hash(name) for name in FROZEN_FILES}}
     waves.wave(wave_number).freeze_manifest.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     return manifest

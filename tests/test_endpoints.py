@@ -6,7 +6,6 @@ import asyncio
 import datetime
 import hashlib
 import json
-import sqlite3
 import sys
 import tempfile
 import unittest
@@ -85,7 +84,7 @@ class PilotGate(unittest.TestCase):
 
     def fill_pilot(self, done: int, digest: str, started_at: str | None = None, answers: bool = True, search_errors: int = 0):
         connection = waves.connect(2, write=True, pilot=True)
-        started_at = started_at or datetime.datetime.now(collect.DUBAI).isoformat()
+        started_at = started_at or datetime.datetime.now(waves.DUBAI).isoformat()
         connection.execute("INSERT INTO runs VALUES ('pilot', ?, 2, '1.0', 'sha', 'prompt', ?)",
                            (started_at, json.dumps({"freeze_manifest_sha256": digest})))
         for position, job in enumerate(self.pilot_jobs):
@@ -126,12 +125,12 @@ class PilotGate(unittest.TestCase):
         self.assertTrue(collect.pilot_problems(2))
 
     def test_yesterdays_pilot_blocks_a_new_run(self):
-        yesterday = (datetime.datetime.now(collect.DUBAI) - datetime.timedelta(days=1)).isoformat()
+        yesterday = (datetime.datetime.now(waves.DUBAI) - datetime.timedelta(days=1)).isoformat()
         self.fill_pilot(done=9, digest=self.digest, started_at=yesterday)
         self.assertTrue(collect.pilot_problems(2))
 
     def test_resume_next_day_keeps_the_gate_open(self):
-        yesterday = (datetime.datetime.now(collect.DUBAI) - datetime.timedelta(days=1)).isoformat()
+        yesterday = (datetime.datetime.now(waves.DUBAI) - datetime.timedelta(days=1)).isoformat()
         self.fill_pilot(done=9, digest=self.digest, started_at=yesterday)
         main = waves.connect(2, write=True)
         main.execute("INSERT INTO runs VALUES ('w2-main', ?, 2, '1.0', 'sha', 'prompt', '{}')", (yesterday,))

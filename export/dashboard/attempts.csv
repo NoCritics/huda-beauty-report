@@ -1,5 +1,0 @@
-endpoint,outcome,attempts
-anthropic,ok,70
-google,ok,70
-openai,ok,70
-openai,rate_limited,126

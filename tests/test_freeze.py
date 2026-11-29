@@ -16,7 +16,6 @@ sys.path.insert(0, str(ROOT))
 import adjudicate  # noqa: E402  reason=path set up above so the test runs from any directory
 import canonicalise  # noqa: E402  reason=same as above
 import check_facts  # noqa: E402  reason=same as above
-import dashboard_export  # noqa: E402  reason=same as above
 import collect  # noqa: E402  reason=same as above
 import extract  # noqa: E402  reason=same as above
 import freeze  # noqa: E402  reason=same as above
@@ -35,7 +34,7 @@ class Freeze(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         temporary = Path(self.directory.name)
         self.wave = replace(waves.wave(2), database=temporary / "wave2.sqlite", freeze_manifest=temporary / "freeze.json",
-                            labels_directory=temporary / "labels", export_directory=temporary / "export")
+                            labels_directory=temporary / "labels")
         self.patch = mock.patch.dict(waves.WAVES, {2: self.wave})
         self.patch.start()
 
@@ -72,7 +71,6 @@ class Freeze(unittest.TestCase):
             "adjudicate": (adjudicate.main, ["adjudicate.py", "--wave", "2"]),
             "run_analysis": (run_analysis.main, ["run_analysis.py", "--wave", "2"]),
             "check_facts": (check_facts.main, ["check_facts.py", "--wave", "2"]),
-            "dashboard_export": (dashboard_export.main, ["dashboard_export.py", "--wave", "2"]),
         }
         for name, (run, argv) in stages.items():
             with self.subTest(name), mock.patch.object(sys, "argv", argv), \
@@ -84,7 +82,6 @@ class Freeze(unittest.TestCase):
                 self.assertIn("facts-v2.yaml", str(stopped.exception.code))
         self.assertFalse(self.wave.database.exists())
         self.assertFalse(self.wave.labels_directory.exists())
-        self.assertFalse(self.wave.export_directory.exists())
 
 
 if __name__ == "__main__":
