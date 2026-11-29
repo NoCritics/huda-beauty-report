@@ -1,0 +1,10 @@
+210 jobs planned, rough cost estimate USD 12.98
+  openai: 70
+  google: 70
+  anthropic: 70
+1 jobs to run, 209 finished or held
+rate_limited  claims:B10:en:openai:w1:r3  http=429  -> pending
+rate_limited  claims:B10:en:openai:w1:r3  http=429  -> pending
+done  claims:B10:en:openai:w1:r3  searches=3  12s
+round 3 finished, committed spend USD 10.04 of 14.00
+job status: {'done': 210}

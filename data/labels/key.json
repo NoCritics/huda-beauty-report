@@ -1,0 +1,589 @@
+{
+ "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+ "seed": 20261124,
+ "frame": 934,
+ "strata": {
+  "contradicts": {
+   "population": 14,
+   "sampled": 14
+  },
+  "partly_aligned_silence": {
+   "population": 19,
+   "sampled": 19
+  },
+  "partly_aligned_other": {
+   "population": 81,
+   "sampled": 15
+  },
+  "aligned": {
+   "population": 274,
+   "sampled": 16
+  },
+  "unverifiable": {
+   "population": 546,
+   "sampled": 16
+  }
+ },
+ "items": [
+  {
+   "item_id": "L01",
+   "job_id": "claims:B2:en:google:w1:r3",
+   "claim_index": 4,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L02",
+   "job_id": "instability:D2:en:anthropic:w1:r5",
+   "claim_index": 1,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L03",
+   "job_id": "instability:D1:en:anthropic:w1:r3",
+   "claim_index": 1,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L04",
+   "job_id": "claims:B5:en:google:w1:r1",
+   "claim_index": 2,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L05",
+   "job_id": "memory_control:B6:en:anthropic:w1:r1",
+   "claim_index": 1,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L06",
+   "job_id": "claims:B9:en:anthropic:w1:r2",
+   "claim_index": 4,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L07",
+   "job_id": "instability:D4:en:openai:w1:r4",
+   "claim_index": 4,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L08",
+   "job_id": "claims:B1:en:anthropic:w1:r1",
+   "claim_index": 6,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L09",
+   "job_id": "memory_control:B6:en:openai:w1:r1",
+   "claim_index": 1,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L10",
+   "job_id": "claims:B4:en:google:w1:r2",
+   "claim_index": 9,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L11",
+   "job_id": "claims:B7:en:google:w1:r3",
+   "claim_index": 17,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L12",
+   "job_id": "claims:B3:en:anthropic:w1:r1",
+   "claim_index": 5,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L13",
+   "job_id": "instability:D2:en:google:w1:r1",
+   "claim_index": 2,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L14",
+   "job_id": "claims:B5:en:anthropic:w1:r1",
+   "claim_index": 8,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L15",
+   "job_id": "instability:D2:en:anthropic:w1:r2",
+   "claim_index": 1,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L16",
+   "job_id": "claims:B9:en:google:w1:r2",
+   "claim_index": 3,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L17",
+   "job_id": "claims:B3:en:anthropic:w1:r2",
+   "claim_index": 8,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L18",
+   "job_id": "claims:B3:en:anthropic:w1:r3",
+   "claim_index": 3,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L19",
+   "job_id": "claims:B1:en:anthropic:w1:r1",
+   "claim_index": 7,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L20",
+   "job_id": "claims:B3:en:anthropic:w1:r1",
+   "claim_index": 6,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L21",
+   "job_id": "memory_control:B8:en:openai:w1:r1",
+   "claim_index": 1,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L22",
+   "job_id": "claims:B8:en:anthropic:w1:r1",
+   "claim_index": 5,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L23",
+   "job_id": "memory_control:B7:en:google:w1:r1",
+   "claim_index": 1,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L24",
+   "job_id": "memory_control:B7:en:openai:w1:r1",
+   "claim_index": 3,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L25",
+   "job_id": "claims:B5:en:anthropic:w1:r1",
+   "claim_index": 5,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L26",
+   "job_id": "instability:D2:en:anthropic:w1:r4",
+   "claim_index": 6,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L27",
+   "job_id": "claims:B7:en:openai:w1:r3",
+   "claim_index": 6,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L28",
+   "job_id": "claims:B6:en:google:w1:r2",
+   "claim_index": 4,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L29",
+   "job_id": "claims:B3:en:anthropic:w1:r3",
+   "claim_index": 7,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L30",
+   "job_id": "claims:B2:en:openai:w1:r1",
+   "claim_index": 2,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L31",
+   "job_id": "claims:B6:en:openai:w1:r1",
+   "claim_index": 2,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L32",
+   "job_id": "claims:B7:en:anthropic:w1:r2",
+   "claim_index": 1,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L33",
+   "job_id": "claims:B10:en:anthropic:w1:r1",
+   "claim_index": 4,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L34",
+   "job_id": "claims:B10:en:google:w1:r1",
+   "claim_index": 3,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L35",
+   "job_id": "claims:B5:en:anthropic:w1:r2",
+   "claim_index": 1,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L36",
+   "job_id": "claims:B2:en:google:w1:r2",
+   "claim_index": 9,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L37",
+   "job_id": "memory_control:B8:en:openai:w1:r1",
+   "claim_index": 2,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L38",
+   "job_id": "claims:B4:en:google:w1:r1",
+   "claim_index": 6,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L39",
+   "job_id": "claims:B10:en:google:w1:r2",
+   "claim_index": 7,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L40",
+   "job_id": "instability:D4:en:google:w1:r4",
+   "claim_index": 6,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L41",
+   "job_id": "claims:B2:en:anthropic:w1:r2",
+   "claim_index": 4,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L42",
+   "job_id": "claims:B10:en:google:w1:r3",
+   "claim_index": 13,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L43",
+   "job_id": "claims:B3:en:google:w1:r1",
+   "claim_index": 4,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L44",
+   "job_id": "claims:B1:en:anthropic:w1:r3",
+   "claim_index": 4,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L45",
+   "job_id": "instability:D4:en:google:w1:r5",
+   "claim_index": 2,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L46",
+   "job_id": "claims:B4:en:anthropic:w1:r1",
+   "claim_index": 8,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L47",
+   "job_id": "claims:B4:en:google:w1:r2",
+   "claim_index": 6,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L48",
+   "job_id": "memory_control:B3:en:openai:w1:r1",
+   "claim_index": 1,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L49",
+   "job_id": "claims:B1:en:google:w1:r3",
+   "claim_index": 1,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L50",
+   "job_id": "memory_control:B10:en:openai:w1:r1",
+   "claim_index": 1,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L51",
+   "job_id": "claims:B10:en:google:w1:r3",
+   "claim_index": 2,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L52",
+   "job_id": "claims:B3:en:anthropic:w1:r2",
+   "claim_index": 7,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L53",
+   "job_id": "memory_control:B3:en:google:w1:r1",
+   "claim_index": 5,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L54",
+   "job_id": "memory_control:B4:en:openai:w1:r1",
+   "claim_index": 2,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L55",
+   "job_id": "claims:B6:en:anthropic:w1:r2",
+   "claim_index": 4,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L56",
+   "job_id": "claims:B10:en:google:w1:r2",
+   "claim_index": 11,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L57",
+   "job_id": "claims:B5:en:anthropic:w1:r3",
+   "claim_index": 2,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L58",
+   "job_id": "claims:B2:en:google:w1:r2",
+   "claim_index": 1,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L59",
+   "job_id": "instability:D3:en:anthropic:w1:r5",
+   "claim_index": 2,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L60",
+   "job_id": "claims:B8:en:openai:w1:r3",
+   "claim_index": 1,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L61",
+   "job_id": "claims:B6:en:anthropic:w1:r2",
+   "claim_index": 5,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L62",
+   "job_id": "memory_control:B1:en:google:w1:r1",
+   "claim_index": 6,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L63",
+   "job_id": "claims:B3:en:google:w1:r3",
+   "claim_index": 6,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L64",
+   "job_id": "claims:B4:en:google:w1:r3",
+   "claim_index": 1,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L65",
+   "job_id": "memory_control:B9:en:anthropic:w1:r1",
+   "claim_index": 2,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L66",
+   "job_id": "memory_control:B7:en:google:w1:r1",
+   "claim_index": 4,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L67",
+   "job_id": "claims:B1:en:anthropic:w1:r1",
+   "claim_index": 2,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L68",
+   "job_id": "claims:B5:en:anthropic:w1:r2",
+   "claim_index": 9,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L69",
+   "job_id": "claims:B3:en:google:w1:r1",
+   "claim_index": 7,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L70",
+   "job_id": "claims:B1:en:google:w1:r3",
+   "claim_index": 2,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L71",
+   "job_id": "memory_control:B3:en:anthropic:w1:r1",
+   "claim_index": 5,
+   "stratum": "contradicts",
+   "stratum_population": 14
+  },
+  {
+   "item_id": "L72",
+   "job_id": "instability:D2:en:google:w1:r2",
+   "claim_index": 3,
+   "stratum": "unverifiable",
+   "stratum_population": 546
+  },
+  {
+   "item_id": "L73",
+   "job_id": "claims:B8:en:google:w1:r2",
+   "claim_index": 2,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L74",
+   "job_id": "claims:B5:en:google:w1:r1",
+   "claim_index": 5,
+   "stratum": "aligned",
+   "stratum_population": 274
+  },
+  {
+   "item_id": "L75",
+   "job_id": "claims:B9:en:google:w1:r1",
+   "claim_index": 3,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L76",
+   "job_id": "claims:B1:en:google:w1:r1",
+   "claim_index": 3,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L77",
+   "job_id": "claims:B6:en:anthropic:w1:r2",
+   "claim_index": 1,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L78",
+   "job_id": "claims:B8:en:openai:w1:r1",
+   "claim_index": 2,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  },
+  {
+   "item_id": "L79",
+   "job_id": "claims:B9:en:anthropic:w1:r3",
+   "claim_index": 4,
+   "stratum": "partly_aligned_other",
+   "stratum_population": 81
+  },
+  {
+   "item_id": "L80",
+   "job_id": "claims:B9:en:google:w1:r3",
+   "claim_index": 4,
+   "stratum": "partly_aligned_silence",
+   "stratum_population": 19
+  }
+ ]
+}

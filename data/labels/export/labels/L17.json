@@ -1,0 +1,11 @@
+{
+  "extraction": "yes",
+  "fact_ids": [
+    "F01",
+    "F02"
+  ],
+  "labelled_at": "2026-11-24T16:27:32.527Z",
+  "note": "sheet says it has already fully bought it back in 2025, the answer/claim uses future tense.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+}

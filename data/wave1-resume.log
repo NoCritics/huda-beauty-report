@@ -1,0 +1,37 @@
+210 jobs planned, rough cost estimate USD 12.98
+  openai: 70
+  google: 70
+  anthropic: 70
+11 jobs to run, 199 finished or held
+done  claims:B10:en:openai:w1:r1  searches=3  15s
+round 1 finished, committed spend USD 9.82 of 14.00
+rate_limited  instability:D3:en:openai:w1:r2  http=429  -> pending
+done  claims:B6:en:openai:w1:r2  searches=2  5s
+rate_limited  claims:B3:en:openai:w1:r2  http=429  -> pending
+done  claims:B3:en:openai:w1:r2  searches=1  4s
+rate_limited  instability:D3:en:openai:w1:r2  http=429  -> pending
+rate_limited  instability:D4:en:openai:w1:r2  http=429  -> pending
+rate_limited  instability:D3:en:openai:w1:r2  http=429  -> pending
+done  instability:D4:en:openai:w1:r2  searches=2  12s
+done  instability:D3:en:openai:w1:r2  searches=2  16s
+round 2 finished, committed spend USD 9.90 of 14.00
+rate_limited  instability:D3:en:openai:w1:r3  http=429  -> pending
+rate_limited  claims:B10:en:openai:w1:r3  http=429  -> pending
+rate_limited  instability:D3:en:openai:w1:r3  http=429  -> pending
+rate_limited  claims:B10:en:openai:w1:r3  http=429  -> pending
+rate_limited  instability:D3:en:openai:w1:r3  http=429  -> pending
+rate_limited  claims:B10:en:openai:w1:r3  http=429  -> pending
+rate_limited  claims:B10:en:openai:w1:r3  http=429  -> pending
+done  instability:D3:en:openai:w1:r3  searches=2  14s
+rate_limited  claims:B1:en:openai:w1:r3  http=429  -> pending
+done  claims:B1:en:openai:w1:r3  searches=1  4s
+gave up  claims:B10:en:openai:w1:r3  after 4 refused attempts, left pending
+round 3 finished, committed spend USD 9.93 of 14.00
+done  instability:D2:en:openai:w1:r4  searches=2  13s
+round 4 finished, committed spend USD 9.95 of 14.00
+rate_limited  instability:D3:en:openai:w1:r5  http=429  -> pending
+done  instability:D2:en:openai:w1:r5  searches=2  13s
+rate_limited  instability:D3:en:openai:w1:r5  http=429  -> pending
+done  instability:D3:en:openai:w1:r5  searches=3  15s
+round 5 finished, committed spend USD 10.01 of 14.00
+job status: {'done': 209, 'pending': 1}

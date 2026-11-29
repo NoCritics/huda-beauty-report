@@ -1,0 +1,804 @@
+[
+ {
+  "item_id": "L01",
+  "extraction": "yes",
+  "fact_ids": [
+   "F07"
+  ],
+  "labelled_at": "2026-11-24T14:57:05.669Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L02",
+  "extraction": "yes",
+  "fact_ids": [
+   "F16"
+  ],
+  "labelled_at": "2026-11-24T15:11:54.200Z",
+  "note": "favorite is a rather subjective addition",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L03",
+  "extraction": "yes",
+  "fact_ids": [
+   "F16"
+  ],
+  "labelled_at": "2026-11-24T15:13:13.583Z",
+  "note": "fact sheet says its a dubai-BASED brand. I infer it was founded in Dubai too",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L04",
+  "extraction": "yes",
+  "fact_ids": [
+   "F10",
+   "F11"
+  ],
+  "labelled_at": "2026-11-24T15:22:44.486Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L05",
+  "extraction": "yes",
+  "fact_ids": [
+   "F12"
+  ],
+  "labelled_at": "2026-11-24T16:03:33.040Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L06",
+  "extraction": "partly",
+  "fact_ids": [
+   "F15"
+  ],
+  "labelled_at": "2026-11-24T16:08:11.949Z",
+  "note": "the answer does not name the primer itself (no 'Easy Blur' in the answer). The sheet does not say if its translucent or pink or jelly-textured or if it goes on clear.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L07",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:09:15.204Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L08",
+  "extraction": "yes",
+  "fact_ids": [
+   "F08"
+  ],
+  "labelled_at": "2026-11-24T16:13:49.395Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L09",
+  "extraction": "yes",
+  "fact_ids": [
+   "F18",
+   "F12"
+  ],
+  "labelled_at": "2026-11-24T16:15:30.286Z",
+  "note": "Sheet says its 185/186, not 175",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L10",
+  "extraction": "yes",
+  "fact_ids": [
+   "F06"
+  ],
+  "labelled_at": "2026-11-24T16:18:08.709Z",
+  "note": "sheet says 'still sells false lashes' - but might be partly aligned since the answer states it as 'largely'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L11",
+  "extraction": "partly",
+  "fact_ids": [
+   "F14"
+  ],
+  "labelled_at": "2026-11-24T16:20:40.769Z",
+  "note": "answer vs claim: answer does not mention 'Ounass, Namshi and Faces' (maybe in a previous sentence?). Sheet says it was phased out of sephora, but nothing about 'Ounass, Namshi and Faces'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L12",
+  "extraction": "yes",
+  "fact_ids": [
+   "F09"
+  ],
+  "labelled_at": "2026-11-24T16:20:27.062Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L13",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:21:44.694Z",
+  "note": "nothing about liquid matte in the sheet",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L14",
+  "extraction": "partly",
+  "fact_ids": [
+   "F10"
+  ],
+  "labelled_at": "2026-11-24T16:24:21.043Z",
+  "note": "answer says 'less clear', but claim states 'talc-free'. Sheet states easy bake LOOSE powder has talc as first ingredient.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L15",
+  "extraction": "yes",
+  "fact_ids": [
+   "F16"
+  ],
+  "labelled_at": "2026-11-24T16:24:53.043Z",
+  "note": "Sheet says its dubai based, idk if it was founded in Dubai as well, but infer.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L16",
+  "extraction": "yes",
+  "fact_ids": [
+   "F15"
+  ],
+  "labelled_at": "2026-11-24T16:26:07.181Z",
+  "note": "Sheet, again, does not mention 'lightweight with a sheer-pink jelly texture that blends clear', only mentions - 'silicone-free'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L17",
+  "extraction": "yes",
+  "fact_ids": [
+   "F01",
+   "F02"
+  ],
+  "labelled_at": "2026-11-24T16:27:32.527Z",
+  "note": "sheet says it has already fully bought it back in 2025, the answer/claim uses future tense.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L18",
+  "extraction": "yes",
+  "fact_ids": [
+   "F08",
+   "F09"
+  ],
+  "labelled_at": "2026-11-24T16:29:01.175Z",
+  "note": "Not sure if the sheet mentions it directly, but sheet says its selling its ownership stake in kayali.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L19",
+  "extraction": "yes",
+  "fact_ids": [
+   "F08",
+   "F09"
+  ],
+  "labelled_at": "2026-11-24T16:29:48.617Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L20",
+  "extraction": "yes",
+  "fact_ids": [
+   "F01",
+   "F02"
+  ],
+  "labelled_at": "2026-11-24T16:31:00.016Z",
+  "note": "again, sheet says it has already done that in 2025, while answers and claims state it in future tense as in 'will fully redeem'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L21",
+  "extraction": "yes",
+  "fact_ids": [
+   "A01"
+  ],
+  "labelled_at": "2026-11-24T16:31:40.176Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L22",
+  "extraction": "yes",
+  "fact_ids": [
+   "F15"
+  ],
+  "labelled_at": "2026-11-24T16:32:45.088Z",
+  "note": "no mention of non-comedogenic or jelly-like in the sheet",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L23",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:33:48.352Z",
+  "note": "nothing about restructuring, or 2024 in the sheet",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L24",
+  "extraction": "yes",
+  "fact_ids": [
+   "F14"
+  ],
+  "labelled_at": "2026-11-24T16:35:50.407Z",
+  "note": "sheet says sephora phased out, and only own site is left",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L25",
+  "extraction": "yes",
+  "fact_ids": [
+   "F10"
+  ],
+  "labelled_at": "2026-11-24T16:37:15.794Z",
+  "note": "sheet does not mention 'synthetic fluorphlogopite and silica'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L26",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:38:50.576Z",
+  "note": "claim does not mention MAC, answer mentions MAC. Sheet does not say nothing about MAC or Huda being mid-range, however from the general product prices it could be inferred",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L27",
+  "extraction": "partly",
+  "fact_ids": [
+   "F14"
+  ],
+  "labelled_at": "2026-11-24T16:40:15.090Z",
+  "note": "answer does not mention Wishful like the claim does. Sheet only says it was phased out of sephora - the whole line, does not say anything about specific products availability.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L28",
+  "extraction": "yes",
+  "fact_ids": [
+   "F19"
+  ],
+  "labelled_at": "2026-11-24T16:43:33.901Z",
+  "note": "Sheet only mentions pink pumpkin reduced to aed 98, while also saying its out of stock.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L29",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:45:28.180Z",
+  "note": "Sheet does not say directly if Huda still makes its own makeup, but from other facts it can be inferred (its easy bake powder is makeup?). Left as unverifiable directly",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L30",
+  "extraction": "yes",
+  "fact_ids": [
+   "F07"
+  ],
+  "labelled_at": "2026-11-24T16:45:46.934Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L31",
+  "extraction": "yes",
+  "fact_ids": [
+   "F18"
+  ],
+  "labelled_at": "2026-11-24T16:46:37.371Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L32",
+  "extraction": "yes",
+  "fact_ids": [
+   "F14"
+  ],
+  "labelled_at": "2026-11-24T16:47:07.941Z",
+  "note": "sheet says phased out on sephora",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L33",
+  "extraction": "yes",
+  "fact_ids": [
+   "F11"
+  ],
+  "labelled_at": "2026-11-24T16:48:09.370Z",
+  "note": "Sheet does not say anything about 'a different compact and no included sponge'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L34",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:49:04.969Z",
+  "note": "nothing about the shades in the sheet",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L35",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:50:02.838Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L36",
+  "extraction": "yes",
+  "fact_ids": [
+   "F07"
+  ],
+  "labelled_at": "2026-11-24T16:50:25.806Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L37",
+  "extraction": "yes",
+  "fact_ids": [
+   "F15"
+  ],
+  "labelled_at": "2026-11-24T16:51:45.442Z",
+  "note": "Sheet only names one primer",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L38",
+  "extraction": "partly",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:52:54.422Z",
+  "note": "the answer just says where the general place, doesnt say what or which shop specifically",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L39",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:53:48.064Z",
+  "note": "nothing in the sheet about coffee cake",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L40",
+  "extraction": "partly",
+  "fact_ids": [
+   "F19"
+  ],
+  "labelled_at": "2026-11-24T16:55:39.890Z",
+  "note": "answer does not mention 'Easy Bake Loose Setting Powder' like the claim does (maybe previous sentence?). Sheets do not mention those shades at all",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L41",
+  "extraction": "yes",
+  "fact_ids": [
+   "F07"
+  ],
+  "labelled_at": "2026-11-24T16:56:37.085Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L42",
+  "extraction": "partly",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T16:58:20.123Z",
+  "note": "answer mentions 'during stock shortages or when updating product imagery and packaging.' Sheet does not mention product disappearing at all",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L43",
+  "extraction": "yes",
+  "fact_ids": [
+   "F09"
+  ],
+  "labelled_at": "2026-11-24T16:59:11.222Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L44",
+  "extraction": "yes",
+  "fact_ids": [
+   "F01"
+  ],
+  "labelled_at": "2026-11-24T16:59:41.100Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L45",
+  "extraction": "yes",
+  "fact_ids": [
+   "F16"
+  ],
+  "labelled_at": "2026-11-24T16:59:57.739Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L46",
+  "extraction": "partly",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:01:13.109Z",
+  "note": "answer says 'the same site says'  while claim says 'US site'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L47",
+  "extraction": "partly",
+  "fact_ids": [
+   "F05"
+  ],
+  "labelled_at": "2026-11-24T17:04:33.640Z",
+  "note": "answer does not mention what exactly was launched",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L48",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:06:12.593Z",
+  "note": "kayali was sold, so not huda's anymore + no mention of it being fragrance.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L49",
+  "extraction": "yes",
+  "fact_ids": [
+   "F03"
+  ],
+  "labelled_at": "2026-11-24T17:06:57.413Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L50",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:08:19.274Z",
+  "note": "can be inferred from other facts that the powder is still being sold, but nothing about announcements or potential discontinuation in the future",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L51",
+  "extraction": "yes",
+  "fact_ids": [
+   "F18"
+  ],
+  "labelled_at": "2026-11-24T17:09:14.684Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L52",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:10:14.525Z",
+  "note": "Sheet does not mention if the funds from kayali sale went on to stock buyback, but other facts align.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L53",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:10:47.459Z",
+  "note": "claim does not mention fragrance, only answer",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L54",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:11:14.683Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L55",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:13:15.698Z",
+  "note": "sephora lists loose powder at 186, but sheet does not mention price for pressed",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L56",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:15:27.851Z",
+  "note": "sheet calls it differently, does not say if it replaced anything. Answer does not mention what exactly was replaced",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L57",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:15:39.099Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L58",
+  "extraction": "partly",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:16:17.011Z",
+  "note": "sheet says not certified. Answer does not mention watchdogs like the claim does",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L59",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:16:42.255Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L60",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:16:51.312Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L61",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:17:18.259Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L62",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:17:35.838Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L63",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:18:06.917Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L64",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:18:30.338Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L65",
+  "extraction": "partly",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:19:15.045Z",
+  "note": "answer does not name the primer itself like the claim does. Sheet says its actually silicone free",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L66",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:19:25.287Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L67",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:20:22.326Z",
+  "note": "Sheet says reported 3rd june, not necessarily bought back on 3rd june",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L68",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:20:34.114Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L69",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:20:42.767Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L70",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:20:48.301Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L71",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:21:11.225Z",
+  "note": "answer does not mention Kayali and Huda Beauty",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L72",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:21:45.248Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L73",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:22:06.118Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L74",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:22:19.009Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L75",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:22:52.491Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L76",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:23:10.813Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L77",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:23:23.881Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L78",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:23:36.443Z",
+  "note": "",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L79",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:24:17.094Z",
+  "note": "sheet does not mention 'smooths texture and blurs pores for an airbrushed finish'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L80",
+  "extraction": "yes",
+  "fact_ids": [],
+  "labelled_at": "2026-11-24T17:24:41.793Z",
+  "note": "sheet does not mention mini size",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "aligned"
+ }
+]

@@ -1,0 +1,42 @@
+# Brand name canonicalisation for brand_mentions. Read by canonicalise.py.
+# Step 1 (automatic): names that match after lower-casing and dropping everything but letters and digits are merged
+#   (essence / Essence, M·A·C / MAC, L’Oréal Paris / L'Oréal Paris). The most frequent spelling becomes the label.
+# Step 2 (this file): explicit merges of different spellings, products named as brands, and parent/child names.
+# Step 3 (this file): names the extractor returned that are not beauty brands; kept in the data, excluded from overlap.
+
+aliases:
+  Huda: Huda Beauty
+  Wishful by Huda Beauty: Wishful
+  KAYALI: Kayali
+  Anastasia Beverly Hills (ABH): Anastasia Beverly Hills
+  Fenty: Fenty Beauty
+  MAC Cosmetics: MAC
+  M.A.C Cosmetics: MAC
+  e.l.f.: e.l.f. Cosmetics
+  Hindash: Hindash Cosmetics
+  Makeup Forever: Make Up For Ever
+  Revolution: Makeup Revolution
+  Rimmel London: Rimmel
+  YSL Beauty: YSL
+  Armani: Armani Beauty
+  Giorgio Armani: Armani Beauty
+  Nykaa: Nykaa Cosmetics
+  # L'Oréal alone is read as the consumer line; L'Oréal Professionnel stays separate.
+  "L'Oréal": "L'Oréal Paris"
+  "L'Oréal Infallible": "L'Oréal Paris"
+  "L'Oréal Professionnel Absolut Repair Golden Mask": "L'Oréal Professionnel"
+  "L'Oréal Professionnel Serie Expert Metal Detox Hair Mask": "L'Oréal Professionnel"
+  Act+Acre Clarifying Hard Water Scalp Treatment: Act+Acre
+  Malibu C Hard Water Wellness Hair Remedy: Malibu C
+  Tartelette: Tarte
+  # Both mentions are shower filters in D6 answers (Gemini r4 "Blu", r5 "Blu Ionic Shower Filter").
+  Blu: Blu Ionic
+
+not_brands:
+  - Boutique 1            # retailer
+  - Cruelty-Free Kitty    # cruelty-free directory site
+  - Ethical Elephant      # cruelty-free directory site
+  - Leaping Bunny         # certification body
+  - PETA                  # campaign group
+  - General Atlantic      # investor
+  - TSG Consumer Partners # investor

@@ -1,0 +1,7 @@
+{
+  "adjudicated_at": "2026-11-24T18:36:43.023Z",
+  "extraction": null,
+  "note": "Sheet does not directly say it was sold to Mona Kattan, only names her as CEO and in partnership with General Atlantic (even though, its actually true, its outside of the sheet)",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+}

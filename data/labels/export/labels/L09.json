@@ -1,0 +1,11 @@
+{
+  "extraction": "yes",
+  "fact_ids": [
+    "F18",
+    "F12"
+  ],
+  "labelled_at": "2026-11-24T16:15:30.286Z",
+  "note": "Sheet says its 185/186, not 175",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+}

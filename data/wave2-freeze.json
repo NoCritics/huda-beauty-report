@@ -1,0 +1,27 @@
+{
+ "wave": 2,
+ "frozen_at": "2026-11-27T02:37:46.740856+04:00",
+ "files": {
+  "questions.yaml": "12266eb3296dc02c68d7cd028566ec155aef5fd9056f040394a7374918199779",
+  "facts-v2.yaml": "e28d9141596509de7df00f7ade1ae8d0b84646a9d4d97f2ec9bb51cc38e7dbc2",
+  "brand_aliases.yaml": "37f5a2ea078d4f0400d4aafc58fe8dc2e42c9c79c46186e4f4610c21d75171f0",
+  "analysis.sql": "da0e35bf30289a56fa57f69561c9ad14f1a45af7a29b0ddbe53ffd933d2287c6",
+  "schema.sql": "a881d76a8ca93de15f43bab6f03c09b2d87479bdabda70e2d268332c7a6f495e",
+  "waves.py": "b335cdbc3558b844e9b5f3b97d05533dab35325c7b83d56bf5a99da374f627ba",
+  "paid_calls.py": "517101c4e13dbc7e13478392b673df16f9634c25e3a12393fbdc0951a8fbdf2d",
+  "freeze.py": "7aacaef13043658b16643a0077e048b64819dd468f118d03a26562154580a833",
+  "endpoints.py": "7b33bb673c7daa14b9e9ae3be2c983d136b2a0371682b3e39111ed9c44a0cb9f",
+  "collect.py": "112310c845f56fabda111c23182aaedfe2b739b2b1dc263e398d2b984e9c2c53",
+  "extract.py": "d8fa7180fe40702e08b289e95d13140e1304e4333ebb678c644a40fea77ee545",
+  "canonicalise.py": "e21a58cf21a55620b113b3ea2fe9d1038a2fa38dce838289e39f8311d6e3fc4d",
+  "verify.py": "f1aa0c7c2f2cab9e25cbdd82b7ce41663c22dd189205dee699c3e9dfac7aa494",
+  "check_facts.py": "df6c31ffdfaf3b6dc0e0c6a9d55f070ea33a6afbc4a2864c70478df575584532",
+  "label_sample.py": "401e5bf7049a742c629c615e215f910700a4a625df2e65bf047f28fd332c4f18",
+  "adjudicate.py": "44916d2cb102c6fd0cf244b52017e9fb93f40224f13415b4f12d52cc68207530",
+  "run_analysis.py": "02d91297e2a3c9d0314cf7939d793a93b859698e700b465afc6b274b31ef997d",
+  "labelling/label_page.html": "fda5a3c327702b6f37b45713cb0f46f01af910f9da1c538299f7c87f12d278f2",
+  "labelling/adjudicate_page.html": "1c90ea6424ebb2664d97286f5120b17962dd8ee7562d09583c32e9f17ece403a",
+  "labelling_protocol_wave2.md": "6bcb0c45e7795e2ae3f4406513b1944879717d79071de2bf4d98dd0654645bbb",
+  "adjudication_protocol_wave2.md": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54"
+ }
+}

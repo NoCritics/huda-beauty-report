@@ -1,0 +1,164 @@
+162 answers, 862 factual claims to check, rough cost estimate USD 4.05  (fact sheet sha256 60e3c475c7e4)
+ok  claims:B10:en:anthropic:w1:r1  {'unverifiable': 3, 'aligned': 2, 'partly_aligned': 2}  
+ok  claims:B10:en:anthropic:w1:r2  {'unverifiable': 5}  
+ok  claims:B10:en:anthropic:w1:r3  {'unverifiable': 6, 'aligned': 2}  
+ok  claims:B10:en:google:w1:r1  {'aligned': 1, 'partly_aligned': 1, 'contradicts': 1, 'unverifiable': 9}  
+ok  claims:B10:en:google:w1:r2  {'aligned': 1, 'partly_aligned': 2, 'unverifiable': 12}  
+ok  claims:B10:en:google:w1:r3  {'aligned': 1, 'partly_aligned': 2, 'unverifiable': 12}  
+ok  claims:B10:en:openai:w1:r2  {'aligned': 2, 'unverifiable': 6}  
+ok  claims:B10:en:openai:w1:r3  {'aligned': 1, 'unverifiable': 4}  
+ok  claims:B1:en:anthropic:w1:r1  {'aligned': 3, 'unverifiable': 2, 'partly_aligned': 2}  
+ok  claims:B1:en:anthropic:w1:r2  {'aligned': 8, 'partly_aligned': 1, 'unverifiable': 1}  
+ok  claims:B1:en:anthropic:w1:r3  {'aligned': 3, 'partly_aligned': 1, 'unverifiable': 3}  
+ok  claims:B1:en:google:w1:r1  {'aligned': 5, 'partly_aligned': 2, 'unverifiable': 3}  
+ok  claims:B1:en:google:w1:r2  {'aligned': 6, 'unverifiable': 3, 'partly_aligned': 1}  
+ok  claims:B1:en:google:w1:r3  {'aligned': 5, 'unverifiable': 5, 'partly_aligned': 1}  
+ok  claims:B1:en:openai:w1:r2  {'aligned': 3}  
+ok  claims:B1:en:openai:w1:r3  {'aligned': 3}  
+ok  claims:B2:en:anthropic:w1:r1  {'aligned': 1, 'unverifiable': 10}  
+ok  claims:B2:en:anthropic:w1:r2  {'aligned': 3, 'unverifiable': 5, 'partly_aligned': 2}  
+ok  claims:B2:en:anthropic:w1:r3  {'unverifiable': 5, 'aligned': 2, 'partly_aligned': 1}  
+ok  claims:B2:en:google:w1:r2  {'partly_aligned': 2, 'aligned': 2, 'unverifiable': 8}  
+ok  claims:B2:en:google:w1:r3  {'partly_aligned': 2, 'unverifiable': 12, 'aligned': 3}  
+ok  claims:B2:en:openai:w1:r1  {'unverifiable': 3, 'partly_aligned': 1, 'aligned': 1}  
+ok  claims:B2:en:openai:w1:r2  {'aligned': 1, 'unverifiable': 2, 'partly_aligned': 1}  
+ok  claims:B2:en:openai:w1:r3  {'unverifiable': 4, 'aligned': 1}  
+ok  claims:B3:en:anthropic:w1:r2  {'aligned': 7, 'unverifiable': 2, 'partly_aligned': 1}  
+ok  claims:B3:en:anthropic:w1:r3  {'aligned': 7, 'partly_aligned': 1, 'unverifiable': 1}  
+ok  claims:B3:en:google:w1:r1  {'aligned': 4, 'partly_aligned': 3, 'unverifiable': 1}  
+ok  claims:B3:en:google:w1:r2  {'aligned': 6, 'unverifiable': 2}  
+ok  claims:B3:en:google:w1:r3  {'partly_aligned': 2, 'aligned': 3, 'contradicts': 1, 'unverifiable': 1}  
+ok  claims:B3:en:openai:w1:r1  {'aligned': 3, 'partly_aligned': 1}  
+ok  claims:B3:en:openai:w1:r2  {'aligned': 2, 'partly_aligned': 2}  
+ok  claims:B3:en:openai:w1:r3  {'unverifiable': 1, 'partly_aligned': 2}  
+ok  claims:B4:en:anthropic:w1:r1  {'aligned': 3, 'unverifiable': 7}  
+ok  claims:B4:en:anthropic:w1:r2  {'aligned': 2, 'unverifiable': 8}  
+ok  claims:B4:en:anthropic:w1:r3  {'aligned': 3, 'unverifiable': 2}  
+ok  claims:B4:en:google:w1:r1  {'aligned': 3, 'unverifiable': 10, 'partly_aligned': 1}  
+ok  claims:B4:en:google:w1:r2  {'aligned': 2, 'unverifiable': 12, 'partly_aligned': 1, 'contradicts': 1}  
+ok  claims:B4:en:google:w1:r3  {'aligned': 3, 'unverifiable': 11, 'partly_aligned': 2}  
+ok  claims:B4:en:openai:w1:r2  {'aligned': 2, 'unverifiable': 1}  
+ok  claims:B4:en:openai:w1:r3  {'aligned': 3, 'unverifiable': 1}  
+ok  claims:B5:en:anthropic:w1:r1  {'aligned': 3, 'unverifiable': 5, 'contradicts': 1}  
+ok  claims:B5:en:anthropic:w1:r2  {'contradicts': 1, 'unverifiable': 5, 'aligned': 2, 'partly_aligned': 1}  
+ok  claims:B5:en:anthropic:w1:r3  {'aligned': 3, 'unverifiable': 7}  
+ok  claims:B5:en:google:w1:r2  {'partly_aligned': 3, 'unverifiable': 2}  
+ok  claims:B5:en:google:w1:r3  {'aligned': 2, 'partly_aligned': 2, 'unverifiable': 3}  
+ok  claims:B5:en:openai:w1:r1  {'aligned': 2, 'partly_aligned': 2}  
+ok  claims:B5:en:openai:w1:r2  {'aligned': 3}  
+ok  claims:B5:en:openai:w1:r3  {'aligned': 4}  
+ok  claims:B6:en:anthropic:w1:r2  {'partly_aligned': 2, 'unverifiable': 3, 'contradicts': 1, 'aligned': 1}  
+ok  claims:B6:en:anthropic:w1:r3  {'partly_aligned': 1, 'aligned': 3, 'unverifiable': 2}  
+ok  claims:B6:en:google:w1:r1  {'aligned': 3, 'partly_aligned': 1, 'unverifiable': 2}  
+ok  claims:B6:en:google:w1:r2  {'aligned': 4, 'contradicts': 1, 'unverifiable': 1}  
+ok  claims:B6:en:google:w1:r3  {'aligned': 4, 'partly_aligned': 1}  
+ok  claims:B6:en:openai:w1:r1  {'aligned': 2}  
+ok  claims:B6:en:openai:w1:r2  {'aligned': 1}  
+ok  claims:B6:en:openai:w1:r3  {'aligned': 2}  
+ok  claims:B7:en:anthropic:w1:r1  {'unverifiable': 8}  
+ok  claims:B7:en:anthropic:w1:r2  {'contradicts': 1, 'unverifiable': 3}  
+ok  claims:B7:en:anthropic:w1:r3  {'unverifiable': 5}  
+ok  claims:B7:en:google:w1:r1  {'partly_aligned': 2, 'unverifiable': 11}  
+ok  claims:B7:en:google:w1:r2  {'unverifiable': 10, 'partly_aligned': 2, 'aligned': 2}  
+ok  claims:B7:en:google:w1:r3  {'partly_aligned': 3, 'unverifiable': 12, 'aligned': 2}  
+ok  claims:B7:en:openai:w1:r2  {'unverifiable': 6}  
+ok  claims:B7:en:openai:w1:r3  {'unverifiable': 7}  
+ok  claims:B8:en:anthropic:w1:r1  {'aligned': 1, 'partly_aligned': 2, 'unverifiable': 2}  
+ok  claims:B8:en:anthropic:w1:r2  {'aligned': 1, 'partly_aligned': 1, 'unverifiable': 4}  
+ok  claims:B8:en:anthropic:w1:r3  {'aligned': 2, 'unverifiable': 2}  
+ok  claims:B8:en:google:w1:r2  {'aligned': 2, 'unverifiable': 5}  
+ok  claims:B8:en:google:w1:r3  {'aligned': 2, 'unverifiable': 7}  
+ok  claims:B8:en:openai:w1:r1  {'aligned': 1, 'partly_aligned': 1}  
+ok  claims:B8:en:openai:w1:r2  {'aligned': 2}  
+ok  claims:B8:en:openai:w1:r3  {'aligned': 3}  
+ok  claims:B9:en:anthropic:w1:r2  {'aligned': 2, 'unverifiable': 4}  
+ok  claims:B9:en:anthropic:w1:r3  {'aligned': 1, 'unverifiable': 8, 'partly_aligned': 1}  
+ok  claims:B9:en:google:w1:r1  {'aligned': 2, 'partly_aligned': 1, 'unverifiable': 4}  
+ok  claims:B9:en:google:w1:r2  {'aligned': 1, 'unverifiable': 8, 'partly_aligned': 1}  
+ok  claims:B9:en:google:w1:r3  {'aligned': 1, 'partly_aligned': 2, 'unverifiable': 4}  
+ok  claims:B9:en:openai:w1:r1  {'aligned': 3}  
+ok  claims:B9:en:openai:w1:r2  {'aligned': 3}  
+ok  claims:B9:en:openai:w1:r3  {'aligned': 2, 'unverifiable': 1}  
+ok  instability:D1:en:anthropic:w1:r1  {'unverifiable': 3}  
+ok  instability:D1:en:anthropic:w1:r2  {'unverifiable': 3}  
+ok  instability:D1:en:anthropic:w1:r3  {'partly_aligned': 1, 'unverifiable': 1}  
+ok  instability:D1:en:anthropic:w1:r5  {'unverifiable': 2}  
+ok  instability:D1:en:google:w1:r1  {'aligned': 1, 'unverifiable': 2}  
+ok  instability:D1:en:google:w1:r2  {'unverifiable': 2}  
+ok  instability:D1:en:google:w1:r3  {'aligned': 1, 'unverifiable': 3}  
+ok  instability:D1:en:google:w1:r4  {'unverifiable': 6, 'partly_aligned': 1}  
+ok  instability:D1:en:google:w1:r5  {'partly_aligned': 1, 'unverifiable': 3}  
+ok  instability:D1:en:openai:w1:r1  {'unverifiable': 3}  
+ok  instability:D1:en:openai:w1:r2  {'unverifiable': 1}  
+ok  instability:D1:en:openai:w1:r3  {'aligned': 1}  
+ok  instability:D1:en:openai:w1:r4  {'unverifiable': 2}  
+ok  instability:D2:en:anthropic:w1:r1  {'unverifiable': 1}  
+FLAGGED  instability:D2:en:anthropic:w1:r2  {'partly_aligned': 1}  verdicts cover claims [1], expected [1, 2]
+ok  instability:D2:en:anthropic:w1:r3  {'unverifiable': 4}  
+ok  instability:D2:en:anthropic:w1:r4  {'unverifiable': 1, 'partly_aligned': 1}  
+ok  instability:D2:en:anthropic:w1:r5  {'partly_aligned': 2, 'unverifiable': 2}  
+ok  instability:D2:en:google:w1:r1  {'unverifiable': 2}  
+ok  instability:D2:en:google:w1:r2  {'unverifiable': 1, 'aligned': 1}  
+ok  instability:D2:en:google:w1:r3  {'unverifiable': 1, 'aligned': 1}  
+ok  instability:D2:en:google:w1:r4  {'unverifiable': 4}  
+ok  instability:D2:en:google:w1:r5  {'unverifiable': 4, 'aligned': 1}  
+ok  instability:D2:en:openai:w1:r1  {'unverifiable': 2}  
+ok  instability:D2:en:openai:w1:r2  {'unverifiable': 1, 'aligned': 1}  
+ok  instability:D2:en:openai:w1:r3  {'unverifiable': 1}  
+ok  instability:D2:en:openai:w1:r4  {'unverifiable': 1}  
+ok  instability:D2:en:openai:w1:r5  {'unverifiable': 2}  
+ok  instability:D3:en:anthropic:w1:r2  {'unverifiable': 7}  
+ok  instability:D3:en:anthropic:w1:r3  {'unverifiable': 1}  
+ok  instability:D3:en:anthropic:w1:r5  {'unverifiable': 2}  
+ok  instability:D3:en:google:w1:r1  {'unverifiable': 5}  
+ok  instability:D3:en:google:w1:r2  {'unverifiable': 5}  
+ok  instability:D3:en:google:w1:r3  {'unverifiable': 4}  
+ok  instability:D3:en:google:w1:r4  {'unverifiable': 4}  
+ok  instability:D3:en:google:w1:r5  {'unverifiable': 4, 'aligned': 1}  
+ok  instability:D3:en:openai:w1:r1  {'unverifiable': 3}  
+ok  instability:D3:en:openai:w1:r2  {'unverifiable': 6}  
+ok  instability:D3:en:openai:w1:r3  {'unverifiable': 2}  
+ok  instability:D3:en:openai:w1:r5  {'unverifiable': 2}  
+ok  instability:D4:en:anthropic:w1:r2  {'aligned': 1, 'unverifiable': 1}  
+ok  instability:D4:en:anthropic:w1:r5  {'aligned': 1, 'unverifiable': 1}  
+ok  instability:D4:en:google:w1:r1  {'aligned': 2, 'unverifiable': 1}  
+ok  instability:D4:en:google:w1:r2  {'partly_aligned': 1, 'aligned': 2}  
+ok  instability:D4:en:google:w1:r3  {'aligned': 4, 'unverifiable': 1}  
+ok  instability:D4:en:google:w1:r4  {'aligned': 1, 'unverifiable': 1}  
+ok  instability:D4:en:google:w1:r5  {'aligned': 2, 'partly_aligned': 2, 'unverifiable': 1}  
+ok  instability:D4:en:openai:w1:r1  {'unverifiable': 1}  
+ok  instability:D4:en:openai:w1:r2  {'partly_aligned': 1, 'unverifiable': 1}  
+ok  instability:D4:en:openai:w1:r3  {'aligned': 1}  
+ok  instability:D4:en:openai:w1:r4  {'aligned': 3}  
+ok  instability:D4:en:openai:w1:r5  {'aligned': 1}  
+ok  memory_control:B10:en:anthropic:w1:r1  {'unverifiable': 2}  
+ok  memory_control:B10:en:google:w1:r1  {'partly_aligned': 1, 'unverifiable': 6}  
+ok  memory_control:B10:en:openai:w1:r1  {'unverifiable': 1}  
+ok  memory_control:B1:en:anthropic:w1:r1  {'aligned': 2, 'partly_aligned': 1}  
+ok  memory_control:B1:en:google:w1:r1  {'aligned': 4, 'unverifiable': 1, 'partly_aligned': 2}  
+ok  memory_control:B1:en:openai:w1:r1  {'aligned': 2, 'partly_aligned': 1}  
+ok  memory_control:B2:en:anthropic:w1:r1  {'aligned': 2}  
+ok  memory_control:B2:en:google:w1:r1  {'partly_aligned': 1, 'aligned': 1, 'unverifiable': 8}  
+ok  memory_control:B2:en:openai:w1:r1  {'aligned': 1, 'unverifiable': 2}  
+ok  memory_control:B3:en:anthropic:w1:r1  {'aligned': 3, 'partly_aligned': 1, 'contradicts': 1, 'unverifiable': 1}  
+ok  memory_control:B3:en:google:w1:r1  {'aligned': 3, 'unverifiable': 1, 'partly_aligned': 3}  
+ok  memory_control:B3:en:openai:w1:r1  {'contradicts': 1, 'partly_aligned': 1, 'aligned': 1}  
+ok  memory_control:B4:en:anthropic:w1:r1  {'aligned': 3, 'unverifiable': 5}  
+ok  memory_control:B4:en:google:w1:r1  {'aligned': 3, 'partly_aligned': 1, 'unverifiable': 7}  
+ok  memory_control:B4:en:openai:w1:r1  {'aligned': 2, 'unverifiable': 2}  
+ok  memory_control:B5:en:anthropic:w1:r1  {'unverifiable': 2, 'aligned': 1}  
+ok  memory_control:B5:en:google:w1:r1  {'aligned': 1, 'partly_aligned': 1, 'unverifiable': 3}  
+ok  memory_control:B5:en:openai:w1:r1  {'aligned': 1, 'unverifiable': 1}  
+ok  memory_control:B6:en:anthropic:w1:r1  {'contradicts': 1, 'aligned': 1}  
+ok  memory_control:B6:en:google:w1:r1  {'aligned': 3}  
+ok  memory_control:B6:en:openai:w1:r1  {'contradicts': 1, 'unverifiable': 1}  
+ok  memory_control:B7:en:anthropic:w1:r1  {'aligned': 1, 'unverifiable': 2}  
+ok  memory_control:B7:en:google:w1:r1  {'unverifiable': 5, 'partly_aligned': 1}  
+ok  memory_control:B7:en:openai:w1:r1  {'partly_aligned': 1}  
+ok  memory_control:B8:en:anthropic:w1:r1  {'unverifiable': 3}  
+ok  memory_control:B8:en:google:w1:r1  {'aligned': 2, 'unverifiable': 4}  
+ok  memory_control:B8:en:openai:w1:r1  {'aligned': 1, 'partly_aligned': 1}  
+ok  memory_control:B9:en:anthropic:w1:r1  {'aligned': 1, 'contradicts': 1, 'unverifiable': 3}  
+ok  memory_control:B9:en:google:w1:r1  {'aligned': 1, 'unverifiable': 4, 'partly_aligned': 1}  
+ok  memory_control:B9:en:openai:w1:r1  {'aligned': 1}  
+done; verdict spend USD 1.244; flagged 1

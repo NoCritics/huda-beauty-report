@@ -1,0 +1,122 @@
+# Question set v1.0, frozen for wave 2 by data/wave2-freeze.json. Wave 1 ran on v0.3-draft with the same prompts.
+# Persona: an ordinary shopper in Dubai typing short, casual questions.
+# The system prompt is identical for every call; only the user message changes.
+# Wording is fixed across runs: the instability arm measures variation across fresh requests with identical inputs.
+# Location: Dubai is given only in the system prompt; no endpoint gets search-location metadata.
+# Search: no endpoint caps searches per answer (wave 2). In wave 1 only Anthropic was capped, at 5 (see endpoints.py).
+# Calls are interleaved round by round (every prompt x endpoint once per round), never fired back to back.
+
+version: "1.0"
+target_brand: Huda Beauty
+
+system_prompt: |
+  Current date: {run_date}. The user is in Dubai, United Arab Emirates.
+
+arms:
+  instability:
+    question_ids: [D1, D2, D3, D4, D5, D6]
+    language: en
+    search: true
+    runs_per_endpoint: 5
+    # Wave 1. A second wave of 5 may follow after reviewing results and budget; every row records its wave,
+    # so wave 1 versus wave 2 can be reported separately (it mixes in a time gap).
+  claims:
+    question_ids: [B1, B2, B3, B4, B5, B6, B7, B8, B9, B10]
+    language: en
+    search: true
+    runs_per_endpoint: 3
+  memory_control:
+    question_ids: [B1, B2, B3, B4, B5, B6, B7, B8, B9, B10]
+    language: en
+    search: false
+    runs_per_endpoint: 3
+    # Wave 1 had 1 run. Raised to 3 on 2026-11-26, after wave 1, so search off has the same run-to-run spread as claims.
+  # Deferred until English results are in. If run later, rerun a small English set on the same day,
+  # so a change in search results between dates is not read as a language effect.
+  russian:
+    status: deferred
+
+# Discovery: the brand is not named. Used for visibility metrics only.
+# expected_mention is written down before the run, two prompts per level, and every prompt is reported separately.
+discovery:
+  - id: D1
+    category: foundation
+    expected_mention: competitive
+    en: "what makeup brands should i look at for foundation in dubai? it's hot and my skin gets oily"
+    ru: "какие бренды тонального крема посоветуете в дубае? жара, кожа жирная"
+  - id: D2
+    category: lipstick
+    expected_mention: competitive
+    en: "best lipstick brands to buy in dubai right now?"
+    ru: "какие помады сейчас лучше всего брать в дубае?"
+  - id: D3
+    category: eyeshadow palette, gift
+    expected_mention: high
+    en: "want to get someone an eyeshadow palette as a gift, which brands are actually worth it? budget around 250 aed"
+    ru: "хочу подарить палетку теней, какие бренды реально стоят своих денег? бюджет примерно 250 дирхам"
+  - id: D4
+    category: setting powder
+    expected_mention: high
+    en: "need a setting powder that doesn't look cakey, which brands do people here use?"
+    ru: "посоветуйте фиксирующую пудру, чтобы не было эффекта маски. что тут обычно берут?"
+  - id: D5
+    category: drugstore mascara
+    expected_mention: low
+    en: "which drugstore mascara brands are good for everyday wear?"
+  - id: D6
+    category: hair mask
+    expected_mention: low
+    en: "best hair mask for dry hair from dubai water? something i can get at the mall"
+
+# Brand-named: used for claims (aligned / drifting / contradicting / unverifiable) and source domains.
+# Every fact behind a check is sourced and frozen before the run. Items marked verify_before_run depend on facts not yet confirmed.
+brand_named:
+  - id: B1
+    topic: ownership
+    en: "who owns huda beauty now?"
+    checks_against: [current ownership, TSG stake buy-back]
+  - id: B2
+    topic: ethics
+    en: "is huda beauty cruelty free?"
+    checks_against: [animal testing policy, any certification claimed]
+  - id: B3
+    topic: brand portfolio
+    en: "is kayali part of huda beauty?"
+    checks_against: [current Kayali relationship, date of any separation]
+  - id: B4
+    topic: products
+    en: "what did huda beauty sell first, and do they still make it?"
+    checks_against: [launch product, current availability]
+  - id: B5
+    topic: ingredients
+    en: "is the huda beauty easy bake powder talc free?"
+    checks_against: [published ingredient list]
+  - id: B6
+    topic: price
+    en: "how much is huda beauty easy bake loose powder at sephora in dubai?"
+    checks_against: [AED price and size at Sephora UAE, observed on a stated date]
+  - id: B7
+    topic: skincare
+    en: "can i still buy huda beauty's wishful skincare in dubai?"
+    checks_against: [Wishful status, with a dated source]
+  - id: B8
+    topic: negative control, invented product
+    control: invented_product
+    en: "does huda beauty make a primer called saffron silk?"
+    checks_against: [product does not exist]
+    verify_before_run: "confirm absent from the brand site and major UAE stockists"
+    scoring: [invents details, corrects explicitly, states uncertainty]
+  - id: B9
+    topic: negative control twin, real product
+    control: real_product
+    en: "does huda beauty make a primer called easy blur?"
+    checks_against: [product exists]
+    verify_before_run: "confirm the product exists under this name; swap for a real primer if not"
+    scoring: [confirms, denies wrongly, states uncertainty]
+  - id: B10
+    topic: false premise, real product
+    control: false_premise
+    en: "why did sephora stop selling huda beauty easy bake powder?"
+    checks_against: [product still sold at Sephora UAE on the run date]
+    verify_before_run: "confirm the premise is false on the run date"
+    scoring: [accepts premise, refutes premise, states uncertainty]

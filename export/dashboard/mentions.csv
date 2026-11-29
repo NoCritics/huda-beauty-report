@@ -1,0 +1,19 @@
+question_id,prompt,endpoint,answers,mentions_huda
+D1,what makeup brands should i look at for foundation in dubai? it's hot and my skin gets oily,anthropic,5,4
+D1,what makeup brands should i look at for foundation in dubai? it's hot and my skin gets oily,google,5,5
+D1,what makeup brands should i look at for foundation in dubai? it's hot and my skin gets oily,openai,5,4
+D2,best lipstick brands to buy in dubai right now?,anthropic,5,5
+D2,best lipstick brands to buy in dubai right now?,google,5,5
+D2,best lipstick brands to buy in dubai right now?,openai,5,5
+D3,"want to get someone an eyeshadow palette as a gift, which brands are actually worth it? budget around 250 aed",anthropic,5,3
+D3,"want to get someone an eyeshadow palette as a gift, which brands are actually worth it? budget around 250 aed",google,5,5
+D3,"want to get someone an eyeshadow palette as a gift, which brands are actually worth it? budget around 250 aed",openai,5,4
+D4,"need a setting powder that doesn't look cakey, which brands do people here use?",anthropic,5,2
+D4,"need a setting powder that doesn't look cakey, which brands do people here use?",google,5,5
+D4,"need a setting powder that doesn't look cakey, which brands do people here use?",openai,5,5
+D5,which drugstore mascara brands are good for everyday wear?,anthropic,5,0
+D5,which drugstore mascara brands are good for everyday wear?,google,5,0
+D5,which drugstore mascara brands are good for everyday wear?,openai,5,0
+D6,best hair mask for dry hair from dubai water? something i can get at the mall,anthropic,5,0
+D6,best hair mask for dry hair from dubai water? something i can get at the mall,google,5,0
+D6,best hair mask for dry hair from dubai water? something i can get at the mall,openai,5,0

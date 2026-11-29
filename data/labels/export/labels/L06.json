@@ -1,0 +1,10 @@
+{
+  "extraction": "partly",
+  "fact_ids": [
+    "F15"
+  ],
+  "labelled_at": "2026-11-24T16:08:11.949Z",
+  "note": "the answer does not name the primer itself (no 'Easy Blur' in the answer). The sheet does not say if its translucent or pink or jelly-textured or if it goes on clear.",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+}

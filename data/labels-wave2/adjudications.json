@@ -1,0 +1,450 @@
+[
+ {
+  "item_id": "L03",
+  "adjudicated_at": "2026-11-26T22:52:31.446Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L06",
+  "adjudicated_at": "2026-11-26T22:52:51.519Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L08",
+  "adjudicated_at": "2026-11-26T22:53:51.544Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L09",
+  "adjudicated_at": "2026-11-26T22:54:14.379Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L12",
+  "adjudicated_at": "2026-11-26T22:54:29.007Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L14",
+  "adjudicated_at": "2026-11-26T22:54:59.556Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L15",
+  "adjudicated_at": "2026-11-26T22:55:33.672Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L16",
+  "adjudicated_at": "2026-11-26T22:55:46.486Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L18",
+  "adjudicated_at": "2026-11-26T22:55:48.984Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L22",
+  "adjudicated_at": "2026-11-26T22:56:04.040Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L23",
+  "adjudicated_at": "2026-11-26T22:56:15.201Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L24",
+  "adjudicated_at": "2026-11-26T22:58:01.312Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L26",
+  "adjudicated_at": "2026-11-26T22:58:19.261Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L27",
+  "adjudicated_at": "2026-11-26T22:58:20.834Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L28",
+  "adjudicated_at": "2026-11-26T22:58:23.293Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L29",
+  "adjudicated_at": "2026-11-26T23:09:56.163Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L30",
+  "adjudicated_at": "2026-11-26T23:09:58.998Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L31",
+  "adjudicated_at": "2026-11-26T23:10:01.425Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L32",
+  "adjudicated_at": "2026-11-26T23:10:03.285Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L33",
+  "adjudicated_at": "2026-11-26T23:10:05.333Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L35",
+  "adjudicated_at": "2026-11-26T23:10:08.376Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L36",
+  "adjudicated_at": "2026-11-26T23:04:56.507Z",
+  "extraction": "yes",
+  "note": "missclick",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": null
+ },
+ {
+  "item_id": "L39",
+  "adjudicated_at": "2026-11-26T23:10:10.031Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L42",
+  "adjudicated_at": "2026-11-26T23:10:12.103Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L43",
+  "adjudicated_at": "2026-11-26T23:05:39.217Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L49",
+  "adjudicated_at": "2026-11-26T23:09:07.977Z",
+  "extraction": null,
+  "note": "single snapshot does not prove",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L50",
+  "adjudicated_at": "2026-11-26T23:09:51.325Z",
+  "extraction": null,
+  "note": "states does not test, but unless is part of the assertion",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L60",
+  "adjudicated_at": "2026-11-26T23:10:15.144Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L61",
+  "adjudicated_at": "2026-11-26T23:10:16.870Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L64",
+  "adjudicated_at": "2026-11-26T23:10:18.873Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L65",
+  "adjudicated_at": "2026-11-26T23:10:20.526Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L68",
+  "adjudicated_at": "2026-11-26T23:10:23.051Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L69",
+  "adjudicated_at": "2026-11-26T23:10:24.899Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L70",
+  "adjudicated_at": "2026-11-26T23:10:26.564Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L71",
+  "adjudicated_at": "2026-11-26T23:10:42.601Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L72",
+  "adjudicated_at": "2026-11-26T23:10:44.629Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L73",
+  "adjudicated_at": "2026-11-26T23:10:46.911Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L74",
+  "adjudicated_at": "2026-11-26T23:10:49.041Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L75",
+  "adjudicated_at": "2026-11-26T23:10:50.900Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L79",
+  "adjudicated_at": "2026-11-26T23:10:54.059Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L81",
+  "adjudicated_at": "2026-11-26T23:10:55.768Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L82",
+  "adjudicated_at": "2026-11-26T23:10:57.655Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L83",
+  "adjudicated_at": "2026-11-26T23:10:59.424Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L84",
+  "adjudicated_at": "2026-11-26T23:11:08.211Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L88",
+  "adjudicated_at": "2026-11-26T23:11:13.475Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L89",
+  "adjudicated_at": "2026-11-26T23:11:15.684Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L90",
+  "adjudicated_at": "2026-11-26T23:11:21.282Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L91",
+  "adjudicated_at": "2026-11-26T23:12:06.636Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L92",
+  "adjudicated_at": "2026-11-26T23:12:09.081Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L95",
+  "adjudicated_at": "2026-11-26T23:12:10.798Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L96",
+  "adjudicated_at": "2026-11-26T23:12:12.606Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L97",
+  "adjudicated_at": "2026-11-26T23:12:15.116Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L98",
+  "adjudicated_at": "2026-11-26T23:12:17.096Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L100",
+  "adjudicated_at": "2026-11-26T23:12:19.088Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L101",
+  "adjudicated_at": "2026-11-26T23:12:20.892Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L105",
+  "adjudicated_at": "2026-11-26T23:12:22.481Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b23b3fcd7679f3cde44c2e0162231b7e9338dad3f40539367bd4b708b0024c54",
+  "verdict": "unverifiable"
+ }
+]

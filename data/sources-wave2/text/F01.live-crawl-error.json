@@ -1,0 +1,18 @@
+{
+ "requestId": "348632ed82e16ed2ffa3c293c4936b73",
+ "results": [],
+ "statuses": [
+  {
+   "id": "https://www.premiumbeautynews.com/en/huda-kattan-regains-full-ownership,25850",
+   "status": "error",
+   "error": {
+    "httpStatusCode": 504,
+    "tag": "CRAWL_LIVECRAWL_TIMEOUT"
+   }
+  }
+ ],
+ "costDollars": {
+  "total": 0
+ },
+ "searchTime": 10013.410609999672
+}

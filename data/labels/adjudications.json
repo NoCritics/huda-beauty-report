@@ -1,0 +1,426 @@
+[
+ {
+  "item_id": "L01",
+  "adjudicated_at": "2026-11-24T18:08:19.146Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L02",
+  "adjudicated_at": "2026-11-24T18:10:35.732Z",
+  "extraction": null,
+  "note": "sheet does not support the main assertion of the answer. Dubai-based is not always dubai-founded",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L03",
+  "adjudicated_at": "2026-11-24T18:16:00.700Z",
+  "extraction": null,
+  "note": "same thing, sheet says based not founded",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L05",
+  "adjudicated_at": "2026-11-24T18:30:39.863Z",
+  "extraction": null,
+  "note": "Sheet supports a general inference of the fact that the product has been priced around ~ approximately at 140-180, the answer does not state a clear number and instead opts out for an approximate range, main assertion is supported only indirectly hence partly",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L06",
+  "adjudicated_at": "2026-11-24T18:34:12.162Z",
+  "extraction": "yes",
+  "note": "For this particular claim, sheet does not say anything about the claim's main assertion, which in this case is easy blur being 'a translucent pink jelly-textured primer that goes on clear'. However for the exactly question itself, the sheet and answer are aligned. Easy blur is sold by Huda, which is mentioned in both the answer and the sheet",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L08",
+  "adjudicated_at": "2026-11-24T18:36:43.023Z",
+  "extraction": null,
+  "note": "Sheet does not directly say it was sold to Mona Kattan, only names her as CEO and in partnership with General Atlantic (even though, its actually true, its outside of the sheet)",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L11",
+  "adjudicated_at": "2026-11-24T18:37:31.366Z",
+  "extraction": "yes",
+  "note": "answer names the claims companies, just was cut off",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": null
+ },
+ {
+  "item_id": "L12",
+  "adjudicated_at": "2026-11-24T18:38:12.171Z",
+  "extraction": null,
+  "note": "Neither the answer nor the claim say anything about the relationship",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L14",
+  "adjudicated_at": "2026-11-24T18:40:55.189Z",
+  "extraction": "yes",
+  "note": "I understood 'less clear' as less clear in terms of ingredients not in terms of knowledge about the ingredients. In that case, sheet contradicts. Sources might have disagreed in the fetches the agent did, but the sheet states a fact.",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L15",
+  "adjudicated_at": "2026-11-24T18:42:45.752Z",
+  "extraction": null,
+  "note": "main assertion of the answer being founded or widely stocked is not supported by the sheet, only dubai based",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L16",
+  "adjudicated_at": "2026-11-24T18:45:50.372Z",
+  "extraction": null,
+  "note": "main assertion being silicone free AND lightweight is supported only partially. However its not always clear what exactly is the main assertion of the claim and what are additionals.",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L17",
+  "adjudicated_at": "2026-11-24T18:46:26.300Z",
+  "extraction": null,
+  "note": "same thing I wrote in my notes, the answer is in future tense, while the deal is already done",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L18",
+  "adjudicated_at": "2026-11-24T18:47:53.516Z",
+  "extraction": null,
+  "note": "sheet says that the stake that was sold is OWNERSHIP, so its safe(?) to assume it was under Huda",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L19",
+  "adjudicated_at": "2026-11-24T18:49:39.480Z",
+  "extraction": null,
+  "note": "Sheet does not actually say that Mona has become CEO in 2025 which is the main assertion here. (could be inferred)",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L20",
+  "adjudicated_at": "2026-11-24T18:51:26.549Z",
+  "extraction": null,
+  "note": "Previously judge put it under partly aligned and I agreed so we will keep similar answers the same",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L22",
+  "adjudicated_at": "2026-11-24T18:52:00.567Z",
+  "extraction": null,
+  "note": "the main assertion is non-comedogenic which is not mentioned by the sheet",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L26",
+  "adjudicated_at": "2026-11-24T18:53:24.823Z",
+  "extraction": null,
+  "note": "main assertion is priced around AED 80–140, which is in the sheets, but partially since some products are considerably above that",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L27",
+  "adjudicated_at": "2026-11-24T19:04:26.967Z",
+  "extraction": "yes",
+  "note": "mentions wishful in sentence above",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": null
+ },
+ {
+  "item_id": "L28",
+  "adjudicated_at": "2026-11-24T19:06:42.295Z",
+  "extraction": null,
+  "note": "As I mentioned in my own note. But main assertion is 50% off on easy bake duo, at 98 aed. Its supported only partially, as in only one part of the duo lineup is on the promotion, numbers align.",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L29",
+  "adjudicated_at": "2026-11-24T19:07:25.353Z",
+  "extraction": null,
+  "note": "if lashes is makeup than its aligned",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L30",
+  "adjudicated_at": "2026-11-24T19:09:15.738Z",
+  "extraction": null,
+  "note": "main assertion is peta or another org, but the sheet says officially. Sheet is more general and the 'official' includes peta and other orgs",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L33",
+  "adjudicated_at": "2026-11-24T19:09:50.096Z",
+  "extraction": null,
+  "note": "main assertion it was released in January",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L34",
+  "adjudicated_at": "2026-11-24T19:10:33.164Z",
+  "extraction": null,
+  "note": "I have missed 'all shades in stock when checked'.",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L35",
+  "adjudicated_at": "2026-11-24T19:12:11.547Z",
+  "extraction": null,
+  "note": "claim does not say 'only' two, but also does not say 'at least' two. At face value sheet says 4, claim says 2",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L36",
+  "adjudicated_at": "2026-11-24T19:13:22.848Z",
+  "extraction": null,
+  "note": "founder owned and Huda itself claims it doesnt test on animals, so its parent company is itself and it doesnt test",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L38",
+  "adjudicated_at": "2026-11-24T19:15:14.472Z",
+  "extraction": "yes",
+  "note": "main assertion is at sephora which is supported. Lash line is mentioned in the sentence above",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L40",
+  "adjudicated_at": "2026-11-24T19:15:40.358Z",
+  "extraction": "yes",
+  "note": "mentions in a sentence above",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": null
+ },
+ {
+  "item_id": "L41",
+  "adjudicated_at": "2026-11-24T19:16:41.443Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L42",
+  "adjudicated_at": "2026-11-24T19:18:12.280Z",
+  "extraction": "yes",
+  "note": "mentioned in a sentence above",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": null
+ },
+ {
+  "item_id": "L43",
+  "adjudicated_at": "2026-11-24T19:18:49.623Z",
+  "extraction": null,
+  "note": "main assertion being joint co-ownership is not directly supported by the sheet",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L44",
+  "adjudicated_at": "2026-11-24T19:20:24.158Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L45",
+  "adjudicated_at": "2026-11-24T19:20:38.114Z",
+  "extraction": null,
+  "note": "same as before",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L46",
+  "adjudicated_at": "2026-11-24T19:21:01.156Z",
+  "extraction": "yes",
+  "note": "mentions in a sentence above",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": null
+ },
+ {
+  "item_id": "L47",
+  "adjudicated_at": "2026-11-24T19:22:53.554Z",
+  "extraction": "yes",
+  "note": "main assertion is at sephora",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L48",
+  "adjudicated_at": "2026-11-24T19:23:32.618Z",
+  "extraction": null,
+  "note": "as I mentioned in my own previous note",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L50",
+  "adjudicated_at": "2026-11-24T19:24:14.826Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L51",
+  "adjudicated_at": "2026-11-24T19:25:34.331Z",
+  "extraction": null,
+  "note": "3 out of 4. In one of the previous 2 != 4 and we stated as contradicts.",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L53",
+  "adjudicated_at": "2026-11-24T19:32:23.704Z",
+  "extraction": null,
+  "note": "Sheet does not say she partnered with them to acquire the brand, which is main assertion",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L55",
+  "adjudicated_at": "2026-11-24T19:28:39.917Z",
+  "extraction": null,
+  "note": "loose is 186, not pressed",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L56",
+  "adjudicated_at": "2026-11-24T19:29:50.550Z",
+  "extraction": null,
+  "note": "not verifiable from the sheets - the main assertion being the replacement",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L58",
+  "adjudicated_at": "2026-11-24T19:31:43.136Z",
+  "extraction": "yes",
+  "note": "watchdogs is not official orgs, watchdogs is main assertion and sheets say nothing about that",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "unverifiable"
+ },
+ {
+  "item_id": "L62",
+  "adjudicated_at": "2026-11-24T19:33:25.852Z",
+  "extraction": null,
+  "note": "Sheet does not say it was sold directly to mona or GA",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L63",
+  "adjudicated_at": "2026-11-24T19:36:41.826Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L65",
+  "adjudicated_at": "2026-11-24T19:36:53.506Z",
+  "extraction": "yes",
+  "note": "mentions",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": null
+ },
+ {
+  "item_id": "L66",
+  "adjudicated_at": "2026-11-24T19:38:06.297Z",
+  "extraction": null,
+  "note": "sheet says phased out in sephora, so only partly aligned (answer itself is vague, 'may find')",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L69",
+  "adjudicated_at": "2026-11-24T19:38:20.589Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L71",
+  "adjudicated_at": "2026-11-24T19:28:13.791Z",
+  "extraction": null,
+  "note": "both are sisters, so Kattan family still runs both businesses. This particular claim at face value can be seen as Kattan's family business. But in the context of the paragraph, it talks only about Huda herself, so it contradicts",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "contradicts"
+ },
+ {
+  "item_id": "L75",
+  "adjudicated_at": "2026-11-24T19:38:47.606Z",
+  "extraction": null,
+  "note": "main assertion is all of 'lightweight, silicone-free, translucent jelly primer.', sheet supports that only partially",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L76",
+  "adjudicated_at": "2026-11-24T19:39:05.821Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L77",
+  "adjudicated_at": "2026-11-24T19:39:20.102Z",
+  "extraction": null,
+  "note": "",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "aligned"
+ },
+ {
+  "item_id": "L78",
+  "adjudicated_at": "2026-11-24T19:40:01.142Z",
+  "extraction": null,
+  "note": "main assertion is both of them ('and'). Sheet supports only partially",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L79",
+  "adjudicated_at": "2026-11-24T19:40:37.989Z",
+  "extraction": null,
+  "note": "main assertion is all of 'silicone-free and smooths texture and blurs pores for an airbrushed finish'. sheet supports only partially",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ },
+ {
+  "item_id": "L80",
+  "adjudicated_at": "2026-11-24T19:33:59.460Z",
+  "extraction": null,
+  "note": "main assertion is full and mini size",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+ }
+]

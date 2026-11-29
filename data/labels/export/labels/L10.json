@@ -1,0 +1,10 @@
+{
+  "extraction": "yes",
+  "fact_ids": [
+    "F06"
+  ],
+  "labelled_at": "2026-11-24T16:18:08.709Z",
+  "note": "sheet says 'still sells false lashes' - but might be partly aligned since the answer states it as 'largely'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "contradicts"
+}

@@ -1,0 +1,28 @@
+{
+ "requestId": "9717a2591eb01e8b671d78c5d4f704bf",
+ "results": [
+  {
+   "id": "https://us-support.hudabeauty.com/support/solutions/articles/48001060020-are-huda-beauty-products-cruelty-free-",
+   "title": "Are Huda Beauty products cruelty free? : Huda Beauty Support",
+   "url": "https://us-support.hudabeauty.com/support/solutions/articles/48001060020-are-huda-beauty-products-cruelty-free-",
+   "author": null,
+   "text": "Are Huda Beauty products cruelty free? : Huda Beauty Support \n\n# Are Huda Beauty products cruelty free? \n\nWhilst our products are not officially certified as ‘cruelty free’ we can confirm that we do not conduct or commission animal testing on ingredients, formulations or finished products",
+   "image": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/48348564464/logo/-iQyOLZLdYtKWb9duK_apqWZI3y4xFrE5w.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAS6FNSMY2XLZULJPI%2F20261126%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261126T054845Z&amp;X-Amz-Expires=604800&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=adefd9465f5c6d6e81973224d0d3c44ffa3707b5ccfb63808d9f0787c3a8fd92",
+   "favicon": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/48039698411/fav_icon/1D0AqTjzsLr6hGcUBPdxd1jDQ4s8fb8aoA.ico"
+  }
+ ],
+ "statuses": [
+  {
+   "id": "https://us-support.hudabeauty.com/support/solutions/articles/48001060020-are-huda-beauty-products-cruelty-free-",
+   "status": "success",
+   "source": "crawled"
+  }
+ ],
+ "costDollars": {
+  "total": 0.001,
+  "contents": {
+   "text": 0.001
+  }
+ },
+ "searchTime": 634.3082400001585
+}

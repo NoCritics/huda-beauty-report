@@ -1,0 +1,26 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.key
+
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Agent session notes and drafts
+.remember/
+.superpowers/
+docs/
+
+# Private brief
+ayan-proof-of-work-prompt.md
+
+# Screenshots taken to pin down the fact sheets
+data/sources/screenshots/
+data/sources-wave2/screenshots/
+
+# Draft export
+export/huda-beauty-ai-report-43f9adaa.md.txt

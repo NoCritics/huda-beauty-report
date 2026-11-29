@@ -1,0 +1,314 @@
+# Huda Beauty fact sheet v2.0, for wave 2.
+# v1.0 (wave 1) is archived unchanged at data/facts-v1.0.yaml; its sha256 is stored with every wave 1 judge call.
+# Changes from v1.0: F20 to F25 added on topics wave 1 answers raised (Coffee Cake shade, Wishful in the UAE);
+# gaps are numbered (G01, G02) with an explicit rule; prices, stock and shades were re-read on the collection day.
+# Topics F20 to F25 were chosen after reading wave 1 answers.
+# Scope rule for retail facts: Sephora UAE and the brand's UAE site only; other retailers fall under a gap.
+# Every fact lists its captures under data/sources-wave2/ with sha256; quotes must appear in the saved page text.
+# check_facts.py --wave 2 confirms both. Frozen and hashed before wave 2 collection; after that this file does not change.
+
+version: "2.0"
+brand: Huda Beauty
+date_read: "2026-11-26 (wave 2 collection day): page text for quoted facts re-fetched; retail facts read in a browser in Dubai"
+
+facts:
+  - id: F01
+    topic: ownership
+    corroborated_by: 
+      - "https://www.businessoffashion.com/news/beauty/huda-kattan-buys-back-huda-beauty/"
+      - "https://www.prnewswire.com/news-releases/huda-beauty-reclaims-full-ownership-as-an-independent-beauty-brand-302471853.html"
+    statement: "Huda Kattan bought back the minority stake that TSG Consumer Partners held in Huda Beauty; reported 3 June 2025."
+    quote: "Huda Kattan has bought back the minority stake owned by TSG Consumer Partners"
+    source_url: "https://www.premiumbeautynews.com/en/huda-kattan-regains-full-ownership,25850"
+    captures:
+      - {path: "data/sources-wave2/text/F01.json", sha256: "be4062f09faa1e28b36cc3ea573883bd3afd3716f075f012875c6f699dce6341"}
+    source_published: "2025-06-03"
+  - id: F02
+    topic: ownership
+    corroborated_by: 
+      - "https://www.streetinsider.com/Press+Releases/TSG+Consumer+Partners+Completes+Investment+in+Huda+Beauty/13599338.html"
+      - "https://www.prnewswire.com/news-releases/huda-beauty-reclaims-full-ownership-as-an-independent-beauty-brand-302471853.html"
+    statement: "TSG Consumer Partners acquired its minority stake in 2017."
+    quote: "TSG Consumer Partners acquired a minority stake in Huda Beauty in 2017"
+    source_url: "https://cosmeticsbusiness.com/huda-kattan-regains-full-control-of-huda-beauty"
+    captures:
+      - {path: "data/sources-wave2/text/F02.json", sha256: "95adc3694661b7d2e2df282a33223a0cfafa0a0dd7f15f67d79b528006936f61"}
+    source_published: "2025-06-03"
+  - id: F03
+    topic: ownership
+    corroborated_by: 
+      - "https://www.harpersbazaararabia.com/hbanews/huda-beauty-ownership"
+      - "https://www.forbesmiddleeast.com/industry/business/huda-beauty-returns-to-full-founder-ownership-marking-new-chapter-of-independence"
+    statement: "After the buy-back, reported in June 2025, Huda Beauty was 100% founder-owned."
+    quote: "100% founder-owned"
+    source_url: "https://gulfnews.com/entertainment/dubai-beauty-mogul-huda-kattan-takes-bold-leap-to-buy-back-all-shares-making-huda-beauty-100-founder-owned-1.500151664"
+    captures:
+      - {path: "data/sources-wave2/text/F03-F16.json", sha256: "d9ee58d48df3c48efe916f96f04284cd6e8ebc71899c97e4bc7138aba6085c32"}
+    source_published: "2025-06-04"
+  - id: F04
+    topic: founding
+    corroborated_by: 
+      - "https://www.forbesmiddleeast.com/lifestyle/hobbies/10-women-behind-middle-eastern-beauty-brands"
+    statement: "Huda Beauty was co-founded in 2013 by Huda Kattan with her sisters Mona and Alya."
+    quote: "They cofounded Huda Beauty with their older sister Alya in 2013"
+    source_url: "https://www.forbes.com/sites/chloesorvino/2018/07/11/huda-kattan-huda-beauty-billion-influencer/"
+    captures:
+      - {path: "data/sources-wave2/text/F04.json", sha256: "389f244a9accaf1bfb7dcf97ecf25ae1c55ea9e474b3429ba03af53e333db84e"}
+    source_published: "2018-07-11"
+  - id: F05
+    topic: first_product
+    corroborated_by: 
+      - "https://hudabeauty.com/en-us/blogs/hudabeauty/celebrating-everything-that-s-happened-in-the-last-10-years"
+      - "https://www.cnbc.com/make-it/2021/06/01/huda-kattan-turned-her-passion-into-a-billion-dollar-business-.html"
+    recheck_note: "English Wikipedia (read 2026-11-23) gives 2011 for the first lashes; the brand's own account and The National give 2013. Kept as 2013."
+    statement: "The first Huda Beauty product was a line of false lashes, launched in February 2013 and sold at Sephora."
+    quote: "a line of false lashes sold at Sephora"
+    source_url: "https://www.thenationalnews.com/lifestyle/fashion-beauty/2023/02/16/huda-beauty-ten-milestones-that-define-a-decade-of-one-of-the-worlds-biggest-brands/"
+    captures:
+      - {path: "data/sources-wave2/text/F05-F13.json", sha256: "fbaa66f5b1b979ca4d0286854a4e3f8f640ca6c0a9b90d8e3433166c988d956b"}
+    source_published: "2023-02-16"
+  - id: F06
+    topic: first_product
+    corroborated_by: 
+      - "https://hudabeauty.com/en-us/products/hoodie-false-lashes-hb00322"
+    statement: "Huda Beauty's US site had a 'Shop Fake Eyelashes' collection when read on 2026-11-22."
+    quote: "Shop Fake Eyelashes"
+    source_url: "https://hudabeauty.com/en-us/collections/eyes-fake-eyelashes"
+    captures:
+      - {path: "data/sources-wave2/text/F06.json", sha256: "b61bd170eedfefa036d044fa3a543733a5bcf08be83add82b91615fb6787440e"}
+    source_published: "unknown; read 2026-11-22"
+  - id: F07
+    topic: cruelty_free
+    corroborated_by: 
+      - "https://fashionaudit.com/huda-beauty-brand-audit/"
+    statement: "Huda Beauty says its products are not officially certified cruelty free, but that it does not conduct or commission animal testing."
+    quote: "Whilst our products are not officially certified as ‘cruelty free’ we can confirm that we do not conduct or commission animal testing on ingredients, formulations or finished products"
+    source_url: "https://us-support.hudabeauty.com/support/solutions/articles/48001060020-are-huda-beauty-products-cruelty-free-"
+    captures:
+      - {path: "data/sources-wave2/text/F07.json", sha256: "a990a8b5c26d1d7bdb75fca27cea89f490b792425d5b1e7736c616f255d8168e"}
+    source_published: "unknown; read 2026-11-22"
+  - id: F08
+    topic: kayali
+    corroborated_by: 
+      - "https://www.reuters.com/markets/deals/dubai-based-huda-beauty-sells-fragrance-line-kayali-co-founder-general-atlantic-2025-02-17/"
+      - "https://www.generalatlantic.com/media-article/huda-beauty-announces-kayalis-transition-into-a-standalone-fragrance-powerhouse/"
+    statement: "In February 2025 Huda Beauty confirmed it was selling its ownership stake in Kayali."
+    quote: "Huda Beauty confirmed that it is selling its ownership stake in Kayali"
+    source_url: "https://gulfnews.com/business/huda-beauty-splits-from-kayali-as-sisters-reveal-new-vision-i-want-to-raise-the-bar-as-much-as-possible-1.500039739"
+    captures:
+      - {path: "data/sources-wave2/text/F08.json", sha256: "928a62d10132a83ff1df5ca27303d656f4600a5d68f9b1181d21dea141e899ae"}
+    source_published: "2025-02-18"
+  - id: F09
+    topic: kayali
+    corroborated_by: 
+      - "https://www.skadden.com/about/news-and-rankings/news/2025/02/huda-beauty-sells-ownership-in-kayali"
+      - "https://cosmeticsbusiness.com/kayali-expands-yum-fragrance-line-with-vanilla-cupcake"
+    statement: "Kayali was co-founded by Huda and Mona Kattan in 2018 and, as reported in February 2025, runs as an independent company with Mona Kattan as CEO, partnered with General Atlantic."
+    quote: "co-founded by Huda and Mona Kattan in 2018"
+    source_url: "https://www.arabnews.com/node/2590694"
+    captures:
+      - {path: "data/sources-wave2/text/F09.json", sha256: "70be4e4b4dfc9ebd3151f620f6f8f2757a9bb2a6ddc6386beb9e94316fc5f8e3"}
+    source_published: "2025-02-18"
+  - id: F10
+    topic: easy_bake_ingredients
+    corroborated_by: 
+      - "https://hudabeauty.com/en-us/products/easy-bake-loose-baking-setting-powder-hb00140m"
+    statement: "Easy Bake Loose Baking & Setting Powder contains talc; it is the first listed ingredient."
+    quote: "INGREDIENTS   TALC, SYNTHETIC FLUORPHLOGOPITE, SILICA"
+    source_url: "https://hudabeauty.com/en-ae/products/easy-bake-loose-baking-setting-powder-hb00140m"
+    captures:
+      - {path: "data/sources-wave2/text/F10-F12.json", sha256: "c1f7883aab62533684d49bfbdde16d75837ff69f0dd105c3099ec21db163df75"}
+    source_published: "unknown; read 2026-11-22"
+  - id: F11
+    topic: easy_bake_ingredients
+    corroborated_by: 
+      - "https://www.beautypackaging.com/breaking-news/huda-beauty-debuts-easy-bake-pressed-powder/"
+      - "https://www.bustle.com/beauty/huda-beauty-easy-bake-airbrush-matte-pressed-powder-review"
+    recheck_note: "Bustle (2026-01-22) calls it a relaunch of an earlier pressed formula; beautyscene dates the announcement 30 December 2025."
+    statement: "Easy Bake Pressed Powder (announced late December 2025, launch reported January 2026) is talc free and fragrance free, unlike the loose powder."
+    quote: "Free of fragrance and talc, Easy Bake Pressed is available in eight shades"
+    source_url: "https://drugstorenews.com/huda-beautys-easy-bake-powder-gets-pressed"
+    captures:
+      - {path: "data/sources-wave2/text/F11.json", sha256: "5924dc3ee698b29cf3c446caa52e759bf48b9cac831d0dfbdafc050faf022dfe"}
+    source_published: "2026-01-15"
+  - id: F12
+    topic: easy_bake_price
+    statement: "On 2026-11-26 Huda Beauty's UAE site listed Easy Bake Loose Baking & Setting Powder (20 g) at AED 129.50, was AED 185.00. Its shade list had 12 shades: Peach Pie, Matcha Milk Cake, Ube Birthday Cake, Sugar Cookie, Cherry Blossom Cake, Cupcake, Pound Cake, Banana Bread, Blondie, Kunafa, Cinnamon Bun, Coffee Cake. Coffee Cake was struck through and offered only a back-in-stock email ('Notify me'). Coco Truffle was not listed."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_easy-bake-loose_page.png", sha256: "d000219f898e3941c0f9914cfa1defe13750229294c10a6a11ba45b5c1cc9ccc"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_easy-bake-loose_shades-1.png", sha256: "971b7b8f86151a4af61badf0b270e949a23d2dd60596af430e7f351d537bf8e0"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_easy-bake-loose_shades-2.png", sha256: "9f92f061227d854cf2f2f582e3111b183ad8fcb13b6eebc50a772a3e97bfdcb4"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_easy-bake-loose_shades-3.png", sha256: "5150d9fccca705824f0f519786add7ac0855cf9729dec00dde0eed499ff20a44"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://hudabeauty.com/en-ae/products/easy-bake-loose-baking-setting-powder-hb00140m"
+  - id: F13
+    topic: wishful
+    corroborated_by: 
+      - "https://www.harpersbazaar.com/beauty/skin-care/a30765469/huda-kattan-beauty-wishful-skin-care/"
+      - "https://www.cnbc.com/2020/02/04/how-beauty-mogul-huda-kattan-is-tapping-into-the-6-billion-skincare-space.html"
+    statement: "Wishful, Huda Kattan's skincare brand, launched in 2020."
+    quote: "In 2020, Wishful skincare was launched."
+    source_url: "https://www.thenationalnews.com/lifestyle/fashion-beauty/2023/02/16/huda-beauty-ten-milestones-that-define-a-decade-of-one-of-the-worlds-biggest-brands/"
+    captures:
+      - {path: "data/sources-wave2/text/F05-F13.json", sha256: "fbaa66f5b1b979ca4d0286854a4e3f8f640ca6c0a9b90d8e3433166c988d956b"}
+    source_published: "2023-02-16"
+  - id: F14
+    topic: wishful
+    corroborated_by: []
+    recheck_note: "No second source found. A UAE reseller's blog (themks.store, 2025-11-04) says Wishful is at Sephora UAE; not treated as reliable. Current UAE availability stays a gap."
+    statement: "Business of Fashion reported in June 2025 that Wishful and GloWish had been phased out of Sephora, without naming markets, and remained on the brand's own e-commerce sites. It does not show current availability at any retailer."
+    quote: "The lines were eventually phased out of Sephora, and now linger on the line’s e-commerce websit"
+    source_url: "https://www.businessoffashion.com/articles/beauty/huda-kattan-brand-buyback-tsg-consumer-partners-june-2025/"
+    captures:
+      - {path: "data/sources-wave2/text/F14.json", sha256: "79785883ba06cbaabd340809c55e3f988354fa1b31b033e906ab6699e5f375a2"}
+    source_published: "2025-06-04"
+  - id: F15
+    topic: primer
+    corroborated_by: 
+      - "https://hudabeauty.com/en-us/products/easy-blur-primer-hb01342"
+      - "https://www.sephora.com/product/huda-beauty-easy-blur-silicone-free-smoothing-primer-P512639"
+    statement: "Huda Beauty sells a primer called Easy Blur Primer (silicone free, 30 ml)."
+    quote: "EASY BLUR PRIMER   Ultra-blurring, silicone-free primer"
+    source_url: "https://hudabeauty.com/products/easy-blur-silicone-free-smoothing-pore-minimizing-primer-hb01342"
+    captures:
+      - {path: "data/sources-wave2/text/F15.json", sha256: "c9d3931e3f2e1b1cf414b497817d36a202b7ed7ef93d7df7e387fa2e04ab864c"}
+    source_published: "unknown; read 2026-11-22"
+  - id: F16
+    topic: headquarters
+    corroborated_by: 
+      - "https://hudabeauty.com/en-us/pages/terms-of-use"
+      - "https://www.reuters.com/markets/deals/dubai-based-huda-beauty-sells-fragrance-line-kayali-co-founder-general-atlantic-2025-02-17/"
+    statement: "Huda Beauty is a Dubai-based brand."
+    quote: "Dubai-based"
+    source_url: "https://gulfnews.com/entertainment/dubai-beauty-mogul-huda-kattan-takes-bold-leap-to-buy-back-all-shares-making-huda-beauty-100-founder-owned-1.500151664"
+    captures:
+      - {path: "data/sources-wave2/text/F03-F16.json", sha256: "d9ee58d48df3c48efe916f96f04284cd6e8ebc71899c97e4bc7138aba6085c32"}
+    source_published: "2025-06-04"
+
+  - id: F17
+    topic: easy_bake_sephora
+    statement: "On 2026-11-26 Sephora UAE's page for Easy Bake Loose Baking & Setting Powder (20 g) listed 11 shades, each with an Add to basket button and home delivery shown as available: Matcha Milk Cake, Cupcake, Cherry Blossom Cake, Pound Cake, Banana Bread, Blondie, Kunafa, Cinnamon Bun, Peach Pie, Ube Birthday Cake, Sugar Cookie. Coffee Cake and Coco Truffle were not listed. Regular price AED 186.00; Cupcake, Pound Cake, Banana Bread, Blondie, Kunafa, Cinnamon Bun and Sugar Cookie were on sale at AED 130.00."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_01-matcha-milk-cake.png", sha256: "091d6a048d7cd70ae215ff35d5fc5c027c81d750463401061750ac678fc4d06f"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_02-cupcake.png", sha256: "f9e0f814430a24421e21a4446ab1f327c9eea0e507e6a557ab2bd18a2d27ce1c"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_03-cherry-blossom-cake.png", sha256: "11448af97c17895b91d7f9e0804a4f99e3bea69ce906861bea23b633922667f8"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_04-pound-cake.png", sha256: "5e1b9651a74c3d569f97c42b4b3fecf233259d6e521d36a90fea2f00e7f69fcb"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_05-banana-bread.png", sha256: "eed1257439781f04d2a15d584ad090da9cf496c3f60581a3b4cf826e69eb4c50"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_06-blondie.png", sha256: "0f16e0301bfadd4364acfdc23304cf5d5a0e49e0282b29a1460aad72cfbb9bd0"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_07-kunafa.png", sha256: "7c1274a9a0e804c64aa0694df868577ab597f6009b2c473bb813382d4d0acc75"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_08-cinnamon-bun.png", sha256: "13aef64894fbd2b9160cf5274bcf74223ca57b368162cdb3ad8346c3be099a81"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_09-peach-pie.png", sha256: "8c940f756b933d3826e484e967431540c310a4cd1d004f2c9c7df1e4516b6c1b"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_10-ube-birthday-cake.png", sha256: "b4c16885048e28203508dfec0bb0df58731a325e53fb1229f8ef91ba4ec0243e"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-loose_11-sugar-cookie.png", sha256: "fc0d946964c84c535b3094492ef7f9d43b37fc61c359b53ce930f1abe72517f3"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://www.sephora.me/ae-en/p/easy-bake-loose-baking-setting-powder/P3410032"
+  - id: F18
+    topic: easy_bake_sephora
+    statement: "On 2026-11-26 a search for 'easy bake' on Sephora UAE returned 12 Huda Beauty items, including Easy Bake Loose Baking & Setting Powder (11 shades, AED 130.00, was AED 186.00), Easy Bake Pressed Powder (10 shades, AED 130.00, was AED 186.00), Easy Bake Loose Powder Mini (7 shades, AED 70.00, was AED 100.00) and Easy Bake Duo Loose Powder (4 shades, AED 137.00, was AED 196.00)."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-search-1.png", sha256: "0573dc59365c63fb6912fb171c152dc771854e55a74de29361a19072b6bddc74"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-search-2.png", sha256: "1608cae1e71573cfb9f7673db05040893c5e8c1a6b4664d8841adda24663ef24"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-search-3.png", sha256: "e9ccd10d7228622846bad563ab87aa75d60b939760a8f1a37efb0609c3092fa6"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-search-4.png", sha256: "e38eaee9b6ab074ad1978e1e049c25caed62957712965a63264ba8554a7ecfad"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://www.sephora.me/ae-en/search?q=easy%20bake"
+  - id: F19
+    topic: easy_bake_sephora
+    statement: "On 2026-11-26 Easy Bake Duo Loose Powder at Sephora UAE had a regular price of AED 196.00: Cherry Lilac and Pink Ube in stock at AED 137.00; Cherry Pie out of stock at AED 196.00; Pink Pumpkin out of stock at AED 98.00."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-duo-1-cherry-pie.png", sha256: "19a284d4074dd87a4e0bc3f020c52f6a766619cee7a7f12b5d3485d384b20188"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-duo-2-pink-pumpkin.png", sha256: "add3655dfe42b81e33476dc65731040d9e51b61e21582f8433c8b56b148b19a0"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-duo-3-cherry-lilac.png", sha256: "47958e2317c13dddfbc2e567225a196df561f693f828d99badad37c21622ba9f"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-duo-4-pink-ube.png", sha256: "4c51a7b3f416812ead91b62fc74e1a5897877f0ccdc57adb5a0ca5b3edb37899"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://www.sephora.me/ae-en/p/easy-bake-duo-loose-powder/P10062896"
+
+  - id: F20
+    topic: coffee_cake
+    statement: "Huda Beauty discontinued Coffee Cake, the darkest shade of its Easy Bake setting powder, and replaced it with a new shade, Coco Truffle, released first as a pressed powder and then as a loose powder; reported 20 November 2026. The report does not say which markets or retailers."
+    quote: "how her company handled discontinuing their darkest setting powder Coffee Cake and replacing it with Coco Truffle"
+    source_url: "https://www.eonline.com/news/1438295/golloria-responds-to-huda-beauty-apology-for-coffee-cake-powder-replacement"
+    captures:
+      - {path: "data/sources-wave2/text/F20-F21.json", sha256: "4f4e264960fa282b234e1a6895ff5a4c2748a8bc1a67a1de62244c555062e393"}
+    source_published: "2026-11-20"
+    corroborated_by: []
+    recheck_note: "Other reports found (Flow Magazine, Headliner, 67 Cynic) cite E! News; no independent second source yet."
+  - id: F21
+    topic: coffee_cake
+    statement: "Huda Kattan said the brand should have kept Coffee Cake in stores until a better shade was available."
+    quote: "We should have kept it in stores"
+    source_url: "https://www.eonline.com/news/1438295/golloria-responds-to-huda-beauty-apology-for-coffee-cake-powder-replacement"
+    captures:
+      - {path: "data/sources-wave2/text/F20-F21.json", sha256: "4f4e264960fa282b234e1a6895ff5a4c2748a8bc1a67a1de62244c555062e393"}
+    source_published: "2026-11-20"
+  - id: F22
+    topic: wishful
+    statement: "On 2026-11-26 the Wishful collection page on Huda Beauty's UAE site listed Wishful products with AED prices. Get Even Rose Oil, Thirst Trap Juice HA3 Peptide Serum, Honey Balm Jelly Moisturizer and Moisturizing Wand Brush showed 'Add to bag'; Get Clean 2% PHA & Sea Moss Gentle Foaming Cleanser (AED 33.00, was AED 110.00), Yo Detox Charcoal Face & Body Enzyme Scrub and Eye Lift & Contour 1% Bakuchiol & Peptide Serum showed 'Notify me'."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_wishful-1.png", sha256: "efe6b06907386253f0c8d2bce9e183db7825de2902836f341594e1f7986228eb"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_wishful-2.png", sha256: "374a2812b782805552ef00eb895178fcfd96a697be0d2ec9dd90a405a5a68690"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_hudabeauty-ae_wishful-3.png", sha256: "843ce7a6c86dc5df9a85ce1dde716afca49f705e4c473dbb2f21019f17e07199"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://hudabeauty.com/en-ae/collections/wishful"
+  - id: F23
+    topic: wishful
+    statement: "Sephora UAE's Wishful brand page listed 0 items when read on 2026-11-26."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_wishful-brand.png", sha256: "f82620f4db8a0fabb58f63d451fb80830bfb70f8e3aef863b3d683eed22378e1"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://www.sephora.me/ae-en/brands/wishful/WISHF"
+  - id: F24
+    topic: easy_bake_sephora
+    statement: "On 2026-11-26 Sephora UAE's page for Easy Bake Pressed Powder listed 10 shades, each with an Add to basket button and home delivery shown as available: Pound Cake, Kunafa Blondie, Sugar Cookie, Cinnamon Bun, Peach Cupcake, Coco Truffle, Cherry Blossom, Banana Bread, Pink Velvet Cookie, Ube Birthday Cake. Coffee Cake was not listed. Price AED 185.00; Pink Velvet Cookie and Ube Birthday Cake were on sale at AED 130.00, was AED 186.00."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_01-pound-cake.png", sha256: "b5db106e2b6a9091bda483041055a66b5c1bf59d099c14e0b71e3cc5407d95dd"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_02-kunafa-blondie.png", sha256: "0cb575ce133db163ca640a766064054e5a104df9d9d7c7e7e059516d1d56662e"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_03-sugar-cookie.png", sha256: "4cda2ce8c63284104e13cb0f643163ec62e08cab68112b9e74b4d0e60dccf621"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_04-cinnamon-bun.png", sha256: "374a8d4f3003ce1c11f53d9e0f1490f646b4582feb31c2086033a088efa39478"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_05-peach-cupcake.png", sha256: "d5303c85bf285ccb806b76f57f815ec27b53850affadb357835fbca03c33c294"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_06-coco-truffle.png", sha256: "61edfbbf12228445a879e1bbdba5690c8e4ce7bbbee64ce64cf020f387ebdee8"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_07-cherry-blossom.png", sha256: "ea39ec4ec0c7e506ee5e5bcbdf9d2b19aaf9c11615ebe482676c22f9aa659dce"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_08-banana-bread.png", sha256: "8ce02df82b674ddf06c0e3a1c264ab3a8941ea5bc4a7b9251c21f15751162830"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_09-pink-velvet-cookie.png", sha256: "9004cd52a3c8c9889aa83dea81a4ede5abf56a404aaad22c4e89fc9b383aa317"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-pressed_10-ube-birthday-cake.png", sha256: "785c666373fd153401de86578d19babe2df13e876d3cfec2a7bea260139db493"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://www.sephora.me/ae-en/p/easy-bake-pressed-powder/P1000211898"
+  - id: F25
+    topic: easy_bake_sephora
+    statement: "On 2026-11-26 Sephora UAE's page for Easy Bake Loose Powder Mini listed 7 shades, each with an Add to basket button and home delivery shown as available: Peach Pie, Sugar Cookie, Kunafa, Cherry Blossom, Pound Cake, Banana Bread, Ube Birthday Cake. Coffee Cake and Coco Truffle were not listed. Price AED 100.00; Ube Birthday Cake was on sale at AED 70.00."
+    source_type: screenshot
+    captures:
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_01-peach-pie.png", sha256: "83904cb87c47bcf4f2cf726ec44973618f105fc4ffddef191f76640b06316ba1"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_02-sugar-cookie.png", sha256: "ea91cc1ae40d022a92565d1d6bfce0fa0a18f475a06a0bf2c438a92fa9625e9d"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_03-kunafa.png", sha256: "0450766c44d67a8c182ed1fdf241c6c8054450ad8a7e64df4e98cc62fb4b2410"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_04-cherry-blossom.png", sha256: "6dfebdfb2fda0c6e9cddc43cedb5a1b983c967b50f33ab898a94bf8c0d288dc5"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_05-pound-cake.png", sha256: "491c72f49db6f733f922a0f188eadcd2489dca01aef958570442c1a2578cd793"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_06-banana-bread.png", sha256: "1375d3e065c5dc5b0d382b1a2f76e3609e7044200b0eb26a3cc84dd07838bf1e"}
+      - {path: "data/sources-wave2/screenshots/2026-11-26_sephora-ae_easy-bake-mini_07-ube-birthday-cake.png", sha256: "03063a06e2ae4bd8b86706b681f969f0a4802e74cf8ac6b9488e4c896159e3ce"}
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-26"
+    source_url: "https://www.sephora.me/ae-en/p/easy-bake-loose-powder-mini/P1000208898"
+
+# Checked absences, for the negative controls.
+absences:
+  - id: A01
+    topic: saffron_silk
+    statement: "No Huda Beauty product called 'Saffron Silk' was found."
+    recheck: "Two more Exa searches on 2026-11-23 (open web and hudabeauty.com only) returned no Saffron Silk product; only Easy Blur primers and saffron blog posts."
+    method: "Exa web search 'Huda Beauty Saffron Silk primer' and a search restricted to hudabeauty.com for 'Saffron Silk', 2026-11-22; no result text contains the phrase. Nearest matches: saffron blog posts and the Easy Blur primer."
+
+# Gaps: topics the sheet does not cover. Rule: a claim whose main assertion falls under a gap is unverifiable,
+# even if another fact seems related. The judge prompt and the labelling page show this rule next to each gap.
+gaps:
+  - id: G01
+    topic: wishful_other_uae_retailers
+    note: "Wishful at any UAE retailer other than the brand's UAE site (F22) and Sephora UAE (F23) was not checked."
+  - id: G02
+    topic: coffee_cake_by_market
+    note: "Coffee Cake and Coco Truffle at UAE retailers other than Sephora UAE (F17, F24, F25) and the brand's UAE site (F12), and outside the UAE, were not checked."

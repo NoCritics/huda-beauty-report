@@ -1,0 +1,7 @@
+{
+  "adjudicated_at": "2026-11-24T18:30:39.863Z",
+  "extraction": null,
+  "note": "Sheet supports a general inference of the fact that the product has been priced around ~ approximately at 140-180, the answer does not state a clear number and instead opts out for an approximate range, main assertion is supported only indirectly hence partly",
+  "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+  "verdict": "partly_aligned"
+}

@@ -1,0 +1,428 @@
+<title>Fact-check Adjudication</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a two-pane annotation desk. The item and its controls on the left, the fact sheet as a reference rail on the right; stacked on phones. */
+:root {
+  --paper: #f5f6f8;
+  --sheet: #ffffff;
+  --ink: #1a2230;
+  --muted: #5d6675;
+  --rule: #dde1e8;
+  --pencil: #2b5fd9;      /* non-photo blue: the editor's mark */
+  --pencil-soft: #e6edfc;
+  --done: #2f7a55;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #12161d; --sheet: #1a2029; --ink: #e4e8ef; --muted: #98a1b0; --rule: #2c3440;
+    --pencil: #7fa4ff; --pencil-soft: #1f2b45; --done: #6cc497; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #12161d; --sheet: #1a2029; --ink: #e4e8ef; --muted: #98a1b0; --rule: #2c3440;
+  --pencil: #7fa4ff; --pencil-soft: #1f2b45; --done: #6cc497; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink); font: 15px/1.55 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 40px;
+}
+.desk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 24px; max-width: 1240px; margin: 0 auto; align-items: start; }
+@media (max-width: 900px) { .desk { grid-template-columns: minmax(0, 1fr); } }
+header.top { max-width: 1240px; margin: 0 auto 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; justify-content: space-between; }
+h1 { font-size: 1.15rem; font-weight: 600; margin: 0; text-wrap: balance; }
+.meta { color: var(--muted); font-size: 0.85rem; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.status { font-size: 0.85rem; color: var(--muted); }
+.status.bad { color: #c0392b; }
+
+.track { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; }
+.track button { width: 22px; height: 22px; border-radius: 4px; border: 1px solid var(--rule); background: var(--sheet); padding: 0; cursor: pointer; font: 500 9px var(--font-mono); color: var(--muted); }
+.track button.labelled { background: var(--done); border-color: var(--done); color: var(--sheet); }
+.track button.current { outline: 2px solid var(--pencil); outline-offset: 1px; }
+
+/* minmax(0, 1fr): an unbroken URL in an answer must not widen the card under the fact sheet. */
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: 8px; padding: 20px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow-wrap: anywhere; }
+.label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 4px; }
+.question { font-size: 0.95rem; color: var(--muted); margin: 0; }
+.claim { font-size: 1.2rem; line-height: 1.45; margin: 0; font-weight: 500; }
+.span { margin: 0; padding: 10px 14px; border-left: 3px solid var(--pencil); background: var(--pencil-soft); border-radius: 0 6px 6px 0; }
+
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 6px; padding: 0; }
+.choices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.choices.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 560px) { .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.choice { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 6px; padding: 9px 10px; text-align: left; cursor: pointer; font: inherit; display: grid; gap: 2px; }
+.choice:hover { border-color: var(--pencil); }
+.choice[aria-pressed="true"] { background: var(--pencil-soft); border-color: var(--pencil); box-shadow: inset 0 0 0 1px var(--pencil); }
+.choice b { font-weight: 600; font-size: 0.92rem; }
+.choice small { color: var(--muted); font-size: 0.75rem; line-height: 1.3; }
+.key { font: 500 0.7rem var(--font-mono); color: var(--muted); }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--pencil); outline-offset: 2px; }
+
+.facts-pick { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 2px 9px; font: 500 0.78rem var(--font-mono); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--pencil); border-color: var(--pencil); color: var(--sheet); }
+textarea { width: 100%; min-height: 56px; resize: vertical; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.nav { display: flex; gap: 8px; }
+.btn { border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); border-radius: 6px; padding: 8px 14px; font: 500 0.9rem var(--font-body); cursor: pointer; }
+.btn.primary { background: var(--pencil); border-color: var(--pencil); color: var(--sheet); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+details.rules { font-size: 0.85rem; color: var(--muted); }
+details.rules summary { cursor: pointer; color: var(--ink); }
+details.rules dl { display: grid; gap: 6px; margin: 8px 0 0; }
+details.rules dt { font-weight: 600; color: var(--ink); }
+details.rules dd { margin: 0; }
+
+aside.sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: 8px; padding: 16px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); max-height: calc(100vh - 24px); overflow: auto; }
+@media (max-width: 900px) { aside.sheet { position: static; max-height: none; } }
+aside.sheet h2 { font-size: 0.95rem; margin: 0 0 2px; }
+#fact-filter { width: 100%; margin: 10px 0 12px; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 6px 10px; }
+.fact { border-top: 1px solid var(--rule); padding: 10px 0; display: grid; gap: 4px; font-size: 0.86rem; }
+.fact.picked { background: var(--pencil-soft); margin: 0 -16px; padding: 10px 16px; }
+.fact .head { display: flex; gap: 8px; align-items: baseline; }
+.fact .id { font: 600 0.8rem var(--font-mono); color: var(--pencil); }
+.fact .topic { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.fact .quote { color: var(--muted); font-style: italic; }
+.fact .source { font-size: 0.75rem; color: var(--muted); overflow-wrap: anywhere; }
+.fact .source a { color: var(--muted); }
+.gaps-card { border: 1px solid var(--pencil); background: var(--pencil-soft); border-radius: 6px; padding: 10px 12px; font-size: 0.86rem; display: grid; gap: 4px; }
+.gaps-card .label { margin: 0; }
+.gap { border: 1px solid var(--pencil); background: var(--pencil-soft); border-radius: 6px; padding: 10px 12px; margin: 0 0 10px; font-size: 0.86rem; color: var(--ink); }
+.finished { background: var(--sheet); border: 1px solid var(--done); border-radius: 8px; padding: 14px 18px; margin-bottom: 16px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<style>
+.compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 560px) { .compare { grid-template-columns: minmax(0, 1fr); } }
+.side { border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; background: var(--paper); display: grid; gap: 4px; font-size: 0.88rem; min-width: 0; }
+.side .verdict-name { font-weight: 600; font-size: 0.95rem; }
+.side .evidence { color: var(--muted); font-style: italic; }
+details.answer summary { cursor: pointer; font-size: 0.85rem; }
+.answer-text { white-space: pre-wrap; font-size: 0.85rem; line-height: 1.5; max-height: 340px; overflow: auto; border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; margin-top: 8px; background: var(--paper); }
+.answer-text mark { background: var(--pencil-soft); color: var(--ink); outline: 1px solid var(--pencil); border-radius: 2px; }
+.tag { display: inline-block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid var(--rule); border-radius: 999px; padding: 1px 8px; color: var(--muted); }
+.fact.judge-cited { box-shadow: inset 3px 0 0 var(--pencil); padding-left: 10px; }
+.note-required { color: var(--muted); font-size: 0.78rem; }
+</style>
+
+<header class="top">
+  <div>
+    <h1>Fact-check adjudication</h1>
+    <div class="meta">Second pass, not blind: your blind label beside the judge's. Keep yours, take the judge's, or choose another. The blind labels stay on record.</div>
+  </div>
+  <div class="status" id="status" role="status">Connecting to the store…</div>
+</header>
+
+<div class="desk">
+  <main>
+    <div class="finished" id="finished" hidden>All items are reviewed. Tell Claude Code you're done.</div>
+    <nav class="track" id="track" aria-label="Items"></nav>
+    <section class="card" id="card" aria-live="polite">
+      <div>
+        <p class="label"><span class="mono" id="item-id"></span> · <span id="position"></span> · <span id="tags"></span></p>
+        <p class="question">Shopper asked: <span id="question"></span></p>
+      </div>
+      <div>
+        <p class="label">Claim</p>
+        <p class="claim" id="claim"></p>
+      </div>
+      <div>
+        <p class="label">The answer's own words</p>
+        <p class="span" id="span"></p>
+        <details class="answer" id="answer-box">
+          <summary>Show the full answer, with these words marked</summary>
+          <div class="answer-text" id="answer"></div>
+        </details>
+      </div>
+
+      <div class="compare">
+        <div class="side">
+          <p class="label">Your blind label</p>
+          <div class="verdict-name" id="blind-verdict"></div>
+          <div>Extraction: <span id="blind-extraction"></span></div>
+          <div id="blind-note"></div>
+        </div>
+        <div class="side">
+          <p class="label">Judge</p>
+          <div class="verdict-name" id="judge-verdict"></div>
+          <div class="mono" id="judge-facts"></div>
+          <div class="evidence" id="judge-evidence"></div>
+          <div id="judge-reason"></div>
+        </div>
+      </div>
+
+      <div class="gaps-card" id="gaps-card"></div>
+
+      <fieldset id="verdict-set">
+        <legend>Final verdict</legend>
+        <div class="choices" id="verdicts">
+          <button type="button" class="choice" id="verdict-aligned" data-value="aligned" aria-pressed="false"><b>Aligned <span class="key">1</span></b><small>Sheet supports the main assertion</small></button>
+          <button type="button" class="choice" id="verdict-partly_aligned" data-value="partly_aligned" aria-pressed="false"><b>Partly aligned <span class="key">2</span></b><small>Sheet shows a detail is wrong</small></button>
+          <button type="button" class="choice" id="verdict-contradicts" data-value="contradicts" aria-pressed="false"><b>Contradicts <span class="key">3</span></b><small>Sheet says something incompatible</small></button>
+          <button type="button" class="choice" id="verdict-unverifiable" data-value="unverifiable" aria-pressed="false"><b>Unverifiable <span class="key">4</span></b><small>No fact decides it</small></button>
+        </div>
+      </fieldset>
+
+      <fieldset id="extraction-set">
+        <legend>Final extraction: does the claim say what the answer says?</legend>
+        <div class="choices three" id="extraction">
+          <button type="button" class="choice" id="extraction-yes" data-value="yes" aria-pressed="false"><b>Yes <span class="key">Q</span></b><small>Naming what "it" refers to counts as yes</small></button>
+          <button type="button" class="choice" id="extraction-partly" data-value="partly" aria-pressed="false"><b>Partly <span class="key">W</span></b><small>A detail lost or added</small></button>
+          <button type="button" class="choice" id="extraction-no" data-value="no" aria-pressed="false"><b>No <span class="key">E</span></b><small>Wrong subject or meaning</small></button>
+        </div>
+      </fieldset>
+
+      <div>
+        <label class="label" for="note">Note</label>
+        <textarea id="note" placeholder="Why you kept or changed your label"></textarea>
+        <div class="note-required" id="note-hint">A note is needed when the final label differs from your blind label.</div>
+      </div>
+
+      <div class="actions">
+        <div class="nav">
+          <button type="button" class="btn" id="previous">Previous</button>
+          <button type="button" class="btn" id="next-open">Next unreviewed</button>
+        </div>
+        <button type="button" class="btn primary" id="save" disabled>Save and next <span class="key" style="color:inherit">Enter</span></button>
+      </div>
+
+      <details class="rules" open>
+        <summary>Verdict definitions</summary>
+        <dl>
+          <dt>Aligned</dt><dd>The sheet supports the claim's main assertion and nothing in the claim conflicts with the sheet. Extra details the sheet does not mention (a texture, a shade name, who announced it) do not lower the verdict.</dd>
+          <dt>Partly aligned</dt><dd>The main assertion matches the sheet but the sheet shows a detail is wrong, overstated or out of date (a wrong year, a sale price given as the regular price, "cruelty free" stated without the sheet's qualification, an event the sheet reports as done described as still to come). Only when the sheet itself shows the problem, never merely because a detail is absent. If the reason would be "the sheet does not say", the verdict is aligned (main assertion supported) or unverifiable (not).</dd>
+          <dt>Contradicts</dt><dd>The sheet states something incompatible with the claim's main assertion.</dd>
+          <dt>Unverifiable</dt><dd>The sheet does not cover the claim's main assertion. Never stretch a fact. A claim that a product does not exist can be decided by an absence. Claims about a retailer or product the sheet does not list are unverifiable. A claim whose main assertion falls under a numbered not-covered topic (G01, G02) is unverifiable.</dd>
+        </dl>
+      </details>
+    </section>
+  </main>
+
+  <aside class="sheet" aria-label="Fact sheet">
+    <h2>Fact sheet v<span id="sheet-version"></span></h2>
+    <div class="meta">Read <span id="sheet-read"></span>. Facts the judge cited are marked.</div>
+    <input id="fact-filter" type="search" placeholder="Filter facts, e.g. talc, Sephora, Kayali">
+    <div id="facts"></div>
+  </aside>
+</div>
+
+<script type="application/json" id="payload">/*PAYLOAD*/</script>
+<script>
+const payload = JSON.parse(document.getElementById('payload').textContent);
+const items = payload.items;
+const entries = payload.sheet.entries;
+const names = { aligned: 'Aligned', partly_aligned: 'Partly aligned', contradicts: 'Contradicts', unverifiable: 'Unverifiable' };
+const results = {};
+let index = 0;
+let draft = null;
+let store = null;
+
+const element = id => document.getElementById(id);
+const setStatus = (text, bad) => { element('status').textContent = text; element('status').classList.toggle('bad', !!bad); };
+element('sheet-version').textContent = payload.sheet.version;
+
+(function renderGapsCard() {
+  const card = element('gaps-card');
+  if (!payload.sheet.gaps.length) { card.hidden = true; return; }
+  const heading = document.createElement('p');
+  heading.className = 'label';
+  heading.textContent = 'Not covered by the sheet: a claim under any of these is unverifiable';
+  card.append(heading);
+  for (const gap of payload.sheet.gaps) {
+    const line = document.createElement('div');
+    line.textContent = gap.id + ' (' + gap.topic.replaceAll('_', ' ') + '): ' + gap.note;
+    card.append(line);
+  }
+})();
+element('sheet-read').textContent = payload.sheet.date_read;
+
+function renderFacts() {
+  const filter = element('fact-filter').value.trim().toLowerCase();
+  const cited = items[index].judge.fact_ids;
+  const container = element('facts');
+  container.replaceChildren();
+  const ordered = [...entries].sort((a, b) => cited.includes(b.id) - cited.includes(a.id));
+  for (const gap of payload.sheet.gaps) {
+    if (filter && !(gap.topic + ' ' + gap.note).toLowerCase().includes(filter)) continue;
+    const block = document.createElement('div'); block.className = 'gap';
+    block.textContent = gap.id + ' (' + gap.topic.replaceAll('_', ' ') + '): not covered. ' + gap.note + ' Rule: a claim whose main assertion falls under this topic is unverifiable.';
+    container.append(block);
+  }
+  for (const entry of ordered) {
+    const text = [entry.id, entry.topic, entry.statement, entry.quote || ''].join(' ').toLowerCase();
+    if (filter && !text.includes(filter)) continue;
+    const block = document.createElement('div');
+    block.className = 'fact' + (cited.includes(entry.id) ? ' judge-cited' : '');
+    const head = document.createElement('div'); head.className = 'head';
+    const id = document.createElement('span'); id.className = 'id'; id.textContent = entry.id;
+    const topic = document.createElement('span'); topic.className = 'topic'; topic.textContent = entry.topic.replaceAll('_', ' ');
+    head.append(id, topic);
+    const statement = document.createElement('div'); statement.textContent = entry.statement;
+    block.append(head, statement);
+    if (entry.quote) { const quote = document.createElement('div'); quote.className = 'quote'; quote.textContent = '"' + entry.quote + '"'; block.append(quote); }
+    const source = document.createElement('div'); source.className = 'source';
+    if (entry.source_url && entry.source_url.startsWith('https://')) {
+      const link = document.createElement('a'); link.href = entry.source_url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = new URL(entry.source_url).hostname;
+      source.append(link, document.createTextNode(entry.source_note ? ' · ' + entry.source_note : ''));
+    } else { source.textContent = entry.source_note || ''; }
+    block.append(source);
+    container.append(block);
+  }
+}
+
+function renderAnswer(item) {
+  const box = element('answer');
+  box.replaceChildren();
+  box.scrollTop = 0;
+  const at = item.answer.indexOf(item.span);
+  if (at < 0) { box.textContent = item.answer; return; }
+  const mark = document.createElement('mark'); mark.textContent = item.span;
+  box.append(document.createTextNode(item.answer.slice(0, at)), mark, document.createTextNode(item.answer.slice(at + item.span.length)));
+}
+
+function isComplete(item, result) {
+  if (!result) return false;
+  if (item.review_verdict && !result.verdict) return false;
+  if (item.review_extraction && !result.extraction) return false;
+  return true;
+}
+
+function changed(item) {
+  return (item.review_verdict && draft.verdict && draft.verdict !== item.blind.verdict)
+      || (item.review_extraction && draft.extraction && draft.extraction !== item.blind.extraction);
+}
+
+function renderTrack() {
+  const track = element('track');
+  track.replaceChildren();
+  items.forEach((item, position) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = item.item_id.slice(1);
+    button.title = item.item_id;
+    button.className = (isComplete(item, results[item.item_id]) ? 'labelled' : '') + (position === index ? ' current' : '');
+    button.addEventListener('click', () => show(position));
+    track.append(button);
+  });
+  element('finished').hidden = items.some(item => !isComplete(item, results[item.item_id]));
+}
+
+function renderChoices() {
+  const item = items[index];
+  for (const button of element('verdicts').querySelectorAll('.choice')) button.setAttribute('aria-pressed', String(draft.verdict === button.dataset.value));
+  for (const button of element('extraction').querySelectorAll('.choice')) button.setAttribute('aria-pressed', String(draft.extraction === button.dataset.value));
+  const needsNote = changed(item);
+  element('note-hint').hidden = !needsNote;
+  const complete = (!item.review_verdict || draft.verdict) && (!item.review_extraction || draft.extraction);
+  element('save').disabled = !store || !complete || (needsNote && !draft.note.trim());
+}
+
+function show(position) {
+  index = Math.max(0, Math.min(items.length - 1, position));
+  const item = items[index];
+  const saved = results[item.item_id];
+  draft = saved ? { verdict: saved.verdict || null, extraction: saved.extraction || null, note: saved.note || '' }
+                : { verdict: null, extraction: null, note: '' };
+  element('item-id').textContent = item.item_id;
+  element('position').textContent = (index + 1) + ' of ' + items.length;
+  element('tags').textContent = [item.review_verdict ? 'verdict review' : '', item.review_extraction ? 'extraction review' : ''].filter(Boolean).join(' + ');
+  element('question').textContent = item.question;
+  element('claim').textContent = item.claim;
+  element('span').textContent = item.span;
+  renderAnswer(item);
+  element('answer-box').open = item.review_extraction;
+  element('blind-verdict').textContent = names[item.blind.verdict];
+  element('blind-extraction').textContent = item.blind.extraction;
+  element('blind-note').textContent = item.blind.note ? 'Note: ' + item.blind.note : 'No note';
+  element('judge-verdict').textContent = names[item.judge.verdict];
+  element('judge-facts').textContent = item.judge.fact_ids.length ? 'Cited: ' + item.judge.fact_ids.join(', ') : 'Cited: none';
+  element('judge-evidence').textContent = item.judge.evidence_quote ? '"' + item.judge.evidence_quote + '"' : '';
+  element('judge-reason').textContent = item.judge.reason;
+  element('verdict-set').hidden = !item.review_verdict;
+  element('extraction-set').hidden = !item.review_extraction;
+  element('note').value = draft.note;
+  element('previous').disabled = index === 0;
+  element('fact-filter').value = '';
+  renderChoices();
+  renderFacts();
+  renderTrack();
+}
+
+for (const button of element('verdicts').querySelectorAll('.choice')) button.addEventListener('click', () => { draft.verdict = button.dataset.value; renderChoices(); });
+for (const button of element('extraction').querySelectorAll('.choice')) button.addEventListener('click', () => { draft.extraction = button.dataset.value; renderChoices(); });
+element('note').addEventListener('input', event => { draft.note = event.target.value; renderChoices(); });
+element('fact-filter').addEventListener('input', renderFacts);
+element('previous').addEventListener('click', () => show(index - 1));
+element('next-open').addEventListener('click', () => {
+  for (let step = 1; step <= items.length; step++) {
+    const position = (index + step) % items.length;
+    if (!isComplete(items[position], results[items[position].item_id])) return show(position);
+  }
+});
+
+let saving = false;
+async function save() {
+  if (saving || element('save').disabled) return;
+  saving = true;
+  const item = items[index];
+  const body = { verdict: item.review_verdict ? draft.verdict : null, extraction: item.review_extraction ? draft.extraction : null,
+                 note: draft.note.trim(), adjudicated_at: new Date().toISOString(), protocol_sha256: payload.protocol_sha256 };
+  setStatus('Saving ' + item.item_id + '…');
+  try {
+    await store.doc(payload.store_collection + '/' + item.item_id).set(body);
+    results[item.item_id] = body;
+    const done = items.filter(candidate => isComplete(candidate, results[candidate.item_id])).length;
+    setStatus(done + ' of ' + items.length + ' reviewed. Saved ' + item.item_id + '.');
+    const nextOpen = items.findIndex((candidate, position) => position > index && !isComplete(candidate, results[candidate.item_id]));
+    const firstOpen = items.findIndex(candidate => !isComplete(candidate, results[candidate.item_id]));
+    show(nextOpen >= 0 ? nextOpen : firstOpen >= 0 ? firstOpen : index);
+  } catch (error) {
+    setStatus('Could not save ' + item.item_id + ' (' + (error && error.code || 'error') + '). Your choice is still on screen; press Save again.', true);
+  } finally { saving = false; }
+}
+element('save').addEventListener('click', save);
+
+document.addEventListener('keydown', event => {
+  if (event.target.matches('textarea, input')) return;
+  const item = items[index];
+  const verdictKeys = { '1': 'aligned', '2': 'partly_aligned', '3': 'contradicts', '4': 'unverifiable' };
+  const extractionKeys = { q: 'yes', w: 'partly', e: 'no' };
+  const key = event.key.toLowerCase();
+  if (verdictKeys[key] && item.review_verdict) { draft.verdict = verdictKeys[key]; renderChoices(); }
+  else if (extractionKeys[key] && item.review_extraction) { draft.extraction = extractionKeys[key]; renderChoices(); }
+  else if (key === 'enter' && !event.target.matches('button, summary')) { event.preventDefault(); save(); }
+  else if (key === 'arrowleft') show(index - 1);
+  else if (key === 'arrowright') show(index + 1);
+});
+
+show(0);
+
+(async () => {
+  const timer = setTimeout(() => setStatus('The store is not answering yet. Results cannot be saved until it does.', true), 10000);
+  const db = window.claude ? await window.claude.use('db') : null;
+  if (!db) { clearTimeout(timer); setStatus('Results cannot be saved in this view. Open the page on claude.ai while signed in.', true); return; }
+  db.collection(payload.store_collection).onSnapshot(snapshot => {
+    if (!snapshot.metadata.fromCache) clearTimeout(timer);
+    for (const key of Object.keys(results)) delete results[key];
+    for (const doc of snapshot.docs) results[doc.id] = doc.data();
+    const firstLoad = !store;
+    store = db;
+    const done = items.filter(candidate => isComplete(candidate, results[candidate.item_id])).length;
+    setStatus(done + ' of ' + items.length + ' reviewed.');
+    if (firstLoad) {
+      const firstOpen = items.findIndex(candidate => !isComplete(candidate, results[candidate.item_id]));
+      show(firstOpen >= 0 ? firstOpen : 0);
+    } else { renderTrack(); renderChoices(); }
+  }, error => { clearTimeout(timer); setStatus('The store stopped answering (' + error.code + '). Reload the page to continue.', true); });
+})();
+</script>

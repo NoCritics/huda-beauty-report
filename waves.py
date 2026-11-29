@@ -1,0 +1,56 @@
+"""Where each wave's data and design files live. Wave 1 is the pilot record and is read-only."""
+import sqlite3
+import sys
+from dataclasses import dataclass
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data"
+
+
+@dataclass(frozen=True)
+class Wave:
+    number: int
+    database: Path
+    facts: Path
+    sources_directory: Path
+    labelling_protocol: Path
+    adjudication_protocol: Path
+    labels_directory: Path
+    export_directory: Path
+    freeze_manifest: Path | None
+    writable: bool
+
+    @property
+    def pilot_database(self) -> Path:
+        return self.database.with_stem(self.database.stem + "-pilot")
+
+
+WAVES = {
+    1: Wave(1, DATA / "runs.sqlite", DATA / "facts-v1.0.yaml", DATA / "sources", ROOT / "labelling_protocol.md",
+            ROOT / "adjudication_protocol.md", DATA / "labels", ROOT / "export" / "dashboard", None, writable=False),
+    2: Wave(2, DATA / "wave2.sqlite", ROOT / "facts-v2.yaml", DATA / "sources-wave2", ROOT / "labelling_protocol_wave2.md",
+            ROOT / "adjudication_protocol_wave2.md", DATA / "labels-wave2", ROOT / "export" / "dashboard-wave2",
+            DATA / "wave2-freeze.json", writable=True),
+}
+
+
+def wave(number: int) -> Wave:
+    return WAVES[number]
+
+
+def require_writable(number: int) -> None:
+    if not wave(number).writable:
+        sys.exit(f"wave {number} is read-only; nothing was written.")
+
+
+def connect(number: int, write: bool, pilot: bool = False) -> sqlite3.Connection:
+    selected = wave(number)
+    path = selected.pilot_database if pilot else selected.database
+    if not write:
+        return sqlite3.connect(f"file:{path.as_posix()}?mode=ro", uri=True)
+    require_writable(number)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    connection = sqlite3.connect(path)
+    connection.executescript((ROOT / "schema.sql").read_text(encoding="utf-8"))
+    return connection

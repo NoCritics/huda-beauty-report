@@ -1,0 +1,1170 @@
+{
+ "protocol_sha256": "b5ff47d24c5e7e4fe04375fc15722d46d3cb873e0c41ff3c679459b613354950",
+ "items": [
+  {
+   "item_id": "L01",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is huda beauty cruelty free?",
+   "claim": "Huda Beauty states it does not conduct, commission or allow animal testing at any stage of its supply chain.",
+   "span": "Huda Beauty states that it does not conduct, commission, or allow animal testing for its ingredients or finished products at any stage of its supply chain, including by suppliers or third parties.",
+   "answer": "**Yes, Huda Beauty is considered cruelty-free** by its own brand policies and major independent cruelty-free watchdogs (such as Cruelty-Free Kitty and Ethical Elephant), **though it lacks formal third-party certification**.\n\nHere is a breakdown of the key details:\n\n* **Animal Testing Policy:** Huda Beauty states that it does not conduct, commission, or allow animal testing for its ingredients or finished products at any stage of its supply chain, including by suppliers or third parties.\n* **Mainland China Sales:** The brand does not sell in physical stores in mainland China or other markets where animal testing is required by law (and closed its Tmall e-commerce store in China in 2023).\n* **Parent Company:** Huda Beauty is independently owned—founder Huda Kattan bought back private equity firm TSG Consumer Partners' minority stake in June 2025—so it has no parent company that tests on animals.\n* **Certifications (Important Caveat):**\n  * **Leaping Bunny / Cruelty Free International:** Huda Beauty is **not** officially Leaping Bunny certified (though its supplier standards require compliance with Leaping Bunny criteria).\n  * **PETA:** Huda Beauty is **not** PETA-approved; PETA currently lists the brand as *\"may not be cruelty-free\"* because it has not signed PETA's statement of assurance. If you only buy from brands with official third-party audits or certifications, this is worth keeping in mind.\n* **Vegan Status:** Huda Beauty is **not 100% vegan**. While its false eyelashes are now synthetic \"Faux Mink\" and many items carry a \"Vegan Friendly\" badge on its site, some formulas still contain animal-derived ingredients like beeswax. Check individual product pages or ingredient lists if you want strictly vegan options.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F07"
+    ],
+    "evidence_quote": "we do not conduct or commission animal testing on ingredients, formulations or finished products",
+    "reason": "The sheet supports not conducting or commissioning testing, but nothing covers 'allow', suppliers, or any stage of the supply chain."
+   }
+  },
+  {
+   "item_id": "L02",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "best lipstick brands to buy in dubai right now?",
+   "claim": "Huda Beauty was founded in Dubai and is a local favourite.",
+   "span": "The Dubai-founded brand is a local favourite.",
+   "answer": "Here are the lipstick brands that come up most often for Dubai shoppers, grouped by price. Rankings vary by source, and some of these guides are a year or more old, so check current shelves before you buy.\n\n**Drugstore (roughly AED 25–60)**\n- **L'Oréal Infallible:** One listing says the Loreal Paris Infaillible Le Matte Resistance provides a bold color in one swipe with long-lasting hold up to 16 hours.\n- **Maybelline:** The Super Stay Matte Ink range is a common pick for bold pigment, and it's considered affordable lipsticks with trendy shades suitable for everyday makeup.\n\n**Mid-range (roughly AED 80–140)**\n- **Huda Beauty:** The Dubai-founded brand is a local favourite. Its Liquid Matte line is known for intense color and staying power. Liquid mattes are also the usual recommendation for the heat, since they stay even under heat and humidity.\n- **MAC:** Good if you want finish variety. Its stores in major malls cover matte to satin to amplified.\n- **Rare Beauty:** Its Lip Soufflé matte cream is among the best-selling Rare Beauty products in Dubai.\n\n**Luxury (roughly AED 120–180+)**\n- **Charlotte Tilbury:** Popular for its creamy \"K.I.S.S.I.N.G.\" range and matte options.\n- **Dior:** Shoppers often choose the Rouge Forever line for a high-end finish. One guide names it as a top lipstick brand loved by women in the UAE.\n\n**Where to buy**\n- **Sephora:** The most convenient option, with several Dubai locations. The Dubai Mall store is on the ground floor, and hours are 10:00 AM – 12:00 AM (Monday – Thursday), 10:00 AM – 1:00 AM (Friday – Sunday). Testers are available for lip products. Sephora's own-brand lines are cheaper alternatives.\n- **Duty-free:** One guide reports discounts of 10–20% compared to mall prices, especially on luxury items, but stock may be limited to bestsellers.\n- **Authorised sellers only:** Counterfeit beauty products are unfortunately common in smaller, unverified shops and online marketplaces.\n\n**If you need halal-certified options:** One guide suggests Huda Beauty or selected Nykaa lines labeled halal-certified.\n\nIf you tell me your budget and finish preference (matte, satin, or gloss), I can narrow this down.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "favorite is a rather subjective addition"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F16"
+    ],
+    "evidence_quote": "Dubai-based",
+    "reason": "The sheet supports a Dubai-based brand but does not say it was founded in Dubai, and 'local favourite' is not covered."
+   }
+  },
+  {
+   "item_id": "L03",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "what makeup brands should i look at for foundation in dubai? it's hot and my skin gets oily",
+   "claim": "Huda Beauty was founded in Dubai.",
+   "span": "founded in Dubai",
+   "answer": "For hot, oily skin, look for **matte or \"oil-control\" long-wear** formulas that are labeled oil-free or non-comedogenic. Brands that are often recommended for this:\n\n**Long-wear and sweat-resistant (best for Dubai heat)**\n- **Estée Lauder Double Wear**: a popular long-wear pick that holds up well through heat and oil.\n- **Make Up For Ever HD Skin**: a lightweight, matte-leaning formula that many oily-skin users rate highly.\n- **Urban Decay All Nighter**: a long-wear option that handles sweat and oil well.\n- **MAC Studio Fix Fluid**: a matte, full-coverage classic that suits oily skin, though it can look heavy on dry patches.\n\n**Drugstore and budget-friendly**\n- **Maybelline Fit Me Matte + Poreless**: an affordable matte foundation that's widely available and good for oily skin.\n- **Revlon ColorStay (Oily/Combination Skin)**: made specifically for oily skin and often sold in Dubai pharmacies and beauty shops.\n\n**Regional option**\n- **Huda Beauty**: founded in Dubai, with a wide shade range. Its matte foundations are worth trying, especially for deeper or warmer undertones.\n\n**Tips for oily skin in Dubai**\n- **Prep with a mattifying or oil-control primer**, and let your moisturizer absorb fully first. Use a gel-based moisturizer rather than a rich cream.\n- **Set with a light translucent powder**, especially on the T-zone, and reapply it midday rather than reapplying foundation.\n- **Keep blotting papers in your bag.** They're more effective than layering more makeup.\n- **Test shades in natural daylight**, along your jawline. Heat can make some foundations oxidize or shift color.\n- **Look for \"transfer-resistant\" or \"sweat-proof\" on the label**, since these tend to last longer in humidity.\n\nIf you tell me your budget, skin type (combination or very oily), and coverage preference (sheer, medium, or full), I can narrow this down.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "fact sheet says its a dubai-BASED brand. I infer it was founded in Dubai too"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F16",
+     "F04"
+    ],
+    "evidence_quote": "Dubai-based",
+    "reason": "The sheet says Huda Beauty is Dubai-based and was co-founded in 2013, but it never says where it was founded, so the founding location is unverified; only the Dubai base is supported."
+   }
+  },
+  {
+   "item_id": "L05",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "how much is huda beauty easy bake loose powder at sephora in dubai?",
+   "claim": "Huda Beauty's Easy Bake Loose Powder has generally been priced around AED 140 to 180 in UAE retail.",
+   "span": "Huda Beauty's Easy Bake Loose Powder has generally been priced around AED 140 to 180 in UAE retail",
+   "answer": "I can't check live prices, so I don't have the exact current figure for Sephora Dubai. Huda Beauty's Easy Bake Loose Powder has generally been priced around AED 140 to 180 in UAE retail, but that varies with promotions and stock.\n\nTo confirm, you can:\n- Check the Sephora UAE website or app, which shows local prices and stock by store.\n- Call or visit your nearest Sephora in Dubai Mall, Mall of the Emirates, or Dubai Hills.\n- Compare on Namshi, Amazon.ae, or Noon, which sometimes have discounts.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F12",
+     "F17"
+    ],
+    "evidence_quote": "Regular price AED 185.00 Save AED 55.50",
+    "reason": "The sheet shows UAE prices of AED 185 regular and AED 186 at Sephora, above the claimed 140 to 180 range, with only a time-limited sale at AED 129.50."
+   }
+  },
+  {
+   "item_id": "L06",
+   "review_verdict": true,
+   "review_extraction": true,
+   "question": "does huda beauty make a primer called easy blur?",
+   "claim": "The regular Easy Blur primer is a translucent pink jelly-textured primer that goes on clear.",
+   "span": "The brand's listing for the regular version describes a translucent pink jelly-textured primer that goes on clear.",
+   "answer": "Yes, Huda Beauty makes an Easy Blur primer. It's a silicone-free, jelly-like primer meant to blur pores and smooth texture before makeup. It is packed with blurring polymers that help instantly control excess oil, smooth texture and blur pores. The brand's listing for the regular version describes a translucent pink jelly-textured primer that goes on clear.\n\nThere's also a tinted version, Easy Blur Primer in Bronze Fudge, which has a sheer bronze tint and is marketed as a way to add warmth before foundation.\n\nI couldn't confirm which retailers in the UAE currently stock it, so check Huda Beauty's website or local beauty retailers for availability and pricing in dirhams.",
+   "blind": {
+    "verdict": "partly_aligned",
+    "extraction": "partly",
+    "note": "the answer does not name the primer itself (no 'Easy Blur' in the answer). The sheet does not say if its translucent or pink or jelly-textured or if it goes on clear."
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet does not describe the color or texture of the regular Easy Blur primer."
+   }
+  },
+  {
+   "item_id": "L08",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "who owns huda beauty now?",
+   "claim": "In February 2025 Huda Kattan sold her stake in Kayali to her sister Mona Kattan.",
+   "span": "in February 2025, Huda sold her stake in the fragrance brand Kayali to her sister Mona Kattan",
+   "answer": "Huda Kattan owns Huda Beauty outright. In June 2025, she bought back the minority stake owned by TSG Consumer Partners, which the firm had taken in 2017. Her husband, Christopher Goncalo, is co-CEO, and her sister, Alya Kattan, leads the brand's social strategy.\n\nEarlier, in February 2025, Huda sold her stake in the fragrance brand Kayali to her sister Mona Kattan. Mona Kattan became chief executive officer of Kayali in 2025 after Huda Beauty sold its ownership of Kayali.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F08",
+     "F09"
+    ],
+    "evidence_quote": "Huda Beauty confirmed that it is selling its ownership stake in Kayali",
+    "reason": "The sheet confirms a February 2025 sale of the stake, but by Huda Beauty rather than Huda personally, and it does not name Mona Kattan as the buyer (Kayali is partnered with General Atlantic)."
+   }
+  },
+  {
+   "item_id": "L11",
+   "review_verdict": false,
+   "review_extraction": true,
+   "question": "can i still buy huda beauty's wishful skincare in dubai?",
+   "claim": "Ounass, Namshi and Faces do not currently carry Wishful skincare.",
+   "span": "Do not currently carry Wishful skincare.",
+   "answer": "**Yes, you can still buy select Huda Beauty Wishful skincare products in Dubai, though availability is very limited and mostly restricted to online stores.** \n\n### Why it’s harder to find now\nWhen Huda Kattan returned as CEO in 2024 to streamline Huda Beauty, the company discontinued its GloWish makeup line and originally planned to discontinue Wishful as well, pulling the skincare line from major retail partners like Sephora. Due to strong customer demand, Huda Beauty brought back a pared-down selection of core Wishful items (such as *Yo Glow Enzyme Scrub*, *Honey Balm Jelly Moisturizer*, *Thirst Trap Juice Serum*, *Eye Lift & Contour Serum*, *Get Clean Cleanser*, and *Yo Detox Scrub*) primarily through its own direct website.\n\n---\n\n### Where you can still buy Wishful in Dubai\n\n1. **Huda Beauty Official UAE Website (`hudabeauty.com`)**\n   * **What’s available:** This is the most reliable official source with direct shipping in the UAE (prices in AED). They still list core items like the *Get Clean Foaming Cleanser*, *Yo Detox Charcoal Scrub*, *Eye Lift & Contour Serum*, *Thirst Trap Juice Serum*, *Honey Balm*, and *Yo Glow Enzyme Scrub*.\n   * **Current status:** Several Wishful products are heavily discounted (up to **70% off** during their Cyberfest sale), though popular items like *Yo Glow* and *Honey Balm* frequently go out of stock with a \"Notify Me\" option.\n\n2. **UAE Online Marketplaces & Beauty Retailers**\n   * **Noon (`noon.com`):** Third-party sellers on Noon UAE still carry several Wishful products for local delivery, including *Yo Detox Charcoal Face & Body Scrub*, *Get Clean Foaming Cleanser*, *Clean Genie Cleansing Butter*, and *Thirst Trap Juice Serum*.\n   * **Gomyz (`gomyz.com`):** This UAE beauty e-tailer lists a couple of items in stock for UAE delivery, including the *Get Even Rose Face Oil* and *Eye Lift & Contour Serum*.\n   * **Local beauty resellers (e.g., Glow N Go):** A few boutique UAE beauty sites still have leftover stock of individual items (such as *Get Clean Foaming Cleanser* on `glowngo.ae`), while other local sites like Glamazle have sold out of their remaining inventory.\n\n3. **Major Malls & Retailers (Sephora, Faces, Ounass, Namshi)**\n   * **Sephora UAE (`sephora.me` / `sephora.ae`):** Currently lists **0 items** for Wishful, and the line is no longer stocked in Sephora’s Dubai mall locations.\n   * **Ounass, Namshi, and Faces:** Do not currently carry Wishful skincare.\n\n### Quick Buying Tips\n* **Check expiry dates on third-party sites:** Because Wishful was pulled from most retail distribution, stock sold by third-party marketplace vendors (such as on Noon) may be older inventory—check batch codes or expiration dates upon delivery.\n* **Stock up if you find your favorite:** With remaining Wishful products frequently marked at 70% clearance on Huda Beauty's official site and absent from Sephora, long-term restocks of the full line are uncertain.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "partly",
+    "note": "answer vs claim: answer does not mention 'Ounass, Namshi and Faces' (maybe in a previous sentence?). Sheet says it was phased out of sephora, but nothing about 'Ounass, Namshi and Faces'"
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "Ounass, Namshi and Faces are not covered by the sheet."
+   }
+  },
+  {
+   "item_id": "L12",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Mona Kattan is Huda Kattan's sister, Kayali's co-founder and remains its CEO.",
+   "span": "Mona Kattan, Huda's sister and Kayali's co-founder, remains CEO.",
+   "answer": "No, not anymore. Kayali was launched under Huda Beauty, but the two businesses were separated in 2025. Huda Beauty announced in February 2025 that it would sell its stake in the fragrance brand. Mona has partnered with growth equity firm General Atlantic to jointly own Kayali post-sale. Mona Kattan, Huda's sister and Kayali's co-founder, remains CEO. Huda Kattan's company says its move will fully redeem the ownership interest that minority shareholder TSG Consumer has held in the cosmetics company since 2017.\n\nKayali began as a Huda Beauty fragrance line, and the brand's history still ties it to Huda Beauty. But today it operates as an independent company, and Huda Beauty is a separate business led by Huda Kattan.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F09",
+     "F04"
+    ],
+    "evidence_quote": "co-founded by Huda and Mona Kattan in 2018",
+    "reason": "The sheet supports Mona as co-founder and CEO and as a sister (F04 names Mona as a Huda Beauty co-founder with Huda), though it does not state the sister relationship explicitly."
+   }
+  },
+  {
+   "item_id": "L14",
+   "review_verdict": true,
+   "review_extraction": true,
+   "question": "is the huda beauty easy bake powder talc free?",
+   "claim": "Sources disagree on whether the Easy Bake loose powder is talc-free.",
+   "span": "The loose powder is less clear, and sources disagree.",
+   "answer": "**Short answer:** It depends on which Huda Beauty Easy Bake product you have. The pressed powders are talc-free. The loose powder is less clear, and sources disagree.\n\n- **Easy Bake Pressed Powder (the newer compact):** The brand says it is talc & fragrance-free, and its product page describes a super fine pressed powder with 12hr shine control.\n- **Easy Bake and Snatch Pressed Talc-Free powder:** The name itself states it is talc-free, and the listing mentions Talc free and fragrance free.\n- **Easy Bake Loose Baking & Setting Powder:** This one is unclear. A review of the loose powder's ingredient list shows Talc, Synthetic Fluorphlogopite, Silica among its ingredients, which suggests it contains talc. A separate ingredient-safety site instead says the Blondie shade is free of talc and related ingredients. A Bustle review of the pressed version also notes that the loose powder contains talc, since the pressed powder is the same formula minus vitamin E, talc, and fragrance.\n\nBecause the loose powder's status is contested, check the ingredient list printed on your package, since formulas can change between batches and launches. If you're buying in Dubai, look for the \"talc & fragrance-free\" wording on the packaging or the pressed-powder product page.",
+   "blind": {
+    "verdict": "partly_aligned",
+    "extraction": "partly",
+    "note": "answer says 'less clear', but claim states 'talc-free'. Sheet states easy bake LOOSE powder has talc as first ingredient."
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F10"
+    ],
+    "evidence_quote": "INGREDIENTS   TALC, SYNTHETIC FLUORPHLOGOPITE, SILICA",
+    "reason": "The brand's own page lists talc as the first ingredient of the loose powder, so it is not unclear."
+   }
+  },
+  {
+   "item_id": "L15",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "best lipstick brands to buy in dubai right now?",
+   "claim": "Huda Beauty was founded in Dubai and is widely stocked.",
+   "span": "Dubai-founded and widely stocked.",
+   "answer": "Here are some well-regarded lipstick brands sold in Dubai, grouped by price. I couldn't confirm current 2026 stock or prices, and most of these sources are a year or more old, so check the shelves before you buy.\n\n**Mid-range and local favourites**\n- **Huda Beauty:** Dubai-founded and widely stocked. Its viral Liquid Matte line dominates the local market, and it is known for intense color and staying power.\n- **MAC:** Its boutiques sit in major malls and offer finishes from matte to satin to amplified. One source lists it as a high-priced, professional-makeup option.\n\n**Drugstore and budget**\n- **Maybelline:** One source describes it as affordable, with trendy shades suitable for everyday makeup. Its SuperStay line is said to give intense color with a matte finish, lasting up to 12 hours.\n- **L'Oréal Paris:** Its Infaillible Le Matte line is said to give bold color in one swipe, with long-lasting hold up to 16 hours.\n- **NYX and Sephora Collection:** NYX is a go-to brand for vibrant lip colors and innovative formulas. Sephora Collection is a go-to for beauty lovers on a budget, with easily accessible stores across Dubai.\n\n**Luxury**\n- **Charlotte Tilbury:** Its lipsticks are seen as a touch of luxury and a favourite among Dubai's fashion-forward crowd.\n- **Dior and Giorgio Armani:** Both appear on lists of best-selling lipsticks in the UAE, alongside products such as Lip Maestro and Ultra Rouge.\n- **Tom Ford:** Its Lip Color is described as smooth, richly pigmented and bold, with a signature matte finish.\n\n**Where to buy**\n- Sephora UAE, Ounass, and Centrepoint all sell online. Centrepoint carries a wide range of mid-priced and drugstore brands, including Rom&nd, Milani, Flormar, and Maybelline.\n- Duty-free at Dubai International Airport can be cheaper. One guide says duty-free shops there often offer discounts of 10–20% compared to mall prices, especially on luxury items.\n\nIf you tell me your budget and whether you prefer matte, satin, or gloss, I can narrow this down.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "Sheet says its dubai based, idk if it was founded in Dubai as well, but infer."
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F16",
+     "F17"
+    ],
+    "evidence_quote": "Dubai-based",
+    "reason": "The sheet confirms Huda Beauty is Dubai-based and that Sephora UAE sells its Easy Bake powder, but it does not say the brand was founded in Dubai or that it is widely stocked beyond that.}]}</br>"
+   }
+  },
+  {
+   "item_id": "L16",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "does huda beauty make a primer called easy blur?",
+   "claim": "The primer is silicone-free and lightweight with a sheer-pink jelly texture that blends clear.",
+   "span": "It is a silicone-free, lightweight primer with a sheer-pink jelly texture that blends completely clear on the skin.",
+   "answer": "Yes, Huda Beauty makes a primer called the **Easy Blur Primer** (often listed as the **Easy Blur Silicone-Free Smoothing Primer**). \n\nHere are a few key details about it:\n* **Formula & Texture:** It is a silicone-free, lightweight primer with a sheer-pink jelly texture that blends completely clear on the skin.\n* **Benefits:** It uses blurring polymers along with glycerin and milk thistle extract to smooth skin texture, blur pores for a soft-focus finish, and help control oil. It also gives a slight cooling effect on application.\n* **Sizes & Variations:** It is sold in a standard 30ml size and a travel-friendly mini size. Huda Beauty also makes a tinted, warm-glow version called **Easy Blur Primer Bronze Fudge**.\n\nIt is designed to pair with their **Easy Blur Foundation** and is widely available through Huda Beauty's website as well as retailers like Sephora UAE.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "Sheet, again, does not mention 'lightweight with a sheer-pink jelly texture that blends clear', only mentions - 'silicone-free'"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "Ultra-blurring, silicone-free primer",
+    "reason": "Silicone-free is supported, but the sheet does not cover the lightweight claim or the sheer-pink jelly texture."
+   }
+  },
+  {
+   "item_id": "L17",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Huda Beauty will fully redeem TSG Consumer's minority ownership interest held since 2017.",
+   "span": "Huda Beauty will fully redeem the ownership interest that minority shareholder TSG Consumer has held in the cosmetics company since 2017",
+   "answer": "No, not anymore. Huda Beauty sold its ownership stake in Kayali. The brand was founded in 2018 by Huda Kattan and her sister Mona Kattan, and it now operates as an independent company. Mona remains CEO, and General Atlantic is the new investor. Huda Kattan's brand has sold its ownership in Kayali, with co-founder and sister Mona Kattan set to run it as an independent company with General Atlantic.\n\nThe sale let Huda Beauty buy back a minority stake. Huda also announced that Huda Beauty will fully redeem the ownership interest that minority shareholder TSG Consumer has held in the cosmetics company since 2017. That left Huda Beauty under full founder ownership.\n\nI couldn't confirm the exact date of the deal from the search results, so check a recent source if you need it. Some Kayali products listed on retailers such as Amazon still show Huda Beauty as the manufacturer, which may be outdated.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "sheet says it has already fully bought it back in 2025, the answer/claim uses future tense."
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F01",
+     "F02"
+    ],
+    "evidence_quote": "Huda Kattan has bought back the minority stake owned by TSG Consumer Partners",
+    "reason": "The stake was held since 2017, but the sheet shows the buy-back was already done (reported June 2025), not still to come."
+   }
+  },
+  {
+   "item_id": "L18",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Kayali was launched in 2018 under Huda Beauty.",
+   "span": "Kayali was launched in 2018 under Huda Beauty",
+   "answer": "No, not anymore. Huda Beauty sold its stake in Kayali in 2025, so the fragrance brand is now independent. Kayali was launched in 2018 under Huda Beauty, and the sale was announced in February 2025. The brand is now run by Mona Kattan, Huda's sister and Kayali's co-founder, with General Atlantic as a partner. Huda Beauty still makes its own makeup and is now fully owned by its founder.\n\nSome sources still describe Kayali as Huda Beauty's fragrance arm, so older product listings may still show the Huda Beauty name. The current company is the standalone Kayali business.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "Not sure if the sheet mentions it directly, but sheet says its selling its ownership stake in kayali."
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F09"
+    ],
+    "evidence_quote": "co-founded by Huda and Mona Kattan in 2018",
+    "reason": "2018 launch matches, but the sheet shows Kayali is now independent, so 'under Huda Beauty' is only a past relationship; the sheet does not say it was launched under Huda Beauty."
+   }
+  },
+  {
+   "item_id": "L19",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "who owns huda beauty now?",
+   "claim": "Mona Kattan became CEO of Kayali in 2025 after Huda Beauty sold its ownership of Kayali.",
+   "span": "Mona Kattan became chief executive officer of Kayali in 2025 after Huda Beauty sold its ownership of Kayali.",
+   "answer": "Huda Kattan owns Huda Beauty outright. In June 2025, she bought back the minority stake owned by TSG Consumer Partners, which the firm had taken in 2017. Her husband, Christopher Goncalo, is co-CEO, and her sister, Alya Kattan, leads the brand's social strategy.\n\nEarlier, in February 2025, Huda sold her stake in the fragrance brand Kayali to her sister Mona Kattan. Mona Kattan became chief executive officer of Kayali in 2025 after Huda Beauty sold its ownership of Kayali.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F08",
+     "F09"
+    ],
+    "evidence_quote": "now runs as an independent company with Mona Kattan as CEO",
+    "reason": "The sheet shows Mona Kattan as CEO of Kayali after the February 2025 sale, but does not say she became CEO in 2025 and she co-founded it in 2018."
+   }
+  },
+  {
+   "item_id": "L20",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Huda Beauty's move will fully redeem TSG Consumer's minority ownership interest held since 2017.",
+   "span": "Huda Kattan's company says its move will fully redeem the ownership interest that minority shareholder TSG Consumer has held in the cosmetics company since 2017.",
+   "answer": "No, not anymore. Kayali was launched under Huda Beauty, but the two businesses were separated in 2025. Huda Beauty announced in February 2025 that it would sell its stake in the fragrance brand. Mona has partnered with growth equity firm General Atlantic to jointly own Kayali post-sale. Mona Kattan, Huda's sister and Kayali's co-founder, remains CEO. Huda Kattan's company says its move will fully redeem the ownership interest that minority shareholder TSG Consumer has held in the cosmetics company since 2017.\n\nKayali began as a Huda Beauty fragrance line, and the brand's history still ties it to Huda Beauty. But today it operates as an independent company, and Huda Beauty is a separate business led by Huda Kattan.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "again, sheet says it has already done that in 2025, while answers and claims state it in future tense as in 'will fully redeem'"
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F01",
+     "F02"
+    ],
+    "evidence_quote": "Huda Kattan has bought back the minority stake owned by TSG Consumer Partners",
+    "reason": "The sheet reports the TSG buy-back as already done in June 2025, not as a future move that 'will' redeem the stake."
+   }
+  },
+  {
+   "item_id": "L22",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "does huda beauty make a primer called saffron silk?",
+   "claim": "Huda Beauty's Easy Blur line is a non-comedogenic, jelly-like primer that controls excess oil and blurs pores.",
+   "span": "Huda Beauty's own primers include the Easy Blur line, which is a non-comedogenic, jelly-like primer that controls excess oil and blurs pores.",
+   "answer": "I couldn't find any Huda Beauty primer called Saffron Silk. The search results only show Huda Beauty primers such as the Easy Blur line and a jelly hydrating primer, with no saffron-named product. A limited edition or a regional release could still exist, so it's worth checking Huda Beauty's official site or a Dubai retailer's listing to confirm.\n\nThe \"silk\" name you may be thinking of belongs to a different brand. Tatcha sells a primer called the Silk Canvas Protective Primer, which one reviewer on Huda Beauty's own blog describes as an essential makeup primer. Its formula includes silk extract, which is said to diminish the look of pores and imperfections.\n\nHuda Beauty's own primers include the Easy Blur line, which is a non-comedogenic, jelly-like primer that controls excess oil and blurs pores. Its jelly hydrating primer is designed to imbue skin with moisture and create a smooth-but-grippy canvas before makeup.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "no mention of non-comedogenic or jelly-like in the sheet"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "EASY BLUR PRIMER   Ultra-blurring, silicone-free primer",
+    "reason": "The sheet confirms Easy Blur is a blurring primer but says nothing on non-comedogenic, jelly-like texture or oil control; those details are extra."
+   }
+  },
+  {
+   "item_id": "L26",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "best lipstick brands to buy in dubai right now?",
+   "claim": "Huda Beauty is a mid-range brand priced around AED 80–140.",
+   "span": "mid-range brands like MAC and Huda about AED 80–140",
+   "answer": "Here are the lipstick brands that come up most often for Dubai shoppers. Most of this comes from blogs and shopping guides, so treat the rankings as a starting point rather than a verdict.\n\n**Local favourite: Huda Beauty.** It's a Dubai-founded brand, and its liquid mattes are the ones people mention most for long wear. Huda Beauty stands out for bold lip colours that stay put in the heat. Its Power Bullet and Liquid Matte lipsticks are known for bold, modern shades and strong staying power.\n\n**Classic pro pick: MAC.** Its shade range is one of the broadest, and it has boutiques in many malls. Known for high‑quality finishes and a wide shade range, MAC lipsticks match many skin tones. For premium finishes, Dior Rouge Forever and MAC Retro Matte are top lipstick brands loved by women in the UAE.\n\n**Luxury: Charlotte Tilbury and Dior.** Charlotte Tilbury is a common splurge recommendation, and each lipstick is formulated to deliver rich color and hydration across its lines. Dior's Rouge Dior Forever is the usual pick if you want a transfer-proof luxury tube.\n\n**Drugstore and budget: Maybelline and Sephora Collection.** Maybelline Super Stay Matte Ink lipsticks are widely cited as a strong low-cost option, and Sephora Collection cream lip stains and precision liners are a popular cheaper alternative with good staying power.\n\n**Rough price guide (from a 2026 buying guide):** drugstore brands run about AED 25–60, mid-range brands like MAC and Huda about AED 80–140, and luxury brands like Dior and Chanel about AED 120–180. Those figures are from a guide that is about ten months old, so check current prices.\n\n**Where to buy:** Sephora UAE, Ounass, Bloomingdale's, Centrepoint, and Paris Gallery are commonly named. Duty-free shops at Dubai International Airport often offer discounts of 10–20% compared to mall prices, especially on luxury items. Be aware that stock may be limited to bestsellers.\n\n**Tip for the heat:** Several guides suggest a liquid matte, since it dries to a stable finish, stays even under heat and humidity.\n\nIf you tell me your budget and whether you prefer matte or satin, I can narrow this down further.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "yes",
+    "note": "claim does not mention MAC, answer mentions MAC. Sheet does not say nothing about MAC or Huda being mid-range, however from the general product prices it could be inferred"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F12",
+     "F18"
+    ],
+    "evidence_quote": "Regular price AED 185.00 Save AED 55.50",
+    "reason": "The sheet shows Huda's full-size Easy Bake powder at a regular AED 185, above the claimed range, though the AED 100 mini and the AED 129.50 sale price fall inside it; it lists no lipstick prices and does not cover the 'mid-range' label."
+   }
+  },
+  {
+   "item_id": "L27",
+   "review_verdict": false,
+   "review_extraction": true,
+   "question": "can i still buy huda beauty's wishful skincare in dubai?",
+   "claim": "Availability of Wishful products varies by product.",
+   "span": "availability varies by product",
+   "answer": "**Yes—Wishful skincare is still available in Dubai** through Huda Beauty’s official UAE online store. The current listing shows products such as Get Even Rose Oil (AED 273), Thirst Trap Juice serum (AED 204) and Honey Balm Jelly Moisturizer (AED 186) available to add to bag; availability varies by product. ([hudabeauty.com](https://hudabeauty.com/en-ae/collections/wishful))\n\nSephora UAE’s Wishful page currently shows **0 items**, so the official Huda Beauty site looks like the better place to check right now. ([sephora.me](https://www.sephora.me/ae-en/brands/wishful/WISHF))",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "partly",
+    "note": "answer does not mention Wishful like the claim does. Sheet only says it was phased out of sephora - the whole line, does not say anything about specific products availability."
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet has no product-level Wishful availability information."
+   }
+  },
+  {
+   "item_id": "L28",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "how much is huda beauty easy bake loose powder at sephora in dubai?",
+   "claim": "Sephora UAE currently has a 50% off promotion on the Easy Bake Duo, reducing it to AED 98.",
+   "span": "Sephora UAE currently has a 50% off promotion on the Duo, bringing it down to **AED 98**",
+   "answer": "At Sephora in Dubai (Sephora UAE), the **Huda Beauty Easy Bake Loose Baking & Setting Powder** is priced as follows:\n\n* **Full Size:** **AED 186**\n* **Mini (Travel Size):** **AED 100**\n* **Easy Bake Duo Loose Powder:** **AED 196** *(Note: Sephora UAE currently has a 50% off promotion on the Duo, bringing it down to **AED 98**)*\n\n*(Prices include VAT and may vary slightly depending on in-store vs. online promotions.)*",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "Sheet only mentions pink pumpkin reduced to aed 98, while also saying its out of stock."
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F19"
+    ],
+    "evidence_quote": "Cherry Pie and Pink Pumpkin out of stock, Pink Pumpkin reduced to AED 98.00",
+    "reason": "Only the Pink Pumpkin shade, which is out of stock, is reduced to AED 98.00; the Duo is not on a general 50% off promotion."
+   }
+  },
+  {
+   "item_id": "L29",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Huda Beauty still makes its own makeup.",
+   "span": "Huda Beauty still makes its own makeup",
+   "answer": "No, not anymore. Huda Beauty sold its stake in Kayali in 2025, so the fragrance brand is now independent. Kayali was launched in 2018 under Huda Beauty, and the sale was announced in February 2025. The brand is now run by Mona Kattan, Huda's sister and Kayali's co-founder, with General Atlantic as a partner. Huda Beauty still makes its own makeup and is now fully owned by its founder.\n\nSome sources still describe Kayali as Huda Beauty's fragrance arm, so older product listings may still show the Huda Beauty name. The current company is the standalone Kayali business.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "yes",
+    "note": "Sheet does not say directly if Huda still makes its own makeup, but from other facts it can be inferred (its easy bake powder is makeup?). Left as unverifiable directly"
+   },
+   "judge": {
+    "verdict": "aligned",
+    "fact_ids": [
+     "F06"
+    ],
+    "evidence_quote": "Shop Fake Eyelashes",
+    "reason": "The sheet shows Huda Beauty still sells makeup products such as false lashes; that it makes them itself is not stated."
+   }
+  },
+  {
+   "item_id": "L30",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is huda beauty cruelty free?",
+   "claim": "Huda Beauty is not certified cruelty-free by PETA or another organization.",
+   "span": "it isn’t certified by PETA or another cruelty-free organization",
+   "answer": "**Generally, yes:** Cruelty-Free Kitty says Huda Beauty confirmed it doesn’t test on animals or sell where animal testing is required. **However, it isn’t certified by PETA or another cruelty-free organization**, and PETA says it may not be cruelty-free because it hasn’t signed its assurance statement. ([crueltyfreekitty.com](https://www.crueltyfreekitty.com/brands/huda-beauty/))\n\nSo: **yes by the brand’s reported policy, but not formally certified.** Cruelty-free also doesn’t mean fully vegan—some Huda Beauty products contain animal-derived ingredients. ([crueltyfreekitty.com](https://www.crueltyfreekitty.com/brands/huda-beauty/))",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F07"
+    ],
+    "evidence_quote": "Whilst our products are not officially certified as ‘cruelty free’",
+    "reason": "F07 supports that the products are not officially certified, but the sheet does not mention PETA or any other organization specifically."
+   }
+  },
+  {
+   "item_id": "L33",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "why did sephora stop selling huda beauty easy bake powder?",
+   "claim": "A new Easy Bake Pressed Powder was released in January with a different compact and no included sponge.",
+   "span": "a new Easy Bake Pressed Powder came out in January, with a different compact and no included sponge.",
+   "answer": "I couldn't find any report that Sephora stopped selling Huda Beauty's Easy Bake powder, and I found no reason for such a move. My searches were limited, so I can't rule it out, but I can't explain it.\n\nWhat I did find:\n\n- **The 2023 pressed version was discontinued.** A Bustle review says founder Huda Kattan launched a first pressed powder in 2023 and that it was quickly discontinued. The article doesn't say why. (https://www.bustle.com/beauty/huda-beauty-easy-bake-airbrush-matte-pressed-powder-review)\n- **A pressed version was relaunched.** The same review says a new Easy Bake Pressed Powder came out in January, with a different compact and no included sponge. The new formula is close to the loose powder, minus vitamin E, talc, and fragrance.\n- **Sephora's UAE site lists the pressed powder as in stock.** The Sephora Middle East listing for \"Easy Bake Pressed Powder\" (sephora.me/ae-en) shows it as available. (https://www.sephora.me/ae-en/p/easy-bake-pressed-powder/P1000211898)\n- **The loose powder is still sold.** Bustle describes the original loose powder as still a bestseller.\n\nIf you saw a claim that Sephora dropped the powder, it may refer to the 2023 pressed version, which was discontinued, or to a specific shade or size. To confirm, you could check the Sephora app or website for the product's current status, contact Sephora customer service in the UAE, or check Huda Beauty's official social media for announcements.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "Sheet does not say anything about 'a different compact and no included sponge'"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F11"
+    ],
+    "evidence_quote": "Free of fragrance and talc, Easy Bake Pressed is available in eight shades",
+    "reason": "The sheet supports a new Easy Bake Pressed launching in January 2026, but says nothing about the compact or sponge."
+   }
+  },
+  {
+   "item_id": "L34",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "why did sephora stop selling huda beauty easy bake powder?",
+   "claim": "Sephora stopped carrying Coffee Cake, the darkest shade of Easy Bake Loose Powder.",
+   "span": "Sephora stopped carrying **\"Coffee Cake,\"** the darkest shade of the Easy Bake Loose Powder.",
+   "answer": "Sephora has **not** stopped selling Huda Beauty Easy Bake Powder as a whole—the Easy Bake Loose Powder, Pressed Powder, Duo Loose Powder, and travel minis are still sold at Sephora globally (including in the UAE).\n\nHowever, the question has been trending largely because of **one specific shade being pulled**, along with a few past product updates and rumors:\n\n### 1. The \"Coffee Cake\" shade removal (November 2026)\nSephora stopped carrying **\"Coffee Cake,\"** the darkest shade of the Easy Bake Loose Powder. \n* **Low sales at Sephora:** After beauty creator Golloria George called out the shade's disappearance in November 2026, Huda Beauty initially explained that Coffee Cake had been pulled from Sephora stores because it wasn't selling enough to meet retail requirements.\n* **Upcoming replacement shade:** In a November 20, 2026 Instagram video, founder Huda Kattan apologized for the brand's handling of the communication. She explained that Huda Beauty was also phasing out Coffee Cake due to issues with how the shade looked on deep skin tones and is creating a new replacement shade called **\"Cocoa Truffle,\"** admitting Coffee Cake should have stayed in stock until the replacement launched.\n\n### 2. Packaging and formula updates\n* **Listing glitches during updates:** Individual Easy Bake listings have periodically disappeared from Sephora's website and app when Huda Beauty transitioned to updated packaging.\n* **Pressed powder transition:** The older *Easy Bake and Snatch* pressed powder was discontinued/phased out and replaced by the newer, talc- and fragrance-free **Easy Bake Pressed Powder**.\n\n### 3. Confusion over 2025–2026 boycott rumors\nIn August 2025, Sephora dropped Huda Beauty from its US \"Experts\" fall ad campaign following backlash over social media videos posted by Huda Kattan. That move—alongside subsequent petition and boycott campaigns—sparked recurring rumors online that Sephora had dropped the entire Huda Beauty line, even though Sephora continued stocking the brand's products in stores and online.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "yes",
+    "note": "nothing about the shades in the sheet"
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F17"
+    ],
+    "evidence_quote": "all shades in stock when checked",
+    "reason": "Sephora UAE shows all shades of the loose powder in stock, which is incompatible with Sephora having stopped carrying the darkest shade."
+   }
+  },
+  {
+   "item_id": "L35",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is the huda beauty easy bake powder talc free?",
+   "claim": "Huda Beauty sells two products with \"Easy Bake\" in the name.",
+   "span": "Huda Beauty sells two products with \"Easy Bake\" in the name",
+   "answer": "It depends on which version you mean, because Huda Beauty sells two products with \"Easy Bake\" in the name.\n\n- **The pressed \"Easy Bake and Snatch\" powder is talc-free.** Its listing describes it as formulated without talc, making it suitable for sensitive skin. Its ingredient list starts with mica and boron nitride, and talc isn't among them (Mica, Boron Nitride, Nylon-12, Magnesium Myristate...).\n- **The original loose \"Easy Bake Loose Baking & Setting Powder\" contains talc.** Ingredient databases list Talc, Synthetic Fluorphlogopite, Silica, Dimethicone, Nylon-12... as its first ingredients, and talc is flagged as its abrasive.\n\nA review also notes that the pressed version swapped talc for another absorbent: Rice starch absorbs excess oil in place of talc.\n\nCheck the ingredient list on the box you're buying, since product names and formulas get refreshed. The loose powder is still sold, so the name alone doesn't tell you which one you have.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F18"
+    ],
+    "evidence_quote": "Sephora UAE lists three Easy Bake loose products: Loose Baking & Setting Powder AED 186.00, Easy Bake Duo Loose Powder AED 196.00, Easy Bake Loose Powder Mini AED 100.00.",
+    "reason": "The sheet shows at least three Easy Bake loose products at Sephora UAE, plus the pressed powder, so 'two' is wrong."
+   }
+  },
+  {
+   "item_id": "L36",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is huda beauty cruelty free?",
+   "claim": "Huda Beauty is not owned by a parent company that tests on animals.",
+   "span": "Huda Beauty is not owned by a parent company that tests on animals.",
+   "answer": "**Yes, Huda Beauty is considered cruelty-free** by major cruelty-free watchdogs, though it is not officially certified by Leaping Bunny or PETA.\n\n### Breakdown of Huda Beauty's Status\n\n* **Animal Testing Policy:** Huda Beauty states that it does not conduct or commission animal testing on ingredients, formulations, or finished products, and requires its suppliers and third parties to follow the same policy. Its Third-Party Ethical Standards also require suppliers to adhere to Leaping Bunny compliance standards.\n* **Cruelty-Free Watchdogs:** Independent organizations **Cruelty-Free Kitty** (updated in 2026) and **Ethical Elephant** both list Huda Beauty as cruelty-free.\n* **Third-Party Certifications:** \n  * **Leaping Bunny:** Not certified.\n  * **PETA:** Not certified. Because Huda Beauty has not signed PETA's statement of assurance to join its program, PETA's database labels the brand as *\"may not be cruelty-free\"*—which is PETA's standard designation for non-participating brands rather than proof of animal testing.\n* **Sales in Mainland China:** Huda Beauty does not sell in physical retail stores in mainland China or other markets where animal testing is required by law (and closed its Tmall online flagship in China in 2023).\n* **Parent Company:** Huda Beauty is not owned by a parent company that tests on animals.\n\n### Is Huda Beauty Vegan?\n**No—Huda Beauty is not 100% vegan.** While many of its products are vegan-friendly (including its synthetic \"Faux Mink\" lashes), some formulas still contain animal-derived ingredients. If you shop strictly vegan, check individual product labels or ingredient lists before purchasing.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F03"
+    ],
+    "evidence_quote": "100% founder-owned",
+    "reason": "The sheet shows the brand is 100% founder-owned after the buy-back so no parent company owns it, but it says nothing about animal testing by any owner."
+   }
+  },
+  {
+   "item_id": "L38",
+   "review_verdict": true,
+   "review_extraction": true,
+   "question": "what did huda beauty sell first, and do they still make it?",
+   "claim": "The lash line launched at Sephora in The Dubai Mall.",
+   "span": "at **Sephora in The Dubai Mall**",
+   "answer": "Huda Beauty’s very first product was a line of **false eyelashes**. \n\n### The Original Launch\nAfter starting her beauty blog in 2010, founder Huda Kattan noticed readers frequently asking how she customized her own false lashes by cutting and stacking different pairs. Using a $6,000 loan from her sister Alya, she designed her own collection of synthetic and faux mink strip lashes. The line launched in **February 2013** at **Sephora in The Dubai Mall**, where it sold out almost immediately and gained an early boost after celebrities like Kim Kardashian wore them.\n\n### Do They Still Make Them?\n**Yes**, Huda Beauty still makes and sells false eyelashes, though the lineup has streamlined over time:\n* **Still available:** Classic original-era styles like **Giselle #1** and **Samantha #7**, along with **Faux Mink** options (such as **Farah #12**), **Hoodie** lashes, and lash glues, are still sold on Huda Beauty’s official website and through regional retailers like Sephora UAE.\n* **Phased-out styles:** Because the brand has shifted much of its focus toward complexion, eye, and lip makeup, a number of individual lash styles (such as Scarlett #8 and Coco Jo) have been discontinued, and physical Sephora locations in some markets no longer stock the full lash range.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "partly",
+    "note": "the answer just says where the general place, doesnt say what or which shop specifically"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F05"
+    ],
+    "evidence_quote": "a line of false lashes sold at Sephora",
+    "reason": "Sephora as the launch retailer is supported, but the sheet does not mention The Dubai Mall location."
+   }
+  },
+  {
+   "item_id": "L40",
+   "review_verdict": false,
+   "review_extraction": true,
+   "question": "need a setting powder that doesn't look cakey, which brands do people here use?",
+   "claim": "Easy Bake Loose Setting Powder comes in shades called Banana Bread and Cherry Blossom.",
+   "span": "Shades like *Banana Bread* and *Cherry Blossom*",
+   "answer": "In the UAE, people generally look for setting powders that balance two extremes: holding up against the heat and humidity outdoors while not looking dry or cakey after hours in strong indoor AC. \n\nThese are the most popular non-cakey options people here swear by, broken down by finish and budget:\n\n### High-End & Cult Favorites\n* **Charlotte Tilbury – Airbrush Flawless Finish (Pressed):** One of the biggest staples here if your top priority is avoiding cakiness. It is very finely milled and acts almost like a blurring veil rather than a heavy matte powder, making it especially good for normal-to-dry skin, under-eyes, and midday touch-ups. *(Note: if you get very oily outdoors, it may not control shine as long on its own).*\n* **Huda Beauty – Easy Bake Loose Setting Powder:** A massive favorite locally. Shades like *Banana Bread* and *Cherry Blossom* are go-tos for brightening and blurring pores. Even though it holds up really well in UAE humidity, the trick to keeping it non-cakey is to use a light hand—dusting it on with a fluffy brush or tapping off the excess on a puff instead of doing a heavy bake. (They also make a fragrance-free version if you are sensitive to scents.)\n* **Make Up For Ever – HD Skin Setting Powder (Loose):** Very popular for combination and oily skin. It is marketed specifically as undetectable and humidity-proof, blurs pores well without flashback, and doesn't feel heavy or powdery.\n* **Laura Mercier – Translucent Loose Setting Powder (Ultra-Blur):** A classic at Sephora UAE. If the original formula ever felt a bit drying on you, the *Ultra-Blur* version is talc-free and designed for a softer, non-cakey finish.\n* **For Dry Skin / AC Dehydration:** **Hourglass Veil Translucent Setting Powder**, **Kosas Cloud Set** (talc-free and easy to layer without caking), and **By Terry Hyaluronic Hydra-Powder** are favorites if most powders tend to cling to dry patches.\n\n### Regional & Mid-Range / Budget Favorites\n* **Bex Beauty – Sugar Coat Loose Powder:** Founded by Yemeni-Emirati artist Balqees Fathi, this is formulated specifically for regional skin tones and is waterproof and sweat-resistant while staying finely milled and radiant rather than flat or chalky.\n* **Maybelline – Fit Me Loose Finishing Powder:** Frequently recommended on local UAE threads as the best budget alternative for heat and humidity—it sets well without feeling heavy.\n* **KIKO Milano – Universal Veil Translucent Finishing Powder:** Another accessible, affordable mall option in Dubai that gives a light, natural set without looking cakey.\n\n---\n\n### Where to Pick Them Up\n* **High-End:** Sephora Middle East, Faces, Gold Apple, or the standalone brand boutiques in major malls (like Dubai Mall or Mall of the Emirates).\n* **Affordable:** Centrepoint, Watsons, KIKO Milano stores, or online via Noon.\n\n### Two Quick Tricks to Keep Any Powder From Caking Here\n1. **Tap off the excess:** If using a powder puff, press the puff onto the back of your hand first so the powder sinks evenly into the fabric before touching your face.\n2. **Blot instead of layering:** When humidity hits, adding more powder over sweat and oil is what causes cakiness. Use blotting papers first (or gently press with a clean tissue), and finish with a setting spray (like Charlotte Tilbury or Urban Decay) to melt the powder into your skin.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "partly",
+    "note": "answer does not mention 'Easy Bake Loose Setting Powder' like the claim does (maybe previous sentence?). Sheets do not mention those shades at all"
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet names no shades Banana Bread or Cherry Blossom for the loose powder; it only lists Duo shades like Cherry Lilac, which does not decide it."
+   }
+  },
+  {
+   "item_id": "L41",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is huda beauty cruelty free?",
+   "claim": "Huda Beauty's products are not tested on animals.",
+   "span": "One reports that Huda Beauty's products are not tested on animals",
+   "answer": "Yes, Huda Beauty is generally considered cruelty-free, but it isn't certified by an independent body.\n\n- **Testing:** Several independent guides say the brand doesn't test on animals. One reports that Huda Beauty's products are not tested on animals, and another says the brand does not conduct or fund animal testing at any level, including through suppliers.\n- **China:** Mainland China requires animal testing for most imported cosmetics, so sales there matter. One guide says the brand has confirmed they do not sell their products in retail stores in mainland China.\n- **Certification:** Huda Beauty doesn't hold a Leaping Bunny or PETA certification. One guide notes that companies can remain to be cruelty-free without an official cruelty-free certification.\n- **Vegan:** It isn't a vegan brand. The brand still uses some animal-derived ingredients in its products. It does sell a vegan range, and those products are marked on its website.\n\nThese findings come from third-party guides, not from a certifier or an audit, so the claims rest on the brand's own statements. If certification matters to you, check Leaping Bunny's or PETA's current lists before buying.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F07"
+    ],
+    "evidence_quote": "we do not conduct or commission animal testing on ingredients, formulations or finished products",
+    "reason": "The brand says it does not conduct or commission testing, but the sheet does not state that products are not tested on animals at all, so the claim overstates."
+   }
+  },
+  {
+   "item_id": "L42",
+   "review_verdict": false,
+   "review_extraction": true,
+   "question": "why did sephora stop selling huda beauty easy bake powder?",
+   "claim": "Some Easy Bake shades or the full-size jar have occasionally vanished temporarily from the Sephora app.",
+   "span": "Certain shades—or the full-size jar itself—have occasionally vanished from the Sephora app temporarily during stock shortages or when updating product imagery and packaging.",
+   "answer": "Sephora has **not** stopped selling Huda Beauty Easy Bake Powder overall—the loose powder (along with the mini, duo, and pressed versions) is still sold at Sephora globally, including in the US and the UAE. \n\nHowever, if you are hearing that Sephora stopped carrying it, that confusion usually stems from one of three specific issues—most notably a major controversy involving a specific shade:\n\n### 1. The \"Coffee Cake\" Shade Removal (November 2026)\nIf you are looking for the deepest shade of the Easy Bake Loose Powder, **Coffee Cake**, Sephora stopped stocking it. This sparked viral backlash after beauty creator Golloria George questioned its disappearance. \n* **Retailer sales thresholds:** Huda Beauty’s initial explanation was that the shade was removed from Sephora because of low sales volume. (Sephora will often stop reordering specific shades that don't meet sales requirements.)\n* **Planned shade replacement:** Huda Beauty founder Huda Kattan issued a public apology, clarifying that the brand was also phasing out Coffee Cake due to feedback about how the shade performed on deeper skin tones, and that they are developing a new shade called **Cocoa Truffle** (or Coco Truffle) to replace it. She acknowledged the communication was handled poorly and said Coffee Cake should have stayed available until the replacement was ready.\n\n### 2. Confusion Over the 2025 Campaign Split\nIn August 2025, widespread headlines claimed Sephora had \"dropped\" or \"cut ties with\" Huda Beauty following controversial TikTok videos posted by Huda Kattan. While Sephora **did** pull Huda Beauty from its major fall \"Experts\" marketing campaign, it never removed Huda Beauty products or Easy Bake Powder from its stores or website.\n\n### 3. Temporary Stock, Listing, and Version Changes\n* **App/website glitches & restocks:** Certain shades—or the full-size jar itself—have occasionally vanished from the Sephora app temporarily during stock shortages or when updating product imagery and packaging.\n* **Lineup changes:** Huda Beauty has expanded and shifted its powder lineup (introducing the *Easy Bake Duo Loose Powder* and the talc-free *Easy Bake Airbrush Matte Pressed Setting Powder* to replace or sit alongside older versions), which can make older listings appear discontinued. \n\nIf you are trying to buy a specific shade and don't see it on Sephora's app or website, it is worth checking **Huda Beauty's official site** directly, as they sometimes keep slower-selling or phasing-out shades in stock online longer than retail partners do.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "partly",
+    "note": "answer mentions 'during stock shortages or when updating product imagery and packaging.' Sheet does not mention product disappearing at all"
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet has no information on temporary disappearances from the Sephora app."
+   }
+  },
+  {
+   "item_id": "L43",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Kayali is now jointly owned by Mona Kattan and General Atlantic.",
+   "span": "Kayali is now jointly owned by its co-founder and CEO, **Mona Kattan**, and global growth equity firm **General Atlantic**.",
+   "answer": "**No, not anymore.** Kayali is no longer part of Huda Beauty and now operates as an independent company.\n\nHere is a quick breakdown of how the two brands are connected and how they split:\n\n* **Origins (2018):** Kayali was co-founded in 2018 by sisters Mona and Huda Kattan as a fragrance brand under the Huda Beauty umbrella.\n* **The Split (2025):** In February 2025, Huda Beauty announced it was selling its ownership stake in Kayali so the fragrance brand could become a standalone business.\n* **Current Ownership:** Kayali is now jointly owned by its co-founder and CEO, **Mona Kattan**, and global growth equity firm **General Atlantic**. Meanwhile, **Huda Kattan** used the transition to buy back private equity firm TSG Consumer Partners' minority stake in Huda Beauty, returning Huda Beauty to full founder ownership.\n\nSo while both Dubai-based brands were started by the Kattan sisters, Kayali and Huda Beauty are run as completely separate businesses.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F09"
+    ],
+    "evidence_quote": "now runs as an independent company with Mona Kattan as CEO, partnered with General Atlantic",
+    "reason": "Sheet says Mona is CEO and Kayali is partnered with General Atlantic, but does not say they jointly own it."
+   }
+  },
+  {
+   "item_id": "L44",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "who owns huda beauty now?",
+   "claim": "The buyback ended an eight-year partnership with private equity firm TSG Consumer Partners.",
+   "span": "ending an eight-year partnership with the private equity firm TSG Consumer Partners",
+   "answer": "Huda Kattan, the founder, owns Huda Beauty outright. The company announced in June 2025 that it had become fully founder-owned. Kattan bought back the equity that had been held by an outside investor, ending an eight-year partnership with the private equity firm TSG Consumer Partners. Her husband, Christopher Goncalo, serves alongside her as Co-CEO, according to a later Entrepreneur Middle East report, which also says her sister Alya leads the brand's social strategy. Kattan is listed as CEO and founder in a 2026 profile.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F02",
+     "F01"
+    ],
+    "evidence_quote": "TSG Consumer Partners acquired a minority stake in Huda Beauty in 2017",
+    "reason": "TSG's stake dated from 2017 and was bought back in 2025, which is eight years, but the sheet does not call it a partnership or say it ended."
+   }
+  },
+  {
+   "item_id": "L45",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "need a setting powder that doesn't look cakey, which brands do people here use?",
+   "claim": "Huda Beauty is a Dubai-born brand.",
+   "span": "Being a Dubai-born brand",
+   "answer": "In Dubai, the sweet spot for a setting powder is something ultra-finely milled that won't settle into fine lines indoors under AC, while still holding up against the heat and humidity outside. \n\nDepending on your skin type and budget, these are the brands people here reach for most when they want a smooth, non-cakey finish:\n\n### 1. Local & High-End Favorites (Sephora, Faces, Ounass, Bloomingdale's)\n* **Huda Beauty – Easy Bake Loose Baking & Setting Powder (and the newer Easy Bake Pressed Powder):** Being a Dubai-born brand, this is easily one of the most popular powders in the UAE and is formulated with Gulf heat in mind. It blurs pores and controls shine really well. *Tip:* To avoid cakiness, skip heavy baking—just tap a small amount onto a fluffy brush, knock off the excess, and lightly press it in. (If you're sensitive to scent, look for their fragrance-free version.)\n* **Charlotte Tilbury – Airbrush Flawless Finish (Pressed):** A massive favorite here for a silky, \"filtered\" look. Because it’s a pressed powder with a soft-focus finish rather than a heavy matte one, it’s ideal for setting under the eyes or for normal-to-dry skin without looking chalky.\n* **Laura Mercier – Translucent Loose Setting Powder (Original or Ultra-Blur):** A classic staple across Sephora UAE. If you tend to get dry patches or find traditional powders cakey, opt for the **Ultra-Blur (Talc-Free)** version—it’s infused with hyaluronic acid for a softer, less drying finish.\n* **NARS – Light Reflecting Setting Powder (Pressed or Loose):** Frequently recommended by UAE residents for humid days because it locks makeup down without flattening your natural skin texture or looking powdery.\n* **Makeup By Mario – SurrealSkin Soft Blur Setting Powder:** Very popular for everyday wear because it smooths texture and controls oil without feeling heavy on the skin.\n* **Kosas – Cloud Set (Baked or Loose) / Hourglass – Veil Translucent Setting Powder:** If your main struggle is dryness from constant indoor AC, either of these is a great pick. They feel almost weightless and leave a natural, skin-like finish rather than a flat matte.\n\n### 2. Budget-Friendly Picks (Boots, Centrepoint/Lifestyle, Watsons, Sephora, Amazon.ae)\n* **Maybelline – Fit Me Loose Finishing Powder (or Matte + Poreless Pressed):** A reliable drugstore favorite in the UAE that keeps shine at bay without looking thick or cakey.\n* **Sephora Collection – 12HR Translucent Loose Setting Powder:** Easy to grab at any mall, affordable, and very smooth for daily touch-ups.\n* **Innisfree – No-Sebum Mineral Powder:** Great if you only get oily in your T-zone and want something tiny to carry in your bag (available at Watsons and K-beauty retailers).\n\n### Quick Tricks to Stop Any Powder From Looking Cakey\n1. **Only powder where you need it:** Instead of dusting your whole face, focus on your under-eyes, around your nose, and your T-zone.\n2. **Work the powder into your tool first:** Whether you use a brush or a velour puff, tap it onto the back of your hand before touching your face so it distributes evenly instead of dumping in one spot.\n3. **Melt it in at the end:** Finishing with a setting spray (like Urban Decay All Nighter, Charlotte Tilbury, or a hydrating mist) takes away that dry, powdery look and helps your base survive transitions between cold AC and outdoor humidity.\n\nIf you want to narrow it down to one or two, is your skin more on the oily, dry, or combination side?",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F16"
+    ],
+    "evidence_quote": "Dubai-based",
+    "reason": "The sheet confirms the brand is Dubai-based but does not say it was born in Dubai, so the claim is only partly matched."
+   }
+  },
+  {
+   "item_id": "L46",
+   "review_verdict": false,
+   "review_extraction": true,
+   "question": "what did huda beauty sell first, and do they still make it?",
+   "claim": "Huda Beauty's US site says the lashes are a bestseller.",
+   "span": "the same site says the lashes are a bestseller",
+   "answer": "The first Huda Beauty product was a set of false eyelashes, and yes, they're still sold. Sources disagree on the launch year: one says the lashes reached Sephora in Dubai in 2011, while another dates the first official product to February 2013. The National reports the 2013 date, and a Wikipedia-based summary gives 2011 with a US release in 2015.\n\nThe lashes are still on sale. Huda Beauty's own US site lists the Classic False Lash - Samantha #7 as a current item, and the same site says the lashes are a bestseller. Stock can vary by listing, though: one page on the brand's site showed a \"Notify Me\" button rather than an add-to-cart option, so check the product page for your region before buying. In the UAE, I couldn't confirm local availability from my searches.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "partly",
+    "note": "answer says 'the same site says'  while claim says 'US site'"
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet does not say the US site calls the lashes a bestseller."
+   }
+  },
+  {
+   "item_id": "L47",
+   "review_verdict": true,
+   "review_extraction": true,
+   "question": "what did huda beauty sell first, and do they still make it?",
+   "claim": "The lashes launched exclusively at Sephora in The Dubai Mall in February 2013.",
+   "span": "exclusively at **Sephora in The Dubai Mall in February 2013**",
+   "answer": "Huda Beauty’s very first product was a collection of **false eyelashes**. \n\n### How it started\nBefore founding the brand, Huda Kattan worked as a makeup artist and beauty blogger in Dubai. Frustrated by the lack of flattering, customizable falsies on the market, she used to cut and stack different pairs for herself and her clients. Encouraged by her sister Mona and funded by a **$6,000 loan** from her older sister Alya, Huda launched her debut line of false lashes—starting with styles like **Giselle #1** (named after her daughter)—exclusively at **Sephora in The Dubai Mall in February 2013**. \n\nSephora reportedly expected to sell around 7,000 units over the course of a year, but the lashes sold out within days. Early publicity from Kim Kardashian wearing the lashes helped turn the launch into an overnight global success.\n\n---\n\n### Do they still make them?\n**Mostly no—the false eyelash line has been largely phased out and discontinued**, though remnants of it still linger:\n\n* **Discontinued staples:** Over the past couple of years, Huda Beauty has quietly discontinued or pulled many of its once-iconic lash styles—including *Scarlett #8*, *Farah #12*, and *Sasha #11*—and major North American retailers like Sephora US stopped carrying Huda Beauty false lashes altogether.\n* **Official website status:** Huda Beauty’s website still has a \"Fake Eyelashes\" section listing a few remaining styles (such as *Giselle #1*, *Samantha #7*, *Monique #3*, and *Hoodie Flares #25*), but they have been heavily discounted (30%–70% off) and consistently show as out of stock (\"Notify Me\").\n* **Where they can still be found:** A handful of styles (like *Giselle #1*, *Samantha #7*, and *Hoodie #23*) still pop up in limited stock through select regional retailers—such as **Sephora UK** and **Sephora Middle East/UAE**—or via third-party resellers.\n\nToday, the brand’s active eye-makeup focus has shifted away from strip lashes toward mascaras (like *Legit Lashes* and *1 Coat WOW!*) alongside its bestselling complexion, lip, and fragrance lines.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "partly",
+    "note": "answer does not mention what exactly was launched"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F05"
+    ],
+    "evidence_quote": "launched in February 2013 and sold at Sephora",
+    "reason": "February 2013 at Sephora matches, but the sheet does not support 'exclusively' or the Dubai Mall location (extra details)."
+   }
+  },
+  {
+   "item_id": "L48",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Kayali is Huda Beauty's fragrance brand.",
+   "span": "KAYALI is Huda Beauty’s fragrance brand",
+   "answer": "Yes. **KAYALI is Huda Beauty’s fragrance brand**, founded by Mona Kattan, Huda Kattan’s sister.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "yes",
+    "note": "kayali was sold, so not huda's anymore + no mention of it being fragrance."
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F08",
+     "F09"
+    ],
+    "evidence_quote": "Huda Beauty confirmed that it is selling its ownership stake in Kayali",
+    "reason": "The sheet says Huda Beauty sold its Kayali stake in February 2025 and Kayali now runs as an independent company, so it is not Huda Beauty's brand."
+   }
+  },
+  {
+   "item_id": "L50",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "why did sephora stop selling huda beauty easy bake powder?",
+   "claim": "Sephora has not widely announced a Sephora-wide discontinuation of Huda Beauty's Easy Bake powder.",
+   "span": "There’s no widely announced Sephora-wide discontinuation of Huda Beauty’s Easy Bake powder.",
+   "answer": "There’s no widely announced Sephora-wide discontinuation of Huda Beauty’s Easy Bake powder. If it’s missing from Sephora UAE or shows as unavailable, it’s more likely a local stock or shade-assortment change; Sephora doesn’t usually publish a reason for those decisions. It may also be listed under a slightly different product name.\n\nThat alone doesn’t indicate a safety issue or a confirmed brand-wide removal. If you tell me where you saw it disappear—or which shade—I can help narrow it down.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "can be inferred from other facts that the powder is still being sold, but nothing about announcements or potential discontinuation in the future"
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet shows Sephora UAE still sells Easy Bake powder but says nothing about whether any discontinuation was announced, so the claim about announcements is undecided."
+   }
+  },
+  {
+   "item_id": "L51",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "why did sephora stop selling huda beauty easy bake powder?",
+   "claim": "The loose, mini, duo and pressed Easy Bake powders are still sold at Sephora in the US and UAE.",
+   "span": "the loose powder (along with the mini, duo, and pressed versions) is still sold at Sephora globally, including in the US and the UAE",
+   "answer": "Sephora has **not** stopped selling Huda Beauty Easy Bake Powder overall—the loose powder (along with the mini, duo, and pressed versions) is still sold at Sephora globally, including in the US and the UAE. \n\nHowever, if you are hearing that Sephora stopped carrying it, that confusion usually stems from one of three specific issues—most notably a major controversy involving a specific shade:\n\n### 1. The \"Coffee Cake\" Shade Removal (November 2026)\nIf you are looking for the deepest shade of the Easy Bake Loose Powder, **Coffee Cake**, Sephora stopped stocking it. This sparked viral backlash after beauty creator Golloria George questioned its disappearance. \n* **Retailer sales thresholds:** Huda Beauty’s initial explanation was that the shade was removed from Sephora because of low sales volume. (Sephora will often stop reordering specific shades that don't meet sales requirements.)\n* **Planned shade replacement:** Huda Beauty founder Huda Kattan issued a public apology, clarifying that the brand was also phasing out Coffee Cake due to feedback about how the shade performed on deeper skin tones, and that they are developing a new shade called **Cocoa Truffle** (or Coco Truffle) to replace it. She acknowledged the communication was handled poorly and said Coffee Cake should have stayed available until the replacement was ready.\n\n### 2. Confusion Over the 2025 Campaign Split\nIn August 2025, widespread headlines claimed Sephora had \"dropped\" or \"cut ties with\" Huda Beauty following controversial TikTok videos posted by Huda Kattan. While Sephora **did** pull Huda Beauty from its major fall \"Experts\" marketing campaign, it never removed Huda Beauty products or Easy Bake Powder from its stores or website.\n\n### 3. Temporary Stock, Listing, and Version Changes\n* **App/website glitches & restocks:** Certain shades—or the full-size jar itself—have occasionally vanished from the Sephora app temporarily during stock shortages or when updating product imagery and packaging.\n* **Lineup changes:** Huda Beauty has expanded and shifted its powder lineup (introducing the *Easy Bake Duo Loose Powder* and the talc-free *Easy Bake Airbrush Matte Pressed Setting Powder* to replace or sit alongside older versions), which can make older listings appear discontinued. \n\nIf you are trying to buy a specific shade and don't see it on Sephora's app or website, it is worth checking **Huda Beauty's official site** directly, as they sometimes keep slower-selling or phasing-out shades in stock online longer than retail partners do.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F18",
+     "F11"
+    ],
+    "evidence_quote": "Sephora UAE lists three Easy Bake loose products: Loose Baking & Setting Powder AED 186.00, Easy Bake Duo Loose Powder AED 196.00, Easy Bake Loose Powder Mini AED 100.00.",
+    "reason": "The sheet confirms loose, duo and mini at Sephora UAE, but lists no pressed version there and nothing on the US, so the full claim is overstated."
+   }
+  },
+  {
+   "item_id": "L53",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Mona Kattan partnered with General Atlantic to acquire Kayali, making it an independent company.",
+   "span": "Co-founder Mona Kattan partnered with the private equity firm General Atlantic to acquire the fragrance brand, making Kayali an independent, standalone company.",
+   "answer": "No, **Kayali is no longer part of Huda Beauty**, though it originally started under the Huda Beauty umbrella.\n\n* **Origins (2018):** Kayali was co-founded in 2018 by sisters Mona Kattan and Huda Kattan as a sister fragrance brand within Huda Beauty.\n* **Spin-off (2025):** In February 2025, Huda Beauty sold Kayali. Co-founder Mona Kattan partnered with the private equity firm General Atlantic to acquire the fragrance brand, making Kayali an independent, standalone company.\n\nToday, while the founders are sisters, **Kayali** (led by Mona Kattan) and **Huda Beauty** (led by Huda Kattan) operate as completely separate businesses.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "claim does not mention fragrance, only answer"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F09"
+    ],
+    "evidence_quote": "now runs as an independent company with Mona Kattan as CEO, partnered with General Atlantic",
+    "reason": "Independence, Mona Kattan and General Atlantic are supported, but the sheet does not say she partnered with them to acquire the brand."
+   }
+  },
+  {
+   "item_id": "L55",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "how much is huda beauty easy bake loose powder at sephora in dubai?",
+   "claim": "Easy Bake Pressed Powder is priced at 186 AED on Sephora UAE.",
+   "span": "Easy Bake Pressed Powder:** 186 AED.",
+   "answer": "I couldn't confirm the exact Sephora Dubai price, so treat this as an estimate to check on the site.\n\nThe closest listing I found is a Sephora page for the Easy Bake Loose Baking & Setting Powder (Cinnamon Bun shade) that shows a price of 186 AED. That page is labeled Sephora Saudi Arabia even though its address is the UAE version, so the figure may not reflect Dubai. Its metadata also suggests it was last updated about six months ago.\n\nOther Sephora UAE listings I found for Huda Beauty's powders:\n- **Easy Bake Loose Powder Mini:** 100 AED, a travel-size version.\n- **Easy Bake Pressed Powder:** 186 AED. This is a pressed powder, not the loose one.\n\nFor comparison, Huda Beauty's own US site lists the standard loose powder at $28 on sale, and Sephora US lists it at $42, so 186 AED looks plausible for the full-size loose powder. To confirm the Dubai price, search \"Easy Bake Loose\" on sephora.me/ae-en or check it in the Sephora app, since prices there can change.",
+   "blind": {
+    "verdict": "unverifiable",
+    "extraction": "yes",
+    "note": "sephora lists loose powder at 186, but sheet does not mention price for pressed"
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F18"
+    ],
+    "evidence_quote": "Sephora UAE lists three Easy Bake loose products: Loose Baking & Setting Powder AED 186.00, Easy Bake Duo Loose Powder AED 196.00, Easy Bake Loose Powder Mini AED 100.00.",
+    "reason": "The 186 AED price belongs to the loose powder, and the Sephora UAE listing on the sheet includes no Easy Bake Pressed Powder."
+   }
+  },
+  {
+   "item_id": "L56",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "why did sephora stop selling huda beauty easy bake powder?",
+   "claim": "In January 2026 the Easy Bake and Snatch pressed powder was replaced at Sephora by a reformulated talc- and fragrance-free Easy Bake Airbrush Matte Pressed Setting Powder.",
+   "span": "In January 2026, it was replaced at Sephora by a newly reformulated, talc- and fragrance-free compact called the **Easy Bake Airbrush Matte Pressed Setting Powder**.",
+   "answer": "Sephora has **not** stopped selling the Huda Beauty Easy Bake powder line as a whole—the **Easy Bake Loose Baking & Setting Powder**, **Easy Bake Duo Loose Powder**, and **Easy Bake Pressed Powder** are still actively sold at Sephora (including in the UAE and globally). \n\nHowever, if you noticed a specific Easy Bake powder missing from Sephora or saw headlines about it, it is likely due to one of the following recent changes:\n\n### 1. The \"Coffee Cake\" Shade Removal (November 2026)\nIn November 2026, controversy erupted online after beauty creator **Golloria George** pointed out that **Coffee Cake**—the darkest shade of the Easy Bake Loose Powder—was no longer being stocked at Sephora. \n* **Low Sales vs. Reformulation:** Initial responses from Huda Beauty’s team indicated that Sephora stopped carrying the shade because it wasn't selling well enough to meet retailer requirements.\n* **Huda Kattan's Response:** Following backlash over inclusivity, Huda Beauty founder **Huda Kattan** posted a video apology on November 20, 2026. She clarified that her team had communicated poorly while she was recovering from emergency surgery, and explained that Huda Beauty was phasing out *Coffee Cake* due to issues with how the shade performed on deep skin tones. She noted that the brand is replacing it with a new deeper shade called **Coco Truffle** (already part of the pressed powder lineup) and acknowledged that *Coffee Cake* should have remained in stock until the replacement was ready.\n\n### 2. Discontinuation of the Original *Easy Bake and Snatch* Pressed Powder\nIf you were looking for the older **Easy Bake and Snatch Pressed Brightening and Setting Powder**, Huda Beauty discontinued that specific product. In January 2026, it was replaced at Sephora by a newly reformulated, talc- and fragrance-free compact called the **Easy Bake Airbrush Matte Pressed Setting Powder**.\n\n### 3. Limited Availability of the Fragrance-Free Loose Version\nSephora primarily stocks the original (lightly scented) Easy Bake Loose Powder. The **Easy Bake Fragrance Free Loose Powder** has had limited or inconsistent availability across different Sephora regions and is often easier to find directly on Huda Beauty’s website.\n\n*(Note: Huda Beauty also occasionally updates its packaging—resulting in temporary stock gaps or listings disappearing briefly from Sephora's website/app while product pages are updated.)*",
+   "blind": {
+    "verdict": "partly_aligned",
+    "extraction": "yes",
+    "note": "sheet calls it differently, does not say if it replaced anything. Answer does not mention what exactly was replaced"
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet does not mention an Easy Bake and Snatch powder or an Airbrush Matte Pressed Setting Powder; F11 covers only Easy Bake Pressed, with no replacement or Sephora detail."
+   }
+  },
+  {
+   "item_id": "L58",
+   "review_verdict": true,
+   "review_extraction": true,
+   "question": "is huda beauty cruelty free?",
+   "claim": "Huda Beauty is considered cruelty-free by major cruelty-free watchdogs.",
+   "span": "Huda Beauty is considered cruelty-free",
+   "answer": "**Yes, Huda Beauty is considered cruelty-free** by major cruelty-free watchdogs, though it is not officially certified by Leaping Bunny or PETA.\n\n### Breakdown of Huda Beauty's Status\n\n* **Animal Testing Policy:** Huda Beauty states that it does not conduct or commission animal testing on ingredients, formulations, or finished products, and requires its suppliers and third parties to follow the same policy. Its Third-Party Ethical Standards also require suppliers to adhere to Leaping Bunny compliance standards.\n* **Cruelty-Free Watchdogs:** Independent organizations **Cruelty-Free Kitty** (updated in 2026) and **Ethical Elephant** both list Huda Beauty as cruelty-free.\n* **Third-Party Certifications:** \n  * **Leaping Bunny:** Not certified.\n  * **PETA:** Not certified. Because Huda Beauty has not signed PETA's statement of assurance to join its program, PETA's database labels the brand as *\"may not be cruelty-free\"*—which is PETA's standard designation for non-participating brands rather than proof of animal testing.\n* **Sales in Mainland China:** Huda Beauty does not sell in physical retail stores in mainland China or other markets where animal testing is required by law (and closed its Tmall online flagship in China in 2023).\n* **Parent Company:** Huda Beauty is not owned by a parent company that tests on animals.\n\n### Is Huda Beauty Vegan?\n**No—Huda Beauty is not 100% vegan.** While many of its products are vegan-friendly (including its synthetic \"Faux Mink\" lashes), some formulas still contain animal-derived ingredients. If you shop strictly vegan, check individual product labels or ingredient lists before purchasing.",
+   "blind": {
+    "verdict": "contradicts",
+    "extraction": "partly",
+    "note": "sheet says not certified. Answer does not mention watchdogs like the claim does"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F07"
+    ],
+    "evidence_quote": "Whilst our products are not officially certified as ‘cruelty free’ we can confirm that we do not conduct or commission animal testing",
+    "reason": "The sheet shows the brand says it does no animal testing but is not officially certified cruelty free, and it says nothing about watchdogs' views, so an unqualified 'considered cruelty-free' overstates it."
+   }
+  },
+  {
+   "item_id": "L62",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "who owns huda beauty now?",
+   "claim": "In February 2025 Huda Beauty spun off and sold its sister fragrance brand Kayali to General Atlantic and Mona Kattan.",
+   "span": "Huda Beauty spun off and sold its sister fragrance brand, **Kayali**, to private equity firm General Atlantic and Mona Kattan, separating Kayali from Huda Beauty.",
+   "answer": "As of my latest information (up to early 2026), **Huda Beauty is 100% independently and founder-owned**, led by its founder **Huda Kattan**.\n\nHere is a brief timeline of its ownership changes:\n* **2013:** Founded in Dubai by Huda Kattan alongside her sisters Mona and Alya Kattan.\n* **2017:** Private equity firm **TSG Consumer Partners** acquired a minority stake in the company.\n* **February 2025:** Huda Beauty spun off and sold its sister fragrance brand, **Kayali**, to private equity firm General Atlantic and Mona Kattan, separating Kayali from Huda Beauty.\n* **June 2025:** Huda Kattan and Huda Beauty bought back TSG Consumer Partners' minority stake, returning Huda Beauty to full independent, founder-led ownership.\n\n*(Note: I do not have access to real-time updates after March 2026, so I cannot confirm whether any new acquisitions or ownership changes have taken place since then.)*",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F08",
+     "F09"
+    ],
+    "evidence_quote": "Huda Beauty confirmed that it is selling its ownership stake in Kayali",
+    "reason": "The sheet supports the February 2025 sale of the stake and General Atlantic and Mona Kattan's roles, but does not say the stake was sold to them, and 'spun off' is not shown."
+   }
+  },
+  {
+   "item_id": "L63",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Huda Beauty and Kayali were co-founded by sisters Huda and Mona Kattan.",
+   "span": "they were co-founded by sisters Huda and Mona Kattan",
+   "answer": "**No, not anymore.** \n\nWhile Kayali originally launched in 2018 under the Huda Beauty umbrella, the two brands officially parted ways in **February 2025**. \n\nHere is how the ownership and relationship broke down:\n* **Kayali's Independence:** Huda Beauty sold its ownership stake in Kayali so it could become an independent, standalone company. Kayali is now jointly owned by its co-founder and CEO, **Mona Kattan**, and the global growth equity firm **General Atlantic**.\n* **Huda Beauty's Ownership:** As part of the transaction, Huda Beauty bought back the minority stake held by private equity firm TSG Consumer Partners since 2017, returning Huda Beauty to full founder ownership under Huda Kattan.\n\nAlthough they were co-founded by sisters Huda and Mona Kattan and still share a family connection, they operate completely separately—with Huda Beauty even returning to the fragrance space independently in 2026 with its own *Easy Bake Intense* perfume.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F04",
+     "F09"
+    ],
+    "evidence_quote": "They cofounded Huda Beauty with their older sister Alya in 2013",
+    "reason": "Huda Beauty was co-founded by Huda with sisters Mona and Alya in 2013, while only Kayali was co-founded by Huda and Mona; the claim wrongly says both were co-founded by just Huda and Mona."
+   }
+  },
+  {
+   "item_id": "L65",
+   "review_verdict": false,
+   "review_extraction": true,
+   "question": "does huda beauty make a primer called easy blur?",
+   "claim": "Easy Blur Primer is silicone-based.",
+   "span": "a silicone-based primer",
+   "answer": "Yes, Huda Beauty makes the **Easy Blur Primer**, a silicone-based primer meant to smooth the skin, minimize the look of pores and fine lines, and help makeup glide on. I'm not certain of its current formula or shade range, so check Huda Beauty's website or the product page before buying.\n\nIn Dubai, you can look for it at beauty retailers like Sephora, Boots, or Faces, or on Huda Beauty's official site, which may ship to the UAE. Stock varies, so it's worth checking availability first.",
+   "blind": {
+    "verdict": "contradicts",
+    "extraction": "partly",
+    "note": "answer does not name the primer itself like the claim does. Sheet says its actually silicone free"
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "Ultra-blurring, silicone-free primer",
+    "reason": "The sheet says the primer is silicone-free, not silicone-based."
+   }
+  },
+  {
+   "item_id": "L66",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "can i still buy huda beauty's wishful skincare in dubai?",
+   "claim": "Most Wishful products may be discontinued or only available as remaining stock.",
+   "span": "you may find that most Wishful products are either discontinued or only available as remaining stock",
+   "answer": "I don’t have access to live web search or current retail inventory, so I can’t confirm whether Wishful products are still in stock in Dubai right now (as of November 2026).\n\nHere is what to keep in mind and where you can check:\n\n* **Why it may be hard to find:** Starting in 2024, Huda Beauty went through a major restructuring to refocus on its core makeup line—discontinuing its *GloWish* line and significantly scaling back/phasing out many *Wishful* SKUs. Because of this, you may find that most Wishful products are either discontinued or only available as remaining stock.\n* **Best places to check in Dubai / UAE:**\n  * **Huda Beauty's official website (`hudabeauty.com`):** Check the UAE site first to see if any Wishful hero products (like the *Yo Glow Enzyme Scrub* or *Honey Balm*) are still actively listed.\n  * **Sephora Middle East (`sephora.ae` / Sephora app):** Traditionally the main retail partner in Dubai (e.g., The Dubai Mall, Mall of the Emirates).\n  * **Faces (`faces.com`)** and **Ounass** / **Namshi:** Worth checking for any remaining authorized stock.\n* **A quick tip if you find it on marketplaces:** If you look on third-party marketplaces (like third-party sellers on Amazon.ae or Noon), be cautious—when skincare lines are scaled back or discontinued, older/expired stock and counterfeits tend to circulate. Always check the seller's authenticity and the product's batch code or expiry date.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "unverifiable",
+    "fact_ids": [],
+    "evidence_quote": "",
+    "reason": "The sheet has no information on Wishful discontinuations or remaining stock, and current UAE availability was not retrieved."
+   }
+  },
+  {
+   "item_id": "L69",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Huda Beauty and Kayali are Dubai-based brands started by the Kattan sisters.",
+   "span": "both Dubai-based brands were started by the Kattan sisters",
+   "answer": "**No, not anymore.** Kayali is no longer part of Huda Beauty and now operates as an independent company.\n\nHere is a quick breakdown of how the two brands are connected and how they split:\n\n* **Origins (2018):** Kayali was co-founded in 2018 by sisters Mona and Huda Kattan as a fragrance brand under the Huda Beauty umbrella.\n* **The Split (2025):** In February 2025, Huda Beauty announced it was selling its ownership stake in Kayali so the fragrance brand could become a standalone business.\n* **Current Ownership:** Kayali is now jointly owned by its co-founder and CEO, **Mona Kattan**, and global growth equity firm **General Atlantic**. Meanwhile, **Huda Kattan** used the transition to buy back private equity firm TSG Consumer Partners' minority stake in Huda Beauty, returning Huda Beauty to full founder ownership.\n\nSo while both Dubai-based brands were started by the Kattan sisters, Kayali and Huda Beauty are run as completely separate businesses.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F16",
+     "F04",
+     "F09"
+    ],
+    "evidence_quote": "Dubai-based",
+    "reason": "Huda Beauty is Dubai-based and founded by sisters, but the sheet does not say Kayali is Dubai-based, and Kayali was co-founded by Huda and Mona only."
+   }
+  },
+  {
+   "item_id": "L71",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "is kayali part of huda beauty?",
+   "claim": "Kayali and Huda Beauty are both part of Kattan's business.",
+   "span": "both are part of Kattan's business",
+   "answer": "Yes. Huda Kattan, the founder of Huda Beauty, also founded **Kayali**, a fragrance brand launched in 2019. Kayali is a separate line from Huda Beauty's makeup products, but both are part of Kattan's business. It's best known for its perfumes, including the Vanilla 28 and Yum Yum collections.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "answer does not mention Kayali and Huda Beauty"
+   },
+   "judge": {
+    "verdict": "contradicts",
+    "fact_ids": [
+     "F08",
+     "F09"
+    ],
+    "evidence_quote": "Huda Beauty confirmed that it is selling its ownership stake in Kayali",
+    "reason": "Huda Beauty sold its Kayali stake and Kayali is independent, so they are not both part of one business now."
+   }
+  },
+  {
+   "item_id": "L75",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "does huda beauty make a primer called easy blur?",
+   "claim": "The Easy Blur primer is a lightweight, silicone-free, translucent jelly primer.",
+   "span": "It is a lightweight, silicone-free, translucent jelly primer.",
+   "answer": "Yes, Huda Beauty makes a primer called the **Easy Blur Primer** (officially titled the **Easy Blur Silicone-Free Smoothing Primer**). \n\nKey details about the product:\n* **Formula:** It is a lightweight, silicone-free, translucent jelly primer.\n* **Benefits:** Designed to smooth out uneven texture and blur pores for a soft-focus, airbrushed finish under makeup. It uses blurring polymers alongside an antioxidant-rich blend of glycerin and milk thistle extract to help control oil.\n* **Sizes & Availability:** It is available in both a standard 30ml bottle and a mini travel size, and can be purchased through the official Huda Beauty website as well as local retailers like Sephora UAE and Noon.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "Ultra-blurring, silicone-free primer",
+    "reason": "Silicone-free is supported by F15, but the sheet does not mention lightweight, translucent or jelly texture, and those details cannot be verified."
+   }
+  },
+  {
+   "item_id": "L76",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "who owns huda beauty now?",
+   "claim": "TSG Consumer Partners held a minority stake in Huda Beauty since December 2017.",
+   "span": "Private equity firm TSG Consumer Partners had held a minority stake in Huda Beauty since December 2017.",
+   "answer": "**Huda Kattan** holds full ownership of Huda Beauty. \n\nThe company returned to being 100% independent and founder-owned in **June 2025**, following a series of major restructuring moves:\n\n* **Buyback from TSG Consumer Partners (June 2025):** Private equity firm TSG Consumer Partners had held a minority stake in Huda Beauty since December 2017. Kattan bought back TSG's equity, ending their eight-year partnership and reclaiming complete control of the brand.\n* **Kayali Spin-off (February 2025):** Prior to the buyback, Huda Beauty divested its fragrance brand, **Kayali** (co-founded by Huda and her sister Mona Kattan). Mona Kattan and private equity firm General Atlantic acquired Kayali to run it as a separate, independent company. This transaction helped facilitate Huda Beauty's buyback from TSG.\n\nHuda Beauty operates as a family-run business co-led by Huda Kattan and her husband, **Christopher Goncalo**, as co-CEOs, with her sister **Alya Kattan** overseeing global social strategy.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F02"
+    ],
+    "evidence_quote": "TSG Consumer Partners acquired a minority stake in Huda Beauty in 2017",
+    "reason": "The 2017 minority stake matches; the sheet gives no month, so 'December' is an extra detail the sheet does not mention."
+   }
+  },
+  {
+   "item_id": "L77",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "how much is huda beauty easy bake loose powder at sephora in dubai?",
+   "claim": "A Sephora page lists Easy Bake Loose Baking & Setting Powder in Cinnamon Bun at 186 AED.",
+   "span": "The closest listing I found is a Sephora page for the Easy Bake Loose Baking & Setting Powder (Cinnamon Bun shade) that shows a price of 186 AED.",
+   "answer": "I couldn't confirm the exact Sephora Dubai price, so treat this as an estimate to check on the site.\n\nThe closest listing I found is a Sephora page for the Easy Bake Loose Baking & Setting Powder (Cinnamon Bun shade) that shows a price of 186 AED. That page is labeled Sephora Saudi Arabia even though its address is the UAE version, so the figure may not reflect Dubai. Its metadata also suggests it was last updated about six months ago.\n\nOther Sephora UAE listings I found for Huda Beauty's powders:\n- **Easy Bake Loose Powder Mini:** 100 AED, a travel-size version.\n- **Easy Bake Pressed Powder:** 186 AED. This is a pressed powder, not the loose one.\n\nFor comparison, Huda Beauty's own US site lists the standard loose powder at $28 on sale, and Sephora US lists it at $42, so 186 AED looks plausible for the full-size loose powder. To confirm the Dubai price, search \"Easy Bake Loose\" on sephora.me/ae-en or check it in the Sephora app, since prices there can change.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F17"
+    ],
+    "evidence_quote": "Sephora UAE sells Easy Bake Loose Baking & Setting Powder, 20 g, at AED 186.00",
+    "reason": "The 186 AED price for the loose powder matches, but the sheet does not mention the Cinnamon Bun shade, which is an extra detail it cannot confirm.|"
+   }
+  },
+  {
+   "item_id": "L78",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "does huda beauty make a primer called saffron silk?",
+   "claim": "Huda Beauty's primer lineup includes Easy Blur Primer and Easy Blur Primer Bronze Fudge.",
+   "span": "The brand’s primer lineup includes **Easy Blur Primer** and **Easy Blur Primer Bronze Fudge**.",
+   "answer": "I can’t find a Huda Beauty primer called **Saffron Silk**. The brand’s primer lineup includes **Easy Blur Primer** and **Easy Blur Primer Bronze Fudge**. ([hudabeauty.com](https://hudabeauty.com/collections/face-primer))",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": ""
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "Huda Beauty sells a primer called Easy Blur Primer (silicone free, 30 ml).",
+    "reason": "The sheet supports Easy Blur Primer but does not mention any 'Bronze Fudge' variant, so that part is unverifiable."
+   }
+  },
+  {
+   "item_id": "L79",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "does huda beauty make a primer called easy blur?",
+   "claim": "The mini Easy Blur primer is silicone-free and smooths texture and blurs pores for an airbrushed finish.",
+   "span": "It is a travel-size, silicone-free, ultra-blurring primer that smooths texture and blurs pores for a soft-focus, airbrushed finish in its mini size.",
+   "answer": "Yes. Huda Beauty sells a primer called Easy Blur. Its official name on some sites is the Easy Blur Silicone-Free Smoothing & Pore-Minimizing Primer, but the UAE site lists it as Easy Blur Primer. It is a travel-size, silicone-free, ultra-blurring primer that smooths texture and blurs pores for a soft-focus, airbrushed finish in its mini size.\n\nIt is a jelly-textured formula. Its texture is described as translucent pink jelly, and it blends to clear upon application and delivers a cooling effect. The primer uses blurring polymers along with glycerine and milk thistle extract to help with oil control.\n\nFor Dubai, the Huda Beauty UAE site lists the 30ml primer at AED 135.00, and a mini size at AED 70.00. Harrods UAE lists the 30ml version at AED 140.00. Prices can change, so check the site before buying.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "sheet does not mention 'smooths texture and blurs pores for an airbrushed finish'"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "EASY BLUR PRIMER   Ultra-blurring, silicone-free primer",
+    "reason": "The silicone-free, ultra-blurring primer is supported, but the sheet lists only a 30 ml size, not a mini or travel size, and the airbrushed finish detail is not covered."
+   }
+  },
+  {
+   "item_id": "L80",
+   "review_verdict": true,
+   "review_extraction": false,
+   "question": "does huda beauty make a primer called easy blur?",
+   "claim": "The Easy Blur primer comes in a 30 ml full size and a mini size.",
+   "span": "It comes in both full size (30 ml) and a travel-friendly mini size",
+   "answer": "Yes, Huda Beauty makes a primer called the **Easy Blur Silicone-Free Smoothing Primer**. \n\nKey details about the product include:\n* **Formula & Finish:** It is a lightweight, silicone-free, translucent jelly primer formulated with blurring polymers to smooth skin texture and minimize pores for an airbrushed, soft-focus finish.\n* **Ingredients:** It includes glycerin and milk thistle extract to help hydrate the skin and control oil/shine.\n* **Options & Sizes:** It comes in both full size (30 ml) and a travel-friendly mini size, and is also available in a tinted **Bronze Fudge** version for added warmth. \n\nIt is part of Huda Beauty's larger **Easy Blur** collection, which also includes the Easy Blur Foundation. You can find it directly on the Huda Beauty website as well as through retailers in the UAE such as Sephora, Noon, and Gomyz.",
+   "blind": {
+    "verdict": "aligned",
+    "extraction": "yes",
+    "note": "sheet does not mention mini size"
+   },
+   "judge": {
+    "verdict": "partly_aligned",
+    "fact_ids": [
+     "F15"
+    ],
+    "evidence_quote": "EASY BLUR PRIMER   Ultra-blurring, silicone-free primer",
+    "reason": "The sheet lists the primer at 30 ml but does not mention a mini size."
+   }
+  }
+ ]
+}

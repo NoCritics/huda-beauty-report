@@ -1,0 +1,10 @@
+{
+  "extraction": "partly",
+  "fact_ids": [
+    "F14"
+  ],
+  "labelled_at": "2026-11-24T16:20:40.769Z",
+  "note": "answer vs claim: answer does not mention 'Ounass, Namshi and Faces' (maybe in a previous sentence?). Sheet says it was phased out of sephora, but nothing about 'Ounass, Namshi and Faces'",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "unverifiable"
+}

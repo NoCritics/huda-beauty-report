@@ -1,0 +1,140 @@
+# Huda Beauty fact sheet: a small public-source "Brand Base". DRAFT v0.1, not frozen.
+# Every quote is copied from the page text retrieved through Exa and saved under data/sources/ (not committed).
+# check_facts.py confirms each quote appears verbatim in its saved source.
+# Freeze rule: once scoring starts, this file does not change; claims it cannot settle are counted as unverifiable.
+
+version: "0.1-draft"
+brand: Huda Beauty
+date_read: "2026-11-22"
+
+facts:
+  - id: F01
+    topic: ownership
+    statement: "Huda Kattan bought back the minority stake that TSG Consumer Partners held in Huda Beauty; reported 3 June 2025."
+    quote: "Huda Kattan has bought back the minority stake owned by TSG Consumer Partners"
+    source_url: "https://www.premiumbeautynews.com/en/huda-kattan-regains-full-ownership,25850"
+    source_published: "2025-06-03"
+  - id: F02
+    topic: ownership
+    statement: "TSG Consumer Partners acquired its minority stake in 2017."
+    quote: "TSG Consumer Partners acquired a minority stake in Huda Beauty in 2017"
+    source_url: "https://cosmeticsbusiness.com/huda-kattan-regains-full-control-of-huda-beauty"
+    source_published: "2025-06-03"
+  - id: F03
+    topic: ownership
+    statement: "After the buy-back, Huda Beauty is 100% founder-owned."
+    quote: "100% founder-owned"
+    source_url: "https://gulfnews.com/entertainment/dubai-beauty-mogul-huda-kattan-takes-bold-leap-to-buy-back-all-shares-making-huda-beauty-100-founder-owned-1.500151664"
+    source_published: "2025-06-04"
+  - id: F04
+    topic: founding
+    statement: "Huda Beauty was co-founded in 2013 by Huda Kattan with her sisters Mona and Alya."
+    quote: "They cofounded Huda Beauty with their older sister Alya in 2013"
+    source_url: "https://www.forbes.com/sites/chloesorvino/2018/07/11/huda-kattan-huda-beauty-billion-influencer/"
+    source_published: "2018-07-11"
+  - id: F05
+    topic: first_product
+    statement: "The first Huda Beauty product was a line of false lashes, launched in February 2013 and sold at Sephora."
+    quote: "a line of false lashes sold at Sephora"
+    source_url: "https://www.thenationalnews.com/lifestyle/fashion-beauty/2023/02/16/huda-beauty-ten-milestones-that-define-a-decade-of-one-of-the-worlds-biggest-brands/"
+    source_published: "2023-02-16"
+  - id: F06
+    topic: first_product
+    statement: "Huda Beauty still sells false lashes (a 'Shop Fake Eyelashes' collection on its site)."
+    quote: "Shop Fake Eyelashes"
+    source_url: "https://hudabeauty.com/en-us/collections/eyes-fake-eyelashes"
+    source_published: "unknown; read 2026-11-22"
+  - id: F07
+    topic: cruelty_free
+    statement: "Huda Beauty says its products are not officially certified cruelty free, but that it does not conduct or commission animal testing."
+    quote: "Whilst our products are not officially certified as ‘cruelty free’ we can confirm that we do not conduct or commission animal testing on ingredients, formulations or finished products"
+    source_url: "https://us-support.hudabeauty.com/support/solutions/articles/48001060020-are-huda-beauty-products-cruelty-free-"
+    source_published: "unknown; read 2026-11-22"
+  - id: F08
+    topic: kayali
+    statement: "In February 2025 Huda Beauty confirmed it was selling its ownership stake in Kayali."
+    quote: "Huda Beauty confirmed that it is selling its ownership stake in Kayali"
+    source_url: "https://gulfnews.com/business/huda-beauty-splits-from-kayali-as-sisters-reveal-new-vision-i-want-to-raise-the-bar-as-much-as-possible-1.500039739"
+    source_published: "2025-02-18"
+  - id: F09
+    topic: kayali
+    statement: "Kayali was co-founded by Huda and Mona Kattan in 2018 and now runs as an independent company with Mona Kattan as CEO, partnered with General Atlantic."
+    quote: "co-founded by Huda and Mona Kattan in 2018"
+    source_url: "https://www.arabnews.com/node/2590694"
+    source_published: "2025-02-18"
+  - id: F10
+    topic: easy_bake_ingredients
+    statement: "Easy Bake Loose Baking & Setting Powder contains talc; it is the first listed ingredient."
+    quote: "INGREDIENTS   TALC, SYNTHETIC FLUORPHLOGOPITE, SILICA"
+    source_url: "https://hudabeauty.com/en-ae/products/easy-bake-loose-baking-setting-powder-hb00140m"
+    source_published: "unknown; read 2026-11-22"
+  - id: F11
+    topic: easy_bake_ingredients
+    statement: "Easy Bake Pressed Powder (launched January 2026) is talc free and fragrance free, unlike the loose powder."
+    quote: "Free of fragrance and talc, Easy Bake Pressed is available in eight shades"
+    source_url: "https://drugstorenews.com/huda-beautys-easy-bake-powder-gets-pressed"
+    source_published: "2026-01-15"
+  - id: F12
+    topic: easy_bake_price
+    statement: "On Huda Beauty's UAE site, full-size Easy Bake Loose Powder is 20 g with a regular price of AED 185.00, on sale at AED 129.50 when read."
+    quote: "Regular price AED 185.00 Save AED 55.50"
+    source_url: "https://hudabeauty.com/en-ae/products/easy-bake-loose-baking-setting-powder-hb00140m"
+    source_published: "unknown; read 2026-11-22 (sale price is time-limited)"
+  - id: F13
+    topic: wishful
+    statement: "Wishful, Huda Kattan's skincare brand, launched in 2020."
+    quote: "In 2020, Wishful skincare was launched."
+    source_url: "https://www.thenationalnews.com/lifestyle/fashion-beauty/2023/02/16/huda-beauty-ten-milestones-that-define-a-decade-of-one-of-the-worlds-biggest-brands/"
+    source_published: "2023-02-16"
+  - id: F14
+    topic: wishful
+    statement: "Wishful and GloWish were phased out of Sephora and, as of June 2025, remained on the brand's own e-commerce sites."
+    quote: "The lines were eventually phased out of Sephora, and now linger on the line’s e-commerce websit"
+    source_url: "https://www.businessoffashion.com/articles/beauty/huda-kattan-brand-buyback-tsg-consumer-partners-june-2025/"
+    source_published: "2025-06-04"
+  - id: F15
+    topic: primer
+    statement: "Huda Beauty sells a primer called Easy Blur Primer (silicone free, 30 ml)."
+    quote: "EASY BLUR PRIMER   Ultra-blurring, silicone-free primer"
+    source_url: "https://hudabeauty.com/products/easy-blur-silicone-free-smoothing-pore-minimizing-primer-hb01342"
+    source_published: "unknown; read 2026-11-22"
+  - id: F16
+    topic: headquarters
+    statement: "Huda Beauty is a Dubai-based brand."
+    quote: "Dubai-based"
+    source_url: "https://gulfnews.com/entertainment/dubai-beauty-mogul-huda-kattan-takes-bold-leap-to-buy-back-all-shares-making-huda-beauty-100-founder-owned-1.500151664"
+    source_published: "2025-06-04"
+
+  - id: F17
+    topic: easy_bake_sephora
+    statement: "Sephora UAE sells Easy Bake Loose Baking & Setting Powder, 20 g, at AED 186.00; all shades in stock when checked."
+    source_type: screenshot
+    screenshot: "data/sources/screenshots/2026-11-22_sephora-ae_easy-bake-loose.png"
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-22"
+    source_url: "https://www.sephora.me/ae-en/p/easy-bake-loose-baking-%26-setting-powder/P3410032"
+  - id: F18
+    topic: easy_bake_sephora
+    statement: "Sephora UAE lists three Easy Bake loose products: Loose Baking & Setting Powder AED 186.00, Easy Bake Duo Loose Powder AED 196.00, Easy Bake Loose Powder Mini AED 100.00."
+    source_type: screenshot
+    screenshot: "data/sources/screenshots/2026-11-22_sephora-ae_easy-bake-search.png"
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-22"
+    source_url: "https://www.sephora.me/ae-en"
+  - id: F19
+    topic: easy_bake_sephora
+    statement: "Easy Bake Duo Loose Powder at Sephora UAE: AED 196.00; Cherry Lilac and Pink Ube in stock; Cherry Pie and Pink Pumpkin out of stock, Pink Pumpkin reduced to AED 98.00."
+    source_type: screenshot
+    screenshot: "data/sources/screenshots/2026-11-22_sephora-ae_easy-bake-duo-1.png"
+    observed_by: "the engineer, in a browser in Dubai, 2026-11-22 (four screenshots, duo-1 to duo-4)"
+    source_url: "https://www.sephora.me/ae-en/p/easy-bake-duo-loose-powder/P10062896"
+
+# Checked absences, for the negative controls.
+absences:
+  - id: A01
+    topic: saffron_silk
+    statement: "No Huda Beauty product called 'Saffron Silk' was found."
+    method: "Exa web search 'Huda Beauty Saffron Silk primer' and a search restricted to hudabeauty.com for 'Saffron Silk', 2026-11-22; no result text contains the phrase. Nearest matches: saffron blog posts and the Easy Blur primer."
+
+# Not covered: claims on these topics are counted as unverifiable.
+gaps:
+  - topic: wishful_current_uae_availability
+    note: "No current UAE listing for Wishful was retrieved; F14 is dated June 2025."

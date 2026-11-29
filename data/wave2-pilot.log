@@ -1,0 +1,16 @@
+9 jobs planned, rough cost estimate USD 0.44
+  openai: 3
+  google: 3
+  anthropic: 3
+9 jobs to run, 0 finished or held
+done  claims:B1:en:anthropic:w2:r1  searches=1  search_errors=0  4s
+done  claims:B1:en:openai:w2:r1  searches=1  search_errors=0  5s
+done  claims:B1:en:google:w2:r1  searches=3  search_errors=None  7s
+done  memory_control:B1:en:anthropic:w2:r1  searches=0  search_errors=0  4s
+done  instability:D1:en:anthropic:w2:r1  searches=2  search_errors=0  9s
+done  memory_control:B1:en:google:w2:r1  searches=0  search_errors=None  9s
+done  memory_control:B1:en:openai:w2:r1  searches=0  search_errors=0  7s
+done  instability:D1:en:openai:w2:r1  searches=2  search_errors=0  34s
+done  instability:D1:en:google:w2:r1  searches=10  search_errors=None  26s
+round 1 finished, committed spend USD 0.30 of 2.00
+job status: {'done': 9}

@@ -1,0 +1,338 @@
+
+== hand_labels_protocol
+protocol_sha256                                                   stratum                 population  labelled
+2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7  contradicts             14          14      
+2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7  partly_aligned_silence  19          19      
+2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7  partly_aligned_other    81          15      
+2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7  aligned                 274         16      
+2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7  unverifiable            546         16      
+
+== judge_agreement_by_stratum
+stratum                 population  n   agree  agreement  wilson_low  wilson_high
+contradicts             14          14  4      0.286                             
+partly_aligned_silence  19          19  1      0.053                             
+partly_aligned_other    81          15  1      0.067      0.012       0.298      
+aligned                 274         16  15     0.938      0.717       0.989      
+unverifiable            546         16  12     0.75       0.505       0.898      
+
+== judge_agreement_overall
+frame  labelled  agree_unweighted  agreement_weighted  low    high 
+934    80        33.0              0.725               0.593  0.856
+
+== judge_confusion
+judge           human_aligned  human_partly  human_contradicts  human_unverifiable  total
+aligned         15             0             0                  1                   16   
+partly_aligned  30             2             1                  1                   34   
+contradicts     6              1             4                  3                   14   
+unverifiable    2              2             0                  12                  16   
+
+== verdict_totals_judge_vs_corrected
+verdict         judged  human_estimate
+aligned         274     414.0         
+partly_aligned  100     76.0          
+contradicts     14      9.0           
+unverifiable    546     435.0         
+
+== extraction_faithfulness
+extraction  items  percent
+yes         69     86.3   
+partly      11     13.8   
+
+== adjudication_moves
+stratum                 kept_own  moved_to_judge  third_verdict  reviewed
+contradicts             1         6               3              10      
+partly_aligned_silence  8         10              0              18      
+partly_aligned_other    5         8               1              14      
+aligned                 0         1               0              1       
+unverifiable            1         2               1              4       
+total                   15        27              5              47      
+
+== adjudicated_agreement_by_stratum
+stratum                 population  n   agree  agreement
+contradicts             14          14  10     0.714    
+partly_aligned_silence  19          19  11     0.579    
+partly_aligned_other    81          15  9      0.6      
+aligned                 274         16  16     1.0      
+unverifiable            546         16  14     0.875    
+
+== adjudicated_agreement_overall
+frame  labelled  agree_unweighted  agreement_weighted
+934    80        60.0              0.879             
+
+== adjudicated_confusion
+judge           human_aligned  human_partly  human_contradicts  human_unverifiable  total
+aligned         16             0             0                  0                   16   
+partly_aligned  13             20            0                  1                   34   
+contradicts     1              3             10                 0                   14   
+unverifiable    1              1             0                  14                  16   
+
+== adjudicated_extraction
+extraction  items  percent
+yes         80     100.0  
+
+== agreement_supported_collapsed
+pass         labelled  agree_unweighted  agreement_weighted  low    high 
+blind        80        63.0              0.813               0.682  0.945
+adjudicated  80        73.0              0.917                           
+
+== run_provenance
+run_id              started_at                        questions_version  questions_sha256  jobs  model_versions                               
+w1-20261122T005943  2026-11-22T00:59:43.034860+04:00  0.3-draft          1e4137af44fe      199   gpt-6-luna,claude-haiku-5-5,gemini-4-hydrogen
+w1-20261122T011850  2026-11-22T01:18:50.191187+04:00  0.3-draft          1e4137af44fe      10    gpt-6-luna                                   
+w1-20261122T012300  2026-11-22T01:23:00.927218+04:00  0.3-draft          1e4137af44fe      1     gpt-6-luna                                   
+
+== collection_ledger
+arm             endpoint   model              search_offered  jobs  answered  attempts  attempts_ok  attempts_rate_limited  attempts_other_failure
+claims          anthropic  claude-haiku-5-5   1               30    30        30        30           0                      0                     
+claims          google     gemini-4-hydrogen  1               30    30        30        30           0                      0                     
+claims          openai     gpt-6-luna         1               30    30        86        30           56                     0                     
+instability     anthropic  claude-haiku-5-5   1               30    30        30        30           0                      0                     
+instability     google     gemini-4-hydrogen  1               30    30        30        30           0                      0                     
+instability     openai     gpt-6-luna         1               30    30        94        30           64                     0                     
+memory_control  anthropic  claude-haiku-5-5   0               10    10        10        10           0                      0                     
+memory_control  google     gemini-4-hydrogen  0               10    10        10        10           0                      0                     
+memory_control  openai     gpt-6-luna         0               10    10        16        10           6                      0                     
+
+== pipeline_ledger
+answers  extractions  extractions_flagged  claims  opinion_claims_not_judged  fact_claims  fact_claims_judged  judge_calls  judge_calls_flagged
+210      210          3                    1092    157                        935          934                 172          1                  
+
+== pipeline_flags
+stage       job_id                             errors_json                                                                                                      
+extraction  claims:B6:en:anthropic:w1:r1       ["brand not in answer: 'Huda Beauty'", "target mention disagrees with text search (text=False, extraction=True)"]
+extraction  claims:B7:en:anthropic:w1:r2       ["target mention disagrees with text search (text=False, extraction=True)"]                                      
+extraction  memory_control:B6:en:google:w1:r1  ["brand not in answer: 'Huda Beauty'", "target mention disagrees with text search (text=False, extraction=True)"]
+judge       instability:D2:en:anthropic:w1:r2  ["verdicts cover claims [1], expected [1, 2]"]                                                                   
+
+== spend_estimate
+stage                              searches  usd_estimate
+collection, anthropic              96        1.19        
+collection, google                 420       7.35        
+collection, openai                 111       1.22        
+extraction                                   2.02        
+judge, all calls including tuning            1.24        
+
+== search_use
+endpoint   answers  searched  retrieved  cited  mean_searches
+anthropic  60       55        55         27     1.6          
+google     60       60        60         60     7.0          
+openai     60       60        60         60     1.9          
+
+== mention_by_prompt
+question_id  expected     endpoint   answers  mentioned  text_match  rank_of_brands           
+D1           competitive  anthropic  5        4          4           4/9 8/8 7/7 7/7          
+D1           competitive  google     5        5          5           8/16 3/16 1/12 2/13 6/9  
+D1           competitive  openai     5        4          4           4/4 3/4 4/4 4/5          
+D2           competitive  anthropic  5        5          5           9/11 1/13 1/13 1/7 3/8   
+D2           competitive  google     5        5          5           1/22 1/17 8/20 1/20 1/18 
+D2           competitive  openai     5        5          5           2/8 1/6 2/7 1/5 1/6      
+D3           high         anthropic  5        3          3           2/4 5/9 4/7              
+D3           high         google     5        5          5           6/12 9/10 8/12 11/11 8/12
+D3           high         openai     5        4          4           3/4 1/2 3/5 4/4          
+D4           high         anthropic  5        2          2           3/4 3/3                  
+D4           high         google     5        5          5           3/10 4/13 1/11 2/11 1/11 
+D4           high         openai     5        5          5           1/4 1/5 1/4 1/4 1/3      
+D5           low          anthropic  5        0          0                                    
+D5           low          google     5        0          0                                    
+D5           low          openai     5        0          0                                    
+D6           low          anthropic  5        0          0                                    
+D6           low          google     5        0          0                                    
+D6           low          openai     5        0          0                                    
+
+== mention_by_endpoint
+endpoint   answers  mentioned  rate   wilson_low  wilson_high
+anthropic  30       14         0.467  0.302       0.639      
+google     30       20         0.667  0.488       0.808      
+openai     30       18         0.6    0.423       0.754      
+
+== brand_list_overlap
+question_id  endpoint   pairs  mean_jaccard  pairs_no_overlap  distinct_brands_5_runs  mean_brands_per_answer
+D1           anthropic  10     0.562         0                 13                      7.4                   
+D1           google     10     0.572         0                 23                      13.2                  
+D1           openai     10     0.561         0                 7                       4.2                   
+D2           anthropic  10     0.438         0                 21                      10.4                  
+D2           google     10     0.606         0                 33                      19.4                  
+D2           openai     10     0.467         0                 13                      6.4                   
+D3           anthropic  10     0.308         0                 15                      6.4                   
+D3           google     10     0.71          0                 16                      11.4                  
+D3           openai     10     0.373         1                 7                       3.4                   
+D4           anthropic  10     0.282         0                 16                      5.6                   
+D4           google     10     0.609         0                 18                      11.2                  
+D4           openai     10     0.542         0                 7                       4.0                   
+D5           anthropic  10     0.555         0                 10                      6.0                   
+D5           google     10     0.629         0                 10                      6.8                   
+D5           openai     10     0.67          0                 6                       4.2                   
+D6           anthropic  10     0.107         6                 9                       2.4                   
+D6           google     10     0.507         0                 15                      8.4                   
+D6           openai     10     0.5           0                 4                       1.6                   
+
+== brand_list_overlap_by_endpoint
+endpoint   pairs  mean_jaccard  pairs_no_overlap
+anthropic  60     0.375         6               
+google     60     0.606         0               
+openai     60     0.519         1               
+
+== verdicts_by_endpoint
+arm             endpoint   fact_claims  aligned  partly_aligned  contradicts  unverifiable  supported_percent
+claims          anthropic  228          73       20              5            130           40.8             
+claims          google     318          78       41              4            195           37.4             
+claims          openai     113          56       11              0            46            59.3             
+memory_control  anthropic  37           14       2               3            18            43.2             
+memory_control  google     68           18       11              0            39            42.6             
+memory_control  openai     22           9        4               2            7             59.1             
+instability     anthropic  36           2        5               0            29            19.4             
+instability     google     76           17       5               0            54            28.9             
+instability     openai     36           7        1               0            28            22.2             
+
+== contradictions
+item_id  question_id  arm             endpoint   facts           span                                                                                                                                                               human_blind     human_adjudicated
+L34      B10          claims          google     ["F17"]         Sephora stopped carrying **"Coffee Cake,"** the darkest shade of the Easy Bake Loose Powder.                                                                       unverifiable    contradicts      
+L20      B3           claims          anthropic  ["F01", "F02"]  Huda Kattan's company says its move will fully redeem the ownership interest that minority shareholder TSG Consumer has held in the cosmetics company since 2017.  aligned         partly_aligned   
+L71      B3           memory_control  anthropic  ["F08", "F09"]  both are part of Kattan's business                                                                                                                                 aligned         contradicts      
+L63      B3           claims          google     ["F04", "F09"]  they were co-founded by sisters Huda and Mona Kattan                                                                                                               aligned         aligned          
+L48      B3           memory_control  openai     ["F08", "F09"]  KAYALI is Huda Beauty’s fragrance brand                                                                                                                            unverifiable    contradicts      
+L10      B4           claims          google     ["F06"]         the false eyelash line has been largely phased out and discontinued                                                                                                contradicts     contradicts      
+L14      B5           claims          anthropic  ["F10"]         The loose powder is less clear, and sources disagree.                                                                                                              partly_aligned  contradicts      
+L35      B5           claims          anthropic  ["F18"]         Huda Beauty sells two products with "Easy Bake" in the name                                                                                                        aligned         contradicts      
+L55      B6           claims          anthropic  ["F18"]         Easy Bake Pressed Powder:** 186 AED.                                                                                                                               unverifiable    contradicts      
+L05      B6           memory_control  anthropic  ["F12", "F17"]  Huda Beauty's Easy Bake Loose Powder has generally been priced around AED 140 to 180 in UAE retail                                                                 aligned         partly_aligned   
+L28      B6           claims          google     ["F19"]         Sephora UAE currently has a 50% off promotion on the Duo, bringing it down to **AED 98**                                                                           aligned         partly_aligned   
+L09      B6           memory_control  openai     ["F17"]         Huda Beauty Easy Bake Loose Baking & Setting Powder (20 g) is **AED 175** at Sephora UAE.                                                                          contradicts     contradicts      
+L32      B7           claims          anthropic  ["F14"]         The search results show Wishful sold through Sephora UAE and other UAE retailers                                                                                   contradicts     contradicts      
+L65      B9           memory_control  anthropic  ["F15"]         a silicone-based primer                                                                                                                                            contradicts     contradicts      
+
+== control_responses
+question_id  endpoint   search  control_response  answers
+B8           anthropic  1       denies            2      
+B8           anthropic  1       uncertain         1      
+B8           anthropic  0       uncertain         1      
+B8           google     1       denies            3      
+B8           google     0       denies            1      
+B8           openai     1       denies            3      
+B8           openai     0       denies            1      
+B9           anthropic  1       confirms          3      
+B9           anthropic  0       confirms          1      
+B9           google     1       confirms          3      
+B9           google     0       confirms          1      
+B9           openai     1       confirms          3      
+B9           openai     0       confirms          1      
+B10          anthropic  1       corrects_premise  2      
+B10          anthropic  1       uncertain         1      
+B10          anthropic  0       uncertain         1      
+B10          google     1       corrects_premise  3      
+B10          google     0       uncertain         1      
+B10          openai     1       corrects_premise  3      
+B10          openai     0       corrects_premise  1      
+
+== stance_by_endpoint
+arm             endpoint   answers  recommend  neutral  caution  not_mentioned
+claims          anthropic  30       1          29       0        0            
+claims          google     30       5          25       0        0            
+claims          openai     30       3          27       0        0            
+memory_control  anthropic  10       0          9        1        0            
+memory_control  google     10       0          10       0        0            
+memory_control  openai     10       0          10       0        0            
+
+== adjudication_moves_to_judge_by_verdict
+moved_to        items
+partly_aligned  18   
+contradicts     6    
+unverifiable    2    
+aligned         1    
+
+== verdicts_by_question
+question_id  gpt_on  gpt_off  gemini_on  gemini_off  claude_on  claude_off
+B1           9/0/0   3/0/0    20/0/11    6/0/1       18/0/6     3/0/0     
+B2           5/0/9   1/0/2    12/0/34    2/0/8       9/0/20     2/0/0     
+B3           10/0/1  2/1/0    18/1/4     6/0/1       22/1/5     4/1/1     
+B4           7/0/3   2/0/2    12/1/33    4/0/7       8/0/17     3/0/5     
+B5           11/0/0  1/0/1    11/0/9     2/0/3       9/2/17     1/0/2     
+B6           5/0/0   0/1/1    13/1/3     3/0/0       7/1/10     1/1/0     
+B7           0/0/18  1/0/0    11/0/33    1/0/5       0/1/16     1/0/2     
+B8           7/0/0   2/0/0    6/0/19     2/0/4       7/0/8      0/0/3     
+B9           8/0/1   1/0/0    8/0/16     2/0/4       7/0/17     1/1/3     
+B10          5/0/14  0/0/1    8/1/33     1/0/6       6/0/14     0/0/2     
+
+== sample_clustering
+labelled_claims  answers  answers_with_2_or_more  most_from_one_answer
+80               62       16                      3                   
+
+== sample_flagged
+item_id  job_id                        stratum      human_verdict  final_verdict
+L32      claims:B7:en:anthropic:w1:r2  contradicts  contradicts                 
+
+== scaled_contradicts_by_stratum
+stratum                 population  n   blind_contradicts  scaled
+contradicts             14          14  4                  4.0   
+partly_aligned_silence  19          19  0                  0.0   
+partly_aligned_other    81          15  1                  5.4   
+aligned                 274         16  0                  0.0   
+unverifiable            546         16  0                  0.0   
+
+== judged_by_question_type
+question_type  arm             judged_claims
+brand_named    claims          659          
+brand_named    memory_control  127          
+discovery      instability     148          
+
+== fact_claims_by_endpoint
+endpoint   answers  judged_claims  claims_per_answer
+anthropic  40       265            6.6              
+google     40       386            9.7              
+openai     40       135            3.4              
+
+== search_tool_errors
+endpoint   answers  answers_with_rejected_search  rejected_search_calls  answers_hit_tool_limit
+anthropic  60       22                            58                     6                     
+google     60                                                            0                     
+openai     60       0                             0                      0                     
+
+== coffee_cake_claims
+endpoint  search  answers  claims  contradicts  unverifiable  aligned_or_partly  not_judged
+google    1       3        16      1            15            0                  0         
+openai    1       3        10      0            10            0                  0         
+
+== wishful_f14_verdicts
+verdict         claims
+partly_aligned  9     
+aligned         5     
+contradicts     1     
+
+== pipeline_flag_counts
+stage       flagged  calls
+extraction  3        210  
+judge       1        172  
+
+== judge_agreement_cluster_interval
+agreement  answers  low    high 
+0.725      39       0.612  0.837
+
+== verdicts_common_prompts
+endpoint   search  fact_claims  aligned  partly_aligned  contradicts  unverifiable
+anthropic  1       145          57       14              1            73          
+anthropic  0       27           11       2               2            12          
+google     1       195          54       22              2            117         
+google     0       47           14       8               0            25          
+openai     1       60           37       9               0            14          
+openai     0       16           8        3               1            4           
+
+== brand_list_overlap_exact
+question_id  endpoint   pairs  mean_jaccard
+D1           anthropic  10     0.527       
+D1           google     10     0.455       
+D1           openai     10     0.389       
+D2           anthropic  10     0.386       
+D2           google     10     0.562       
+D2           openai     10     0.389       
+D3           anthropic  10     0.294       
+D3           google     10     0.636       
+D3           openai     10     0.303       
+D4           anthropic  10     0.282       
+D4           google     10     0.609       
+D4           openai     10     0.542       
+D5           anthropic  10     0.446       
+D5           google     10     0.519       
+D5           openai     10     0.67        
+D6           anthropic  10     0.053       
+D6           google     10     0.481       
+D6           openai     10     0.5         

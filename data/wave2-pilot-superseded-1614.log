@@ -1,0 +1,25 @@
+9 jobs planned, rough cost estimate USD 0.44
+  openai: 3
+  google: 3
+  anthropic: 3
+9 jobs to run, 0 finished or held
+budget  memory_control:B1:en:google:w2:r1  left pending
+budget  instability:D1:en:google:w2:r1  left pending
+done  claims:B1:en:anthropic:w2:r1  searches=2  search_errors=0  5s
+done  claims:B1:en:openai:w2:r1  searches=1  search_errors=0  6s
+done  claims:B1:en:google:w2:r1  searches=3  search_errors=None  8s
+done  instability:D1:en:anthropic:w2:r1  searches=2  search_errors=0  9s
+done  memory_control:B1:en:anthropic:w2:r1  searches=0  search_errors=0  4s
+done  memory_control:B1:en:openai:w2:r1  searches=0  search_errors=0  7s
+done  instability:D1:en:openai:w2:r1  searches=3  search_errors=0  21s
+round 1 finished, committed spend USD 0.14 of 1.00
+job status: {'done': 7, 'pending': 2}
+9 jobs planned, rough cost estimate USD 0.44
+  openai: 3
+  google: 3
+  anthropic: 3
+2 jobs to run, 7 finished or held
+done  memory_control:B1:en:google:w2:r1  searches=0  search_errors=None  8s
+done  instability:D1:en:google:w2:r1  searches=12  search_errors=None  35s
+round 1 finished, committed spend USD 0.35 of 1.00
+job status: {'done': 9}

@@ -1,0 +1,10 @@
+{
+  "extraction": "yes",
+  "fact_ids": [
+    "F14"
+  ],
+  "labelled_at": "2026-11-24T16:35:50.407Z",
+  "note": "sheet says sephora phased out, and only own site is left",
+  "protocol_sha256": "2869f1696e3a3b590937de55fddf164d798d0a9283d5c1d17c39d8297a76d5a7",
+  "verdict": "partly_aligned"
+}
