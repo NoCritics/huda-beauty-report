@@ -12,7 +12,7 @@ from pathlib import Path
 from unittest import mock
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import adjudicate  # noqa: E402  reason=path set up above so the test runs from any directory
 import canonicalise  # noqa: E402  reason=same as above
 import check_facts  # noqa: E402  reason=same as above
@@ -50,7 +50,7 @@ class Freeze(unittest.TestCase):
     def test_manifest_missing_a_name_blocks(self):
         freeze.write_manifest(2)
         manifest = json.loads(self.wave.freeze_manifest.read_text(encoding="utf-8"))
-        del manifest["files"]["facts-v2.yaml"]
+        del manifest["files"]["study/facts-v2.yaml"]
         self.wave.freeze_manifest.write_text(json.dumps(manifest), encoding="utf-8")
         self.assertTrue(any("facts-v2.yaml" in entry for entry in freeze.changed_files(2)))
 
@@ -60,7 +60,7 @@ class Freeze(unittest.TestCase):
     def test_stage_refuses_changed_manifest(self):
         freeze.write_manifest(2)
         manifest = json.loads(self.wave.freeze_manifest.read_text(encoding="utf-8"))
-        manifest["files"]["facts-v2.yaml"] = "0" * 64
+        manifest["files"]["study/facts-v2.yaml"] = "0" * 64
         self.wave.freeze_manifest.write_text(json.dumps(manifest), encoding="utf-8")
         stages = {
             "collect": (lambda: asyncio.run(collect.main()), ["collect.py", "--wave", "2", "--budget", "1"]),

@@ -15,11 +15,11 @@ from types import SimpleNamespace
 from unittest import mock
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import verify  # noqa: E402  reason=path set up above so the test runs from any directory
 import waves  # noqa: E402  reason=same as above
 
-SCHEMA = (ROOT / "schema.sql").read_text(encoding="utf-8")
+SCHEMA = (ROOT / "pipeline" / "schema.sql").read_text(encoding="utf-8")
 WAVE_ONE_DEFINITIONS = """Verdicts:
 - aligned: the sheet supports the claim's main assertion and nothing in the claim conflicts with the sheet.
   Extra details the sheet does not mention (a texture, a shade name, who announced it) do not lower the verdict;

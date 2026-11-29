@@ -13,11 +13,11 @@ from pathlib import Path
 from unittest import mock
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import label_sample  # noqa: E402  reason=path set up above so the test runs from any directory
 import waves  # noqa: E402  reason=same as above
 
-SCHEMA = (ROOT / "schema.sql").read_text(encoding="utf-8")
+SCHEMA = (ROOT / "pipeline" / "schema.sql").read_text(encoding="utf-8")
 STRATA = ("contradicts", "partly_aligned_silence", "partly_aligned_other", "aligned", "unverifiable")
 
 

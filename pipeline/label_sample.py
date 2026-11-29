@@ -1,7 +1,7 @@
 """Draw the blind hand-label sample defined in the wave's labelling protocol, and build the labelling page. No API calls.
 
-    python label_sample.py --wave 2                # writes key.json, items.json and label_page.html; refuses to overwrite
-    python label_sample.py --wave 2 --import FILE  # load exported labels (JSON list) into table hand_labels
+    python pipeline/label_sample.py --wave 2                # writes key.json, items.json and label_page.html; refuses to overwrite
+    python pipeline/label_sample.py --wave 2 --import FILE  # load exported labels (JSON list) into table hand_labels
 
 key.json links each opaque item id to its claim and stratum and stays local; it is not shown to the labeller.
 items.json and the page carry the question, claim, the answer's words and the full answer only. The console says how
@@ -22,7 +22,7 @@ import yaml
 import freeze
 import waves
 
-TEMPLATE = waves.ROOT / "labelling" / "label_page.html"
+TEMPLATE = waves.PIPELINE / "labelling" / "label_page.html"
 SILENCE = re.compile(r"does not (say|state|mention|confirm)|not explicitly|not confirm", re.IGNORECASE)
 # None means census: the whole stratum is labelled. Order matters: it is the order the generator is used in.
 TARGETS = {"contradicts": None, "partly_aligned_silence": None, "partly_aligned_other": 15, "aligned": 16, "unverifiable": 16}

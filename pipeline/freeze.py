@@ -1,6 +1,6 @@
 """Freeze everything that defines a wave's measurement, before collection, and check it at every later stage.
 
-    python freeze.py --wave 2    # writes data/wave2-freeze.json once; refuses to overwrite
+    python pipeline/freeze.py --wave 2    # writes data/wave2-freeze.json once; refuses to overwrite
 
 Every wave 2 stage (collect, extract, canonicalise, verify, label_sample, adjudicate, run_analysis) calls require() first
 and stops, naming the files, if any frozen file differs from its hash. check_facts.py is not guarded: it runs before the
@@ -14,10 +14,12 @@ import sys
 import waves
 
 FROZEN_FILES = (
-    "questions.yaml", "facts-v2.yaml", "brand_aliases.yaml", "analysis.sql", "schema.sql", "waves.py", "paid_calls.py",
-    "freeze.py", "endpoints.py", "collect.py", "extract.py", "canonicalise.py", "verify.py", "check_facts.py",
-    "label_sample.py", "adjudicate.py", "run_analysis.py", "labelling/label_page.html", "labelling/adjudicate_page.html",
-    "labelling_protocol_wave2.md", "adjudication_protocol_wave2.md",
+    "study/questions.yaml", "study/facts-v2.yaml", "study/brand_aliases.yaml", "study/labelling_protocol_wave2.md",
+    "study/adjudication_protocol_wave2.md", "pipeline/analysis.sql", "pipeline/schema.sql", "pipeline/waves.py",
+    "pipeline/paid_calls.py", "pipeline/freeze.py", "pipeline/endpoints.py", "pipeline/collect.py", "pipeline/extract.py",
+    "pipeline/canonicalise.py", "pipeline/verify.py", "pipeline/check_facts.py", "pipeline/label_sample.py",
+    "pipeline/adjudicate.py", "pipeline/run_analysis.py", "pipeline/labelling/label_page.html",
+    "pipeline/labelling/adjudicate_page.html",
 )
 
 

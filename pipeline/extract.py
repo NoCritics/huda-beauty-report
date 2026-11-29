@@ -1,8 +1,8 @@
 """Extract brands, claims and stance from each collected answer into the wave's database.
 
-    python extract.py --wave 2 --dry-run          # count answers to extract and estimate cost, no calls
-    python extract.py --wave 2 --budget 1         # extract every answer not yet extracted
-    python extract.py --wave 2 --budget 1 --only JOB_ID [JOB_ID ...]   # extract just these answers (a cost pilot)
+    python pipeline/extract.py --wave 2 --dry-run          # count answers to extract and estimate cost, no calls
+    python pipeline/extract.py --wave 2 --budget 1         # extract every answer not yet extracted
+    python pipeline/extract.py --wave 2 --budget 1 --only JOB_ID [JOB_ID ...]   # extract just these answers (a cost pilot)
 
 One structured-output call per answer (claude-sonnet-5-5, a stronger model than the endpoints it reads), validated twice at the boundary: by the Pydantic schema,
 then by checks against the answer text itself (every claim span must appear verbatim, every brand must be named).

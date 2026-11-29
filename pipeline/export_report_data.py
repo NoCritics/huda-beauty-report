@@ -1,6 +1,6 @@
 """Bundle both waves' query outputs into export/report-data.json, the data embedded in the two HTML reports. No API calls.
 
-    python export_report_data.py [--output PATH]
+    python pipeline/export_report_data.py [--output PATH]
 
 Reads data/analysis-wave1.txt and data/analysis-wave2.txt (written by run_analysis.py), analysis.sql, questions.yaml and
 both fact sheets. Values stay the exact strings run_analysis.py printed; nothing is recomputed.
@@ -12,7 +12,7 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 # Query comments written for wave 1 whose counts do not hold for wave 2.
 STALE_COMMENTS = {
@@ -60,7 +60,7 @@ def fact_sheet(path: Path) -> dict:
 
 
 def build() -> dict:
-    questions = yaml.safe_load((ROOT / "questions.yaml").read_text(encoding="utf-8"))
+    questions = yaml.safe_load((ROOT / "study" / "questions.yaml").read_text(encoding="utf-8"))
     bundle = {
         "about": "Every named query in analysis.sql, run read-only against each wave's frozen database by run_analysis.py. "
                  "Copied from data/analysis-wave1.txt and data/analysis-wave2.txt. Values are the exact printed strings; "
@@ -82,10 +82,10 @@ def build() -> dict:
                          "expected_mention": item["expected_mention"], "text": item["en"]} for item in questions["discovery"]]
                        + [{"id": item["id"], "kind": "brand_named", "topic": item["topic"], "text": item["en"]}
                           for item in questions["brand_named"]],
-            "fact_sheets": {"1": fact_sheet(ROOT / "facts.yaml"), "2": fact_sheet(ROOT / "facts-v2.yaml")},
+            "fact_sheets": {"1": fact_sheet(ROOT / "study" / "facts.yaml"), "2": fact_sheet(ROOT / "study" / "facts-v2.yaml")},
         },
     }
-    definitions = query_definitions(ROOT / "analysis.sql")
+    definitions = query_definitions(ROOT / "pipeline" / "analysis.sql")
     for wave in bundle["waves"].values():
         for name, query in wave["queries"].items():
             query["sql"] = definitions[name]

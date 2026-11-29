@@ -1,7 +1,7 @@
 """Select the adjudication items defined in adjudication_protocol.md, and import the results. No API calls.
 
-    python adjudicate.py                  # writes data/labels/adjudication_items.json
-    python adjudicate.py --import FILE    # load exported results (JSON list) into table adjudications
+    python pipeline/adjudicate.py --wave 2                  # writes the wave's adjudication_items.json and page
+    python pipeline/adjudicate.py --wave 2 --import FILE    # load exported results (JSON list) into table adjudications
 """
 import argparse
 import hashlib
@@ -17,7 +17,7 @@ from label_sample import sheet_payload, write_page
 ITEMS_NAME = "adjudication_items.json"
 VERDICTS = {"aligned", "partly_aligned", "contradicts", "unverifiable"}
 EXTRACTIONS = {"yes", "partly", "no"}
-TEMPLATE = waves.ROOT / "labelling" / "adjudicate_page.html"
+TEMPLATE = waves.PIPELINE / "labelling" / "adjudicate_page.html"
 
 
 def select_items(connection: sqlite3.Connection, wave_number: int, items_path: Path, protocol_sha256: str) -> None:

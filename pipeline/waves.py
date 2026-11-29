@@ -5,8 +5,10 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+PIPELINE = Path(__file__).parent
+ROOT = PIPELINE.parent
 DATA = ROOT / "data"
+STUDY = ROOT / "study"
 DUBAI = datetime.timezone(datetime.timedelta(hours=4))
 
 
@@ -33,10 +35,10 @@ class Wave:
 
 
 WAVES = {
-    1: Wave(1, DATA / "runs.sqlite", DATA / "facts-v1.0.yaml", DATA / "sources", ROOT / "labelling_protocol.md",
-            ROOT / "adjudication_protocol.md", DATA / "labels", None, writable=False),
-    2: Wave(2, DATA / "wave2.sqlite", ROOT / "facts-v2.yaml", DATA / "sources-wave2", ROOT / "labelling_protocol_wave2.md",
-            ROOT / "adjudication_protocol_wave2.md", DATA / "labels-wave2", DATA / "wave2-freeze.json", writable=True),
+    1: Wave(1, DATA / "runs.sqlite", DATA / "facts-v1.0.yaml", DATA / "sources", STUDY / "labelling_protocol.md",
+            STUDY / "adjudication_protocol.md", DATA / "labels", None, writable=False),
+    2: Wave(2, DATA / "wave2.sqlite", STUDY / "facts-v2.yaml", DATA / "sources-wave2", STUDY / "labelling_protocol_wave2.md",
+            STUDY / "adjudication_protocol_wave2.md", DATA / "labels-wave2", DATA / "wave2-freeze.json", writable=True),
 }
 
 
@@ -57,5 +59,5 @@ def connect(number: int, write: bool, pilot: bool = False) -> sqlite3.Connection
     require_writable(number)
     path.parent.mkdir(parents=True, exist_ok=True)
     connection = sqlite3.connect(path)
-    connection.executescript((ROOT / "schema.sql").read_text(encoding="utf-8"))
+    connection.executescript((PIPELINE / "schema.sql").read_text(encoding="utf-8"))
     return connection

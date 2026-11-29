@@ -1,20 +1,19 @@
 """Map every extracted brand name to a canonical brand, using brand_aliases.yaml. No API calls.
 
-    python canonicalise.py --wave 2   # rebuild the brand_names table and print the merges
+    python pipeline/canonicalise.py --wave 2   # rebuild the brand_names table and print the merges
 
 Writes table brand_names(name, canonical, is_brand) in the wave's database, one row per distinct name in brand_mentions.
 """
 import argparse
 import re
 from collections import Counter, defaultdict
-from pathlib import Path
 
 import yaml
 
 import freeze
 import waves
 
-ALIASES_PATH = Path(__file__).parent / "brand_aliases.yaml"
+ALIASES_PATH = waves.STUDY / "brand_aliases.yaml"
 
 
 def match_key(name: str) -> str:

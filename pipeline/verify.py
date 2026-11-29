@@ -1,7 +1,7 @@
 """Check each extracted factual claim against the wave's fact sheet and store a verdict per claim in the wave's database.
 
-    python verify.py --wave 2 --dry-run                         # count answers and claims to check, no calls
-    python verify.py --wave 2 --budget 5 [--only JOB_ID ...]    # one call per answer that has factual claims
+    python pipeline/verify.py --wave 2 --dry-run                         # count answers and claims to check, no calls
+    python pipeline/verify.py --wave 2 --budget 5 [--only JOB_ID ...]    # one call per answer that has factual claims
 
 One structured-output call per answer (claude-sonnet-5-5) sees the fact sheet and that answer's factual claims.
 Validated at the boundary: every claim gets exactly one verdict; a verdict other than unverifiable must cite fact ids

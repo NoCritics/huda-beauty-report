@@ -1,9 +1,9 @@
 """Collect answers from the three endpoints into the wave's database.
 
-    python collect.py --wave 2 --pilot --dry-run      # plan the pilot and estimate cost, no calls
-    python collect.py --wave 2 --pilot --budget 1     # pilot: one answer per endpoint per arm
-    python collect.py --wave 2 --budget 10            # main run; starts only after today's pilot passed
-    python collect.py --wave 2 --reparse              # rebuild answers from stored raw responses, no calls
+    python pipeline/collect.py --wave 2 --pilot --dry-run      # plan the pilot and estimate cost, no calls
+    python pipeline/collect.py --wave 2 --pilot --budget 1     # pilot: one answer per endpoint per arm
+    python pipeline/collect.py --wave 2 --budget 10            # main run; starts only after today's pilot passed
+    python pipeline/collect.py --wave 2 --reparse              # rebuild answers from stored raw responses, no calls
 
 Re-running the same command resumes: only jobs never sent are sent. A job that may have been billed
 (status sending or unknown) is never re-sent automatically; --include-unknown re-sends it after a manual
@@ -21,7 +21,6 @@ import sqlite3
 import sys
 import time
 from importlib.metadata import version
-from pathlib import Path
 
 import httpx
 import yaml
@@ -31,8 +30,7 @@ import freeze
 import waves
 from endpoints import ENDPOINTS, Endpoint, NormalisedAnswer, build_request, estimate_cost, parse_response
 
-ROOT = Path(__file__).parent
-QUESTIONS_PATH = ROOT / "questions.yaml"
+QUESTIONS_PATH = waves.STUDY / "questions.yaml"
 
 REFUSED_STATUSES = {429, 529}
 MAYBE_BILLED_STATUSES = {408, 500, 502, 503, 504}
@@ -52,7 +50,7 @@ PILOT_COST = {("openai", 1): 0.022, ("google", 1): 0.18, ("anthropic", 1): 0.012
 def read_key(name: str) -> str:
     if os.environ.get(name):
         return os.environ[name]
-    from_file = dotenv_values(ROOT / ".env").get(name)
+    from_file = dotenv_values(waves.ROOT / ".env").get(name)
     if from_file:
         return from_file
     if sys.platform != "win32":

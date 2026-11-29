@@ -10,11 +10,11 @@ from pathlib import Path
 
 import httpx
 
-sys.path.insert(0, str(Path(__file__).parent.parent))
+sys.path.insert(0, str(Path(__file__).parent.parent / "pipeline"))
 import collect  # noqa: E402  reason=path set up above so the test runs from any directory
 from endpoints import ENDPOINTS  # noqa: E402  reason=same as above
 
-SCHEMA = (Path(__file__).parent.parent / "schema.sql").read_text(encoding="utf-8")
+SCHEMA = (Path(__file__).parent.parent / "pipeline" / "schema.sql").read_text(encoding="utf-8")
 OPENAI_OK = {"status": "completed", "model": "gpt-6-luna",
              "output": [{"type": "message", "content": [{"type": "output_text", "text": "Huda Kattan owns it.", "annotations": []}]}],
              "usage": {"input_tokens": 1000, "output_tokens": 100, "output_tokens_details": {"reasoning_tokens": 0}}}

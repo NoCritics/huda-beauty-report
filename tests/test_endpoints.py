@@ -16,7 +16,7 @@ from unittest import mock
 import yaml
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import collect  # noqa: E402  reason=path set up above so the test runs from any directory
 import freeze  # noqa: E402  reason=same as above
 import waves  # noqa: E402  reason=same as above

@@ -12,7 +12,7 @@ from pathlib import Path
 from unittest import mock
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import adjudicate  # noqa: E402  reason=path set up above so the test runs from any directory
 import canonicalise  # noqa: E402  reason=same as above
 import collect  # noqa: E402  reason=same as above

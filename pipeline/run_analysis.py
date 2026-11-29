@@ -1,7 +1,7 @@
 """Run every named query in analysis.sql against a wave's database, read-only, and print the results. No API calls.
 
-    python run_analysis.py --wave 1                  # all queries
-    python run_analysis.py --wave 1 judge_confusion  # only the named ones
+    python pipeline/run_analysis.py --wave 1                  # all queries
+    python pipeline/run_analysis.py --wave 1 judge_confusion  # only the named ones
 """
 import argparse
 import re

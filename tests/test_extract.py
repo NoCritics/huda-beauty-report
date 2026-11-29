@@ -9,7 +9,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import extract  # noqa: E402  reason=path set up above so the test runs from any directory
 import waves  # noqa: E402  reason=same as above
 
@@ -47,7 +47,7 @@ class Extractor(unittest.TestCase):
 
 class ControlRules(unittest.TestCase):
     def test_questions_mark_the_three_controls(self):
-        questions = yaml.safe_load((ROOT / "questions.yaml").read_text(encoding="utf-8"))
+        questions = yaml.safe_load((ROOT / "study" / "questions.yaml").read_text(encoding="utf-8"))
         controls = {item["id"]: item.get("control") for item in questions["brand_named"] if item.get("control")}
         self.assertEqual(controls, {"B8": "invented_product", "B9": "real_product", "B10": "false_premise"})
 

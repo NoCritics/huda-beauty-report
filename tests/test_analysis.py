@@ -15,11 +15,11 @@ from pathlib import Path
 from unittest import mock
 
 ROOT = Path(__file__).parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "pipeline"))
 import run_analysis  # noqa: E402  reason=path set up above so the test runs from any directory
 import waves  # noqa: E402  reason=same as above
 
-SCHEMA = (ROOT / "schema.sql").read_text(encoding="utf-8")
+SCHEMA = (ROOT / "pipeline" / "schema.sql").read_text(encoding="utf-8")
 VERDICT_NAMES = ("aligned", "partly_aligned", "contradicts", "unverifiable")
 
 
@@ -42,7 +42,7 @@ def one_row(connection: sqlite3.Connection, name: str) -> dict:
 
 class Queries(unittest.TestCase):
     def test_no_hard_coded_wave(self):
-        self.assertEqual(re.findall(r"wave\s*=\s*\d", (ROOT / "analysis.sql").read_text(encoding="utf-8")), [])
+        self.assertEqual(re.findall(r"wave\s*=\s*\d", (ROOT / "pipeline" / "analysis.sql").read_text(encoding="utf-8")), [])
 
     def test_every_query_runs_on_both_waves(self):
         empty = sqlite3.connect(":memory:")

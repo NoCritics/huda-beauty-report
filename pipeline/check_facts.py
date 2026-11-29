@@ -1,7 +1,7 @@
 """Confirm every fact in a wave's fact sheet against its saved evidence.
 
-    python check_facts.py --wave 1    # wave 1: quotes looked up by URL in data/sources/*.json; screenshots must exist
-    python check_facts.py --wave 2    # wave 2: each fact names its own capture; quotes must be in it, screenshots match sha256
+    python pipeline/check_facts.py --wave 1    # wave 1: quotes looked up by URL in data/sources/*.json; screenshots must exist
+    python pipeline/check_facts.py --wave 2    # wave 2: each fact names its own capture; quotes must be in it, screenshots match sha256
 """
 import argparse
 import hashlib
